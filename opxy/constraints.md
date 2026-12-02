@@ -2,7 +2,7 @@
 
 The hard numbers I design against. Every line points at its source so I can re-check it when the SDK moves. If this file and open-xy disagree, open-xy is right and this file is stale.
 
-Sources, pinned to what I read on 2026-11-05:
+Sources, pinned to what I read on 2026-12-02 (open-xy `staging` 9a6b1b8a):
 
 - **[display]** open-xy `docs/display.md` on `staging` (2185ec8, 2026-11-05)
 - **[ux]** open-xy `docs/ux.md` on `staging` (same)
@@ -64,6 +64,24 @@ Grey is the default here, on purpose. The OP-XY's own screens are grey, and the 
 | `nodes` | `paths`..512; more than 256 need `"sdk": "1.8"` | [display] |
 | `texts` | 0..32; more than 4 need 1.3, more than 16 need 1.7 | [display] |
 | `palette` | 1–16 | [display] |
+
+### Extended drawing (SDK 1.20+)
+
+A display that declares any extended key, even as 0, is *extended*: it needs `"sdk": "1.20"` (`"1.28"` for a drum kit or a note player's own page), uses `draw::ExtendedFrame` and a separate renderer. A display that declares none keeps the plain limits above, its renderer and its generated code exactly as before. `lint_frame.py --extended`, or a `--definition` that declares extended keys, lints against these limits.
+
+| Key | What it allows | Source |
+| --- | --- | --- |
+| `paths`, `points` | Up to 32 mutable outlines and 256 points per path | [display] |
+| `affine: 1` | Full 2D affine node transforms; path coordinates reach ±8192 px; `palette` may be 0. Still flat: an affine node skews and scales in the screen's plane, it doesn't turn a 3D shape | [display] |
+| `fullCanvas: 1` | The machine owns all 480 × 220: the SDK header is left out. Control values still arrive in the input, and ux.md's rule still holds, so the machine shows each value itself. A drum kit's header comes back over the drawing only while Shift is held | [display], [ux] |
+| `rgba: 1` | Per-node 32-bit colour; needs `affine` and `palette: 0`. Colour rules still apply (`OPXY_COLOUR`) | [display] |
+| `cubic: 1`; `openPaths`, `segmentPaths`; `quadratic: 1` with `commands`; `countedPaths: 1` | One cubic Bézier per path; open polylines or separate segments; line-and-quadratic paths that change each frame (2..128 commands); paths with a varying active point count (≤ 2816 bytes in all) | [display] |
+| `glyphs`, `glyphDefinitions`, `glyphStart` | Outlines chosen per frame from the machine's own artwork (SDK 1.27, synth and effect) | [display] |
+| `encoderActivity: 1` | Which physical encoders were touched this frame | [display] |
+| `audioTransport: 1` + `audioWords` 1..256 | The machine's own audio, published from `render` or `process` as words its screen reads (SDK 1.27, synth and effect). Count 0 means no new data, not silence. An effect's snapshots reach its page on the device only | [display] |
+| `outputLevels: 1` | Stock's output and input level words, raw Q31, read only (SDK 1.27) | [display] |
+
+Extended limits widen what's buildable, not what belongs. A screen still answers to the redraw budget, the line weights and the OP-XY's calm; 32 outlines of 256 points is room for one subject drawn well, not for more subjects.
 | Node scale | Uniform only, positive, ≤ 2 | [display] |
 | Node turn | Unit vector; `sweep(value, half)` up to ±1800 tenths of a degree | [display] |
 | Redraw | ~**20 changed nodes per frame** on average while notes sound (release tails included), low peak, at every setting including the heaviest; **zero at rest**. Rest starts when the last note's animation has finished, not at the note-off: motion can fade out with the note (`hold_ended` begins its release; on SDK 1.10 a synth can pace it from `amp`'s release), as long as it reaches a still frame and stops changing nodes. open-xy's CPU profiling leaves graphics out, so this cost only shows on the device | [ux] |
@@ -142,9 +160,10 @@ Design-time floors per channel, the travel a control needs before it has a chanc
 | Machine | Own screen | What it gets | Source |
 | --- | --- | --- | --- |
 | Synth | Its engine page, any SDK | The display input below | [display] |
-| Effect | Its send page, from SDK 1.7 (replaces stock's FX page on M1 of the send) | `slots` with all eight controls, `track` 14 or 15, `shift` and the shift row's `choices`. **No browser preview yet**, so design from stills and check on a device | [api], [display] |
+| Effect | Its send page, from SDK 1.7 (replaces stock's FX page on M1 of the send) | `slots` with all eight controls, `track` 14 or 15, `shift` and the shift row's `choices`. From SDK 1.27 an extended effect can also publish its own audio as `audioTransport` words its page reads, on the device only (Extended drawing), so an effect page can move with its sound there; without it, the page moves only when a control turns. **No browser preview yet**, so design from stills and check on a device | [api], [display] |
 | Sample engine | Over the sampler's page, from SDK 1.8, when it forks the sampler (`"base": "sampler"`) | The sample overview: 96 min/max bins over the whole sample, the outer markers, reverse, and `assigned`/`loaded` states (say how to load one when nothing's assigned; show nothing stale while it loads). From SDK 1.10, also the sample's `gain` and the track's `amp` envelope. The screen takes over the sampler page's encoders, so stock's start, end, loop and gain are gone from that page unless `stockShift` (SDK 1.10) hands them back on Shift + encoder; otherwise they need the engine's own controls | [api], [display] |
 | Drum kit | SDK 1.8 | `shift`, the selected key's `model`, and `choices` (model group, place in group, choke group) whether or not Shift is held; a press always switches the key's first four and last four controls. From SDK 1.10, `line` (the row the encoders edit, the Shift row too) and, for a `padMix` kit, the selected key's `pan` (-100..100) and `level` (-30..0 dB) and its `pad` fields | [display], [ux] |
+| Note player's own page | SDK 1.26 (1.28 for an extended display): a player draws its page as a synth draws its screen, with `display.h`/`display.cpp` and the same frame rules. It gets its eight controls, `shown` and `line`, `elapsed`, its track's note activity and amp envelope, and `shift` as `Controls.shift`. A one-page player keeps the stock header; a paged one draws the two-page header itself; a `fullCanvas` page has none | [api] |
 | Track control (player, sequencer, function) | SDK 1.9: a synth with `resources.trackControl` runs on aux track 12 (CV's track, kept silent) and steers other tracks. Unique, chosen with Shift + M1 on track 12, its own page on M1; M2/M3 come to it as actions, M4 is the shared LFO only with `sharedLfo` | The usual display input for its own page, plus four words a tick from its control code (`Overlay::display`, read with `from_control`). Show when the track is muted: mute is its bypass, and the control sees `muted` and passes it on. A note player with 5–8 parameters pages them, and the SDK draws its two-page header (SDK 1.16). A player's Shift layer (SDK 1.16) gets no Shift captions in the header, so the player's page names the row's choices itself; this is the one place a page carries text the header doesn't | [api], [ux] |
 
 ## Definition (`definition.json`)
