@@ -193,12 +193,14 @@ def angle_turn_back(a: tuple, b: tuple, c: tuple) -> float | None:
 
 class FrameLinter:
     def __init__(self, tokens: dict, *, fragment: bool, two_page: bool, own_header: bool, paths: int = 0,
-                 points: int | None = None, colour: bool = False):
+                 points: int | None = None, colour: bool = False, extended: bool = False, affine: bool = False):
         self.t = tokens
         self.colour = colour          # colour override: hues allowed (never red); grey is the default
         self.fragment = fragment
         self.paths = paths            # nodes 0..paths-1 are mutable outlines (definition resources.display.paths)
         self.points = points          # declared points per mutable outline
+        self.extended = extended      # extended drawing (SDK 1.20+): up to 32 paths, 256 points (display.md, Extended drawing)
+        self.affine = affine          # affine: 1, path coordinates reach ±8192 px
         self.header_bottom = tokens["header"]["twoPage" if two_page else "stock"]["bottom"]
         self.own_header = own_header
         self.known_greys = {k.upper() for k in tokens["greys"]}
@@ -402,8 +404,10 @@ class FrameLinter:
         if sp["closed"] and len(pts) > 1 and math.dist(pts[0], pts[-1]) == 0:
             pts = pts[:-1]
         self.stats["maxPoints"] = max(self.stats["maxPoints"], len(pts))
-        if len(pts) > dev["maxPointsPerPath"]:
-            self.add("error", where, "max-points", f"{len(pts)} points; at most {dev['maxPointsPerPath']} per path")
+        cap = self.t["extended"]["pointsPerPath"]["max"] if self.extended else dev["maxPointsPerPath"]
+        if len(pts) > cap:
+            self.add("error", where, "max-points", f"{len(pts)} points; at most {cap} per path"
+                     + ("" if self.extended else " (an extended display allows 256; display.md, Extended drawing)"))
 
         is_node = bound is not None and bound["kind"] == "node"
         is_mutable = is_node and int(bound["index"]) < self.paths
@@ -418,7 +422,7 @@ class FrameLinter:
                 self.add("error", where, "mutable-topology",
                          "mutable outline fill is \"none\" (draws hollow) or an explicit #RRGGBB (stays filled; display.md, "
                          "Artwork). Give it a fill only when its geometry encloses area")
-            extent = self.t["frame"]["pathExtent"]
+            extent = self.t["extended"]["affinePathExtent"] if self.affine else self.t["frame"]["pathExtent"]
             far = max((max(abs(x), abs(y)) for x, y in pts), default=0)
             if far > extent:
                 self.add("error", where, "path-extent",
@@ -591,6 +595,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--fragment", action="store_true", help="artwork fragment: skip the 480 × 220 canvas check")
     ap.add_argument("--two-page", action="store_true", help="two-page header: reserve y 0–38 instead of 0–20")
     ap.add_argument("--own-header", action="store_true", help="the machine draws its own header; allow artwork in the header zone")
+    ap.add_argument("--extended", action="store_true",
+                    help="extended display (SDK 1.20+): up to 32 paths and 256 points; implied when --definition declares an extended key")
     ap.add_argument("--paths", type=int, default=None, help="mutable outlines declared (nodes 0..paths-1); default from --definition, else 0")
     ap.add_argument("--definition", type=Path, help="definition.json: read paths and points from resources.display")
     ap.add_argument("--colour", "--color", action="store_true",
@@ -606,7 +612,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         tokens = load_tokens(args.tokens)
-        paths, points = args.paths or 0, None
+        paths, points, disp = args.paths or 0, None, {}
         if args.definition:
             try:
                 disp = json.loads(args.definition.read_text(encoding="utf-8"))["resources"]["display"]
@@ -616,8 +622,14 @@ def main(argv: list[str] | None = None) -> int:
                 raise LintError(f"can't read resources.display from {args.definition}: {exc}") from exc
             paths = args.paths if args.paths is not None else int(disp.get("paths", 0))
             points = int(disp.get("points", 0)) or None
+        extended = args.extended
+        if args.definition:
+            other = set(disp) & (set(tokens["extended"]["keys"]) - {"paths", "points"})
+            extended = extended or bool(other) or int(disp.get("paths", 0)) > tokens["frame"]["paths"]["max"] \
+                or int(disp.get("points", 0)) > tokens["frame"]["pointsPerPath"]["max"]
+        affine = bool(args.definition and int(disp.get("affine", 0)))
         linter = FrameLinter(tokens, fragment=args.fragment, two_page=args.two_page, own_header=args.own_header, colour=args.colour,
-                             paths=paths, points=points)
+                             paths=paths, points=points, extended=extended, affine=affine)
     except (LintError, KeyError) as exc:
         print(f"lint_frame: {exc}", file=sys.stderr)
         return 2
