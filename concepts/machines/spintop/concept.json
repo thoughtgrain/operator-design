@@ -1,0 +1,78 @@
+{
+  "id": "spintop",
+  "name": "Top",
+  "category": "player",
+  "style": "edge-lit silhouette",
+  "concept": "Notes repeat once per turn of the top, and as it leans the turns take unequal times.",
+  "sounds": "Steady repeats that sway early and late around the beat.",
+  "subject": "A wooden spinning top leaning on its point, with the rings it traces on the floor.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "wobble",
+      "label": "Wobble",
+      "moves": "the top leans further over",
+      "score": 5,
+      "changedPct": 6.98,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.57,
+      "highHalfPct": 6.67,
+      "ok": true
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "moves": "the number of segments on the top and the length of the motion lines round it",
+      "score": 5,
+      "changedPct": 2.98,
+      "floorPct": 2.5,
+      "lowHalfPct": 1.04,
+      "highHalfPct": 2.75,
+      "ok": true
+    },
+    {
+      "id": "weight",
+      "label": "Weight",
+      "moves": "the width of the body, which slows the sway",
+      "score": 3,
+      "changedPct": 6.49,
+      "floorPct": 1.2,
+      "lowHalfPct": 5.4,
+      "highHalfPct": 6.74,
+      "ok": true
+    },
+    {
+      "id": "drift",
+      "label": "Drift",
+      "moves": "the size of the rings traced on the floor, which is how far notes stray from the beat",
+      "score": 3,
+      "changedPct": 3.79,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.17,
+      "highHalfPct": 5.15,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 38,
+    "moving": 38,
+    "changingOutline": 16,
+    "mostInAFrame": 52
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 1,
+    "lintWarningRules": {
+      "legibility": 1
+    },
+    "noteChangedPct": 7.48,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 9.23,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

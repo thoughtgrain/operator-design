@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "shred",
+  "name": "Shred",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "shuffle",
+      "label": "Shuffle",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "slices",
+      "label": "Slices",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 4,
+        "maximum": 20
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "gap",
+      "label": "Gap",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "feed",
+      "label": "Feed",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "shuffle": 0,
+      "slices": 0.4,
+      "gap": 0.2,
+      "feed": 0.3
+    },
+    "Shuffle high": {
+      "shuffle": 0.88,
+      "slices": 0.59,
+      "gap": 0.05,
+      "feed": 0.63
+    },
+    "Shuffle low": {
+      "shuffle": 0.12,
+      "slices": 0.06,
+      "gap": 0.43,
+      "feed": 0.11
+    }
+  },
+  "resources": {
+    "voiceCapacity": 27,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 130,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

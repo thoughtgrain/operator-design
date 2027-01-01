@@ -1,0 +1,76 @@
+{
+  "id": "vane",
+  "name": "Vane",
+  "category": "effect",
+  "style": "detailed line art",
+  "concept": "An autopan: the arrow swings in the wind and the sound moves from side to side with it.",
+  "sounds": "The sound moves between left and right, smoothly or in jumps.",
+  "subject": "An arrow weather vane on a tiled roof ridge with lines of wind behind it.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "rate",
+      "label": "Rate",
+      "moves": "The lines of wind have more waves in them.",
+      "score": 4,
+      "changedPct": 7.76,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.41,
+      "highHalfPct": 7.67,
+      "ok": true
+    },
+    {
+      "id": "width",
+      "label": "Width",
+      "moves": "The arrow gets longer and reaches further to both sides.",
+      "score": 5,
+      "changedPct": 3.31,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.05,
+      "highHalfPct": 3.53,
+      "ok": true
+    },
+    {
+      "id": "centre",
+      "label": "Centre",
+      "moves": "The vane moves along the ridge.",
+      "score": 4,
+      "changedPct": 6.93,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.72,
+      "highHalfPct": 6.65,
+      "ok": true
+    },
+    {
+      "id": "shape",
+      "label": "Shape",
+      "moves": "The wind lines change from round waves to square ones.",
+      "score": 3,
+      "changedPct": 6.5,
+      "floorPct": 1.2,
+      "lowHalfPct": 5.32,
+      "highHalfPct": 5.64,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 96,
+    "moving": 43,
+    "changingOutline": 22,
+    "mostInAFrame": 134
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 10.44,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 15.61,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

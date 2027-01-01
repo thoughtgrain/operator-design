@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "goblet",
+  "name": "Goblet",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "rub",
+      "label": "Rub",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "fill",
+      "label": "Fill",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "size",
+      "label": "Size",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "stem",
+      "label": "Stem",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "rub": 0.35,
+      "fill": 0.4,
+      "size": 0.6,
+      "stem": 0.3
+    },
+    "Rub high": {
+      "rub": 0.88,
+      "fill": 0.73,
+      "size": 0.27,
+      "stem": 0.59
+    },
+    "Rub low": {
+      "rub": 0.12,
+      "fill": 0.07,
+      "size": 0.83,
+      "stem": 0.05
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 25,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

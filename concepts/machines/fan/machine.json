@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "Noise blows through a turning fan, and each blade that passes cuts it once."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "harp",
+  "name": "Harp",
+  "category": "engine",
+  "style": "detailed line art",
+  "concept": "Each note plucks one string of a tuned set, and the other strings ring along with the partials they share with it.",
+  "sounds": "A plucked string with a soft halo of sympathetic ringing that gets wider with more strings.",
+  "subject": "A harp from the side: the curved neck, the slanted soundboard with its felt strip, and the strings between them with the plucked one brightest.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "pluck",
+      "label": "Pluck",
+      "moves": "the pick and the line it plucks along slide from the neck down to the soundboard",
+      "score": 4,
+      "changedPct": 1.92,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.9,
+      "highHalfPct": 1.99,
+      "ok": true
+    },
+    {
+      "id": "strings",
+      "label": "Strings",
+      "moves": "the number of strings",
+      "score": 4,
+      "changedPct": 4.03,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.33,
+      "highHalfPct": 4.75,
+      "ok": true
+    },
+    {
+      "id": "tension",
+      "label": "Tension",
+      "moves": "the neck bows further down and the strings get shorter",
+      "score": 4,
+      "changedPct": 5.7,
+      "floorPct": 1.6,
+      "lowHalfPct": 5.1,
+      "highHalfPct": 4.94,
+      "ok": true
+    },
+    {
+      "id": "damp",
+      "label": "Damp",
+      "moves": "the felt strip reaches along the foot of more strings",
+      "score": 3,
+      "changedPct": 2.92,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.46,
+      "highHalfPct": 1.5,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 85,
+    "moving": 34,
+    "changingOutline": 10,
+    "mostInAFrame": 141
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 5.8,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "anvil",
+      "differsPct": 11.97,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "tines",
+  "name": "Tines",
+  "category": "engine",
+  "style": "bold closed outlines",
+  "concept": "A thumb flicks one metal tine on a wooden box, and its length sets the pitch the box repeats.",
+  "sounds": "A short, warm pluck with a woody knock and a soft metallic edge.",
+  "subject": "A thumb piano from above: a row of tines held down by a bar over a box with a round sound hole.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "every tine gets longer",
+      "score": 5,
+      "changedPct": 5.43,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.27,
+      "highHalfPct": 3.29,
+      "ok": true
+    },
+    {
+      "id": "tines",
+      "label": "Tines",
+      "moves": "the number of tines",
+      "score": 4,
+      "changedPct": 7.28,
+      "floorPct": 1.6,
+      "lowHalfPct": 4.35,
+      "highHalfPct": 9.03,
+      "ok": true
+    },
+    {
+      "id": "spread",
+      "label": "Spread",
+      "moves": "the row of tips goes from a valley to an arch",
+      "score": 3,
+      "changedPct": 4.0,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.54,
+      "highHalfPct": 2.51,
+      "ok": true
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "moves": "the sound hole gets bigger",
+      "score": 3,
+      "changedPct": 1.23,
+      "floorPct": 1.2,
+      "lowHalfPct": 0.66,
+      "highHalfPct": 1.14,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 22,
+    "moving": 19,
+    "changingOutline": 16,
+    "mostInAFrame": 33
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.01,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "anvil",
+      "differsPct": 11.99,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

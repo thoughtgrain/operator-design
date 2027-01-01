@@ -1,0 +1,78 @@
+{
+  "id": "domino",
+  "name": "Domino",
+  "category": "player",
+  "style": "hidden-line 3D",
+  "concept": "A held chord falls like a row of dominoes: each note starts when the tile before it reaches it.",
+  "sounds": "Strummed chords that can rush, drag, swell or fade across their notes.",
+  "subject": "A row of dominoes in perspective, the first few already leaning on the next.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "tiles",
+      "label": "Tiles",
+      "moves": "the number of dominoes in the row",
+      "score": 4,
+      "changedPct": 13.69,
+      "floorPct": 1.6,
+      "lowHalfPct": 11.8,
+      "highHalfPct": 16.59,
+      "ok": true
+    },
+    {
+      "id": "gap",
+      "label": "Gap",
+      "moves": "the distance between dominoes, which is the time between notes",
+      "score": 5,
+      "changedPct": 13.24,
+      "floorPct": 2.5,
+      "lowHalfPct": 12.18,
+      "highHalfPct": 14.03,
+      "ok": true
+    },
+    {
+      "id": "ease",
+      "label": "Ease",
+      "moves": "the tiles bunch up at the far end or at the near end",
+      "score": 3,
+      "changedPct": 11.09,
+      "floorPct": 1.2,
+      "lowHalfPct": 10.24,
+      "highHalfPct": 10.66,
+      "ok": true
+    },
+    {
+      "id": "ramp",
+      "label": "Ramp",
+      "moves": "the tiles grow or shrink along the row, as the velocities do",
+      "score": 4,
+      "changedPct": 12.23,
+      "floorPct": 1.6,
+      "lowHalfPct": 13.67,
+      "highHalfPct": 13.74,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 89,
+    "moving": 89,
+    "changingOutline": 24,
+    "mostInAFrame": 136
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 3,
+    "lintWarningRules": {
+      "near-reversal": 3
+    },
+    "noteChangedPct": 6.17,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 11.44,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

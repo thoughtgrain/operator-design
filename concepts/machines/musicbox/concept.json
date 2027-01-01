@@ -1,0 +1,76 @@
+{
+  "id": "musicbox",
+  "name": "Musicbox",
+  "category": "sequencer",
+  "style": "detailed line art",
+  "concept": "Pins on a turning cylinder lift the teeth of a comb: a pin's place along the cylinder is its pitch and its place around it is its time.",
+  "sounds": "A looping melody of plucked notes that repeats exactly on every turn.",
+  "subject": "A pinned cylinder with a crank, turning under a steel comb.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "the thickness of the cylinder, which is the number of steps in one turn",
+      "score": 4,
+      "changedPct": 19.83,
+      "floorPct": 1.6,
+      "lowHalfPct": 17.47,
+      "highHalfPct": 17.19,
+      "ok": true
+    },
+    {
+      "id": "notes",
+      "label": "Teeth",
+      "moves": "the number of comb teeth, which is the number of pitches",
+      "score": 4,
+      "changedPct": 15.1,
+      "floorPct": 1.6,
+      "lowHalfPct": 9.92,
+      "highHalfPct": 17.25,
+      "ok": true
+    },
+    {
+      "id": "pins",
+      "label": "Pins",
+      "moves": "the number of pins on the cylinder",
+      "score": 5,
+      "changedPct": 4.01,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.14,
+      "highHalfPct": 1.88,
+      "ok": true
+    },
+    {
+      "id": "start",
+      "label": "Start",
+      "moves": "the cylinder turns and carries its pins round",
+      "score": 3,
+      "changedPct": 4.0,
+      "floorPct": 1.2,
+      "lowHalfPct": 4.02,
+      "highHalfPct": 3.89,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 74,
+    "moving": 74,
+    "changingOutline": 58,
+    "mostInAFrame": 124
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.77,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "anvil",
+      "differsPct": 15.98,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

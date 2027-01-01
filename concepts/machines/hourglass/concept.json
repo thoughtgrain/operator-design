@@ -1,0 +1,76 @@
+{
+  "id": "hourglass",
+  "name": "Hourglass",
+  "category": "effect",
+  "style": "detailed line art",
+  "concept": "A freeze: a short piece of the sound is caught and its grains are held in place, so it keeps sounding.",
+  "sounds": "A moment of the sound held as a steady or shimmering texture.",
+  "subject": "An hourglass in a frame, its sand stopped in mid-air below the neck.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "More sand fills the upper glass.",
+      "score": 4,
+      "changedPct": 3.22,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.2,
+      "highHalfPct": 2.73,
+      "ok": true
+    },
+    {
+      "id": "hold",
+      "label": "Hold",
+      "moves": "The heap in the lower glass grows.",
+      "score": 4,
+      "changedPct": 3.43,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.42,
+      "highHalfPct": 2.2,
+      "ok": true
+    },
+    {
+      "id": "grain",
+      "label": "Grain",
+      "moves": "Each grain of sand gets bigger.",
+      "score": 4,
+      "changedPct": 5.82,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.12,
+      "highHalfPct": 5.42,
+      "ok": true
+    },
+    {
+      "id": "spray",
+      "label": "Spray",
+      "moves": "The hanging sand spreads from a thin stream to a wide scatter, and the heap under it flattens.",
+      "score": 3,
+      "changedPct": 2.13,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.41,
+      "highHalfPct": 1.86,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 114,
+    "moving": 103,
+    "changingOutline": 1,
+    "mostInAFrame": 237
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 5.5,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 13.64,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

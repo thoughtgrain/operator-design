@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A freeze: a short piece of the sound is caught and its grains are held in place, so it keeps sounding."
+}

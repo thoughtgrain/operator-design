@@ -1,0 +1,76 @@
+{
+  "id": "gong",
+  "name": "Gong",
+  "category": "drum",
+  "style": "single-weight contour",
+  "concept": "A padded mallet strikes a bronze disc, and the energy spreads slowly from low tones to high ones.",
+  "sounds": "A low bloom that turns into a bright wash and takes seconds to fade.",
+  "subject": "A gong hanging in its frame with a mallet near the face and ripples in the metal.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "size",
+      "label": "Size",
+      "moves": "the gong gets bigger",
+      "score": 5,
+      "changedPct": 10.23,
+      "floorPct": 2.5,
+      "lowHalfPct": 7.93,
+      "highHalfPct": 10.99,
+      "ok": true
+    },
+    {
+      "id": "spot",
+      "label": "Spot",
+      "moves": "the mallet moves from the centre out to the rim",
+      "score": 4,
+      "changedPct": 1.8,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.99,
+      "highHalfPct": 1.92,
+      "ok": true
+    },
+    {
+      "id": "wash",
+      "label": "Wash",
+      "moves": "the number of ripples in the face",
+      "score": 4,
+      "changedPct": 3.81,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.81,
+      "highHalfPct": 4.94,
+      "ok": true
+    },
+    {
+      "id": "boss",
+      "label": "Boss",
+      "moves": "the raised centre gets wider",
+      "score": 3,
+      "changedPct": 5.06,
+      "floorPct": 1.2,
+      "lowHalfPct": 4.65,
+      "highHalfPct": 5.59,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 44,
+    "moving": 41,
+    "changingOutline": 9,
+    "mostInAFrame": 48
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 5.41,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 12.97,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

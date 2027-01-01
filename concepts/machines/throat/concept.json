@@ -1,0 +1,76 @@
+{
+  "id": "throat",
+  "name": "Throat",
+  "category": "engine",
+  "style": "cutaway section",
+  "concept": "A pair of vocal folds makes a buzz, and the shape of the throat, tongue and lips filters it into a vowel.",
+  "sounds": "A sung vowel that moves between ah, ee and oo as the tongue and lips move.",
+  "subject": "A vocal tract cut open from the side, folds on the left and lips on the right, with air flowing through it.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "tongue",
+      "label": "Tongue",
+      "moves": "the tongue rises and narrows the passage",
+      "score": 5,
+      "changedPct": 7.05,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.2,
+      "highHalfPct": 6.15,
+      "ok": true
+    },
+    {
+      "id": "place",
+      "label": "Place",
+      "moves": "the hump of the tongue moves from the back to the front",
+      "score": 5,
+      "changedPct": 11.0,
+      "floorPct": 2.5,
+      "lowHalfPct": 8.67,
+      "highHalfPct": 8.95,
+      "ok": true
+    },
+    {
+      "id": "lips",
+      "label": "Lips",
+      "moves": "the lips open",
+      "score": 4,
+      "changedPct": 2.46,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.06,
+      "highHalfPct": 2.14,
+      "ok": true
+    },
+    {
+      "id": "breath",
+      "label": "Breath",
+      "moves": "the folds stand further apart and the air lines turn wavy",
+      "score": 3,
+      "changedPct": 9.22,
+      "floorPct": 1.2,
+      "lowHalfPct": 7.35,
+      "highHalfPct": 7.23,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 102,
+    "moving": 66,
+    "changingOutline": 15,
+    "mostInAFrame": 102
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 8.28,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 17.17,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

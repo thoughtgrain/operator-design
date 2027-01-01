@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220">
+<rect x="0" y="0" width="480" height="220" fill="#000000" stroke="none"/>
+<rect x="0" y="0" width="60" height="20" fill="#000000" stroke="none"/>
+<rect x="60" y="0" width="60" height="20" fill="#323232" stroke="none"/>
+<rect x="120" y="0" width="60" height="20" fill="#4B4B4B" stroke="none"/>
+<rect x="180" y="0" width="60" height="20" fill="#646464" stroke="none"/>
+<rect x="240" y="0" width="60" height="20" fill="#7D7D7D" stroke="none"/>
+<rect x="300" y="0" width="60" height="20" fill="#969696" stroke="none"/>
+<rect x="360" y="0" width="60" height="20" fill="#AFAFAF" stroke="none"/>
+<rect x="420" y="0" width="60" height="20" fill="#CDCDCD" stroke="none"/>
+<text transform="matrix(1 0 0 1 5 10)" fill="#CBCBCB" stroke="none" font-family="UniversNextPro-Light" font-size="10px">length</text>
+<text transform="matrix(1 0 0 1 65 17.44)" fill="#CBCBCB" stroke="none" font-family="UniversNextPro-Light" font-size="20px">59</text>
+<text transform="matrix(1 0 0 1 125 10)" fill="#CBCBCB" stroke="none" font-family="UniversNextPro-Light" font-size="10px">tines</text>
+<text transform="matrix(1 0 0 1 185 17.44)" fill="#CBCBCB" stroke="none" font-family="UniversNextPro-Light" font-size="20px">11</text>
+<text transform="matrix(1 0 0 1 245 10)" fill="#000000" stroke="none" font-family="UniversNextPro-Light" font-size="10px">spread</text>
+<text transform="matrix(1 0 0 1 305 17.44)" fill="#000000" stroke="none" font-family="UniversNextPro-Light" font-size="20px">00</text>
+<text transform="matrix(1 0 0 1 365 10)" fill="#000000" stroke="none" font-family="UniversNextPro-Light" font-size="10px">body</text>
+<text transform="matrix(1 0 0 1 425 17.44)" fill="#000000" stroke="none" font-family="UniversNextPro-Light" font-size="20px">50</text>
+<path d="m92 122 296 0 16 92-328 0z" fill="#000000" stroke="#969696" stroke-width="2"/>
+<circle cx="240" cy="176" r="19" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m245 160.9 10.1 10.1 .8-.8-10.1-10.1z" fill="#646464" stroke="none"/>
+<path d="m237.2 160.2 18.6 18.6 .8-.8-18.6-18.6z" fill="#646464" stroke="none"/>
+<path d="m231.8 161.9 22.3 22.3 .8-.8-22.3-22.3z" fill="#646464" stroke="none"/>
+<path d="m227.8 164.9 23.3 23.3 .8-.8-23.3-23.3z" fill="#646464" stroke="none"/>
+<path d="m224.9 169.1 22 22 .8-.8-22-22z" fill="#646464" stroke="none"/>
+<path d="m223.3 174.6 18.1 18.1 .8-.8-18.1-18.1z" fill="#646464" stroke="none"/>
+<path d="m224.6 183 8.4 8.4 .8-.8-8.4-8.4z" fill="#646464" stroke="none"/>
+<path d="m100 148 0-106.8 4-6 8 0 4 6 0 106.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m126.4 148 0-98.3 4-6 8 0 4 6 0 98.3z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m152.8 148 0-89.8 4-6 8 0 4 6 0 89.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m179.2 148 0-81.3 4-6 8 0 4 6 0 81.3z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m205.6 148 0-72.8 4-6 8 0 4 6 0 72.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m232 148 0-64.3 4-6 8 0 4 6 0 64.3z" fill="#000000" stroke="#CDCDCD" stroke-width="2"/>
+<path d="m258.4 148 0-72.8 4-6 8 0 4 6 0 72.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m284.8 148 0-81.3 4-6 8 0 4 6 0 81.3z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m311.2 148 0-89.8 4-6 8 0 4 6 0 89.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m337.6 148 0-98.3 4-6 8 0 4 6 0 98.3z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m364 148 0-106.8 4-6 8 0 4 6 0 106.8z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m98 128 284 0 2 8-288 0z" fill="#000000" stroke="#AFAFAF" stroke-width="2"/>
+<path d="m96 142 288 0 1 5-290 0z" fill="#000000" stroke="#7D7D7D" stroke-width="1.5"/>
+</svg>

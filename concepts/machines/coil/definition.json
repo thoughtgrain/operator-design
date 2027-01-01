@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "coil",
+  "name": "Coil",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "turns",
+      "label": "Turns",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 3,
+        "maximum": 13
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "ratio",
+      "label": "Stretch",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -50,
+        "maximum": 50
+      },
+      "unit": "cents",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "taper",
+      "label": "Taper",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "depth": 0.5,
+      "turns": 0.4,
+      "ratio": 0.5,
+      "taper": 0
+    },
+    "Depth high": {
+      "depth": 0.88,
+      "turns": 0.73,
+      "ratio": 0.17,
+      "taper": 0.33
+    },
+    "Depth low": {
+      "depth": 0.12,
+      "turns": 0.22,
+      "ratio": 0.81,
+      "taper": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 44,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

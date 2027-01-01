@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "One wire carries the tone and a coil wound round it bends that tone's pitch at audio rate."
+}

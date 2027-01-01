@@ -1,0 +1,76 @@
+{
+  "id": "goblet",
+  "name": "Goblet",
+  "category": "engine",
+  "style": "bold closed outlines",
+  "concept": "A wet finger circling the rim of a glass sticks and slips, and the rim rings at the pitch the water sets.",
+  "sounds": "A glassy tone that fades in slowly and beats a little against itself.",
+  "subject": "A wine glass from the side with water in the bowl and a fingertip on its rim.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "rub",
+      "label": "Rub",
+      "moves": "the finger travels round the rim and the rim bends into more waves",
+      "score": 4,
+      "changedPct": 2.46,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.06,
+      "highHalfPct": 2.27,
+      "ok": true
+    },
+    {
+      "id": "fill",
+      "label": "Fill",
+      "moves": "the water rises in the bowl",
+      "score": 4,
+      "changedPct": 3.3,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.89,
+      "highHalfPct": 2.48,
+      "ok": true
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "moves": "the bowl gets wider and deeper",
+      "score": 5,
+      "changedPct": 6.68,
+      "floorPct": 2.5,
+      "lowHalfPct": 5.34,
+      "highHalfPct": 6.97,
+      "ok": true
+    },
+    {
+      "id": "stem",
+      "label": "Stem",
+      "moves": "the stem and foot get thicker",
+      "score": 2,
+      "changedPct": 1.59,
+      "floorPct": 0.8,
+      "lowHalfPct": 1.29,
+      "highHalfPct": 1.34,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 15,
+    "moving": 15,
+    "changingOutline": 10,
+    "mostInAFrame": 25
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 3.28,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 8.3,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

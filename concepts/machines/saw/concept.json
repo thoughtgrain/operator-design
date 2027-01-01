@@ -1,0 +1,76 @@
+{
+  "id": "saw",
+  "name": "Saw",
+  "category": "engine",
+  "style": "bold closed outlines",
+  "concept": "A steel blade bent into an S rings at one pitch, set by how far it's bent, and a bow keeps it ringing.",
+  "sounds": "A thin, singing tone close to a sine, with a slow vibrato and a little bow noise at the edge.",
+  "subject": "A hand saw bent into an S, handle on the left, with a violin bow drawn across its toothed edge.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "bend",
+      "label": "Bend",
+      "moves": "the blade goes from nearly flat to a deep S",
+      "score": 5,
+      "changedPct": 7.33,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.67,
+      "highHalfPct": 6.95,
+      "ok": true
+    },
+    {
+      "id": "bow",
+      "label": "Bow",
+      "moves": "the bow moves from the handle end to the tip",
+      "score": 4,
+      "changedPct": 1.74,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.74,
+      "highHalfPct": 1.74,
+      "ok": true
+    },
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "the blade gets longer",
+      "score": 4,
+      "changedPct": 7.21,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.6,
+      "highHalfPct": 7.06,
+      "ok": true
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "moves": "the number of teeth along the lower edge",
+      "score": 3,
+      "changedPct": 1.82,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.58,
+      "highHalfPct": 1.99,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 24,
+    "moving": 24,
+    "changingOutline": 22,
+    "mostInAFrame": 49
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.76,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 8.3,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

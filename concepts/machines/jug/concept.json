@@ -1,0 +1,78 @@
+{
+  "id": "jug",
+  "name": "Jug",
+  "category": "engine",
+  "style": "cutaway section",
+  "concept": "Air blown across the mouth of a jug makes the air inside it bounce at one pitch, set by the space above the water.",
+  "sounds": "A round, breathy low tone that rises as the jug fills.",
+  "subject": "A stoneware jug cut open to show the water level, with five lines of breath streaming off its mouth.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "fill",
+      "label": "Fill",
+      "moves": "the water level rises",
+      "score": 5,
+      "changedPct": 5.21,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.12,
+      "highHalfPct": 3.44,
+      "ok": true
+    },
+    {
+      "id": "breath",
+      "label": "Breath",
+      "moves": "the lines of air reach further and spread apart",
+      "score": 4,
+      "changedPct": 2.28,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.34,
+      "highHalfPct": 2.33,
+      "ok": true
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "moves": "the whole jug grows from its base",
+      "score": 5,
+      "changedPct": 7.92,
+      "floorPct": 2.5,
+      "lowHalfPct": 7.25,
+      "highHalfPct": 7.91,
+      "ok": true
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "moves": "the neck gets wider",
+      "score": 4,
+      "changedPct": 3.7,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.03,
+      "highHalfPct": 3.04,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 15,
+    "moving": 15,
+    "changingOutline": 5,
+    "mostInAFrame": 25
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 1,
+    "lintWarningRules": {
+      "header-zone": 1
+    },
+    "noteChangedPct": 2.98,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 9.19,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

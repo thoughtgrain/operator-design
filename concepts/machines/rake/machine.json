@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "One note splits into several saw waves, one for each tine, and detune fans them apart."
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A hammer strikes a block of iron, and the place it lands picks which of the block's tones ring."
+}

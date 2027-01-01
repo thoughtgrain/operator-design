@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "carom",
+  "name": "Carom",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "bounces",
+      "label": "Bounces",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "angle",
+      "label": "Angle",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 17,
+        "maximum": 72
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "table",
+      "label": "Table",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "start",
+      "label": "Start",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "bounces": 0.45,
+      "angle": 0.45,
+      "table": 0.45,
+      "start": 0.45
+    },
+    "Bounces high": {
+      "bounces": 0.88,
+      "angle": 0.78,
+      "table": 0.12,
+      "start": 0.77
+    },
+    "Bounces low": {
+      "bounces": 0.12,
+      "angle": 0.2,
+      "table": 0.69,
+      "start": 0.2
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 90,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

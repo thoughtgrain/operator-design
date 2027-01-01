@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "Each arc is one held note, and every ball that lands in a cup plays it; each arc carries one more ball than the last."
+}

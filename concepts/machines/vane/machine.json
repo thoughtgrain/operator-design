@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "An autopan: the arrow swings in the wind and the sound moves from side to side with it."
+}

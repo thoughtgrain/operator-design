@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "id": "musicbox",
+  "name": "Musicbox",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "length",
+      "label": "Length",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 8,
+        "maximum": 64
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "notes",
+      "label": "Teeth",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 8,
+        "maximum": 30
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "pins",
+      "label": "Pins",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 6,
+        "maximum": 50
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "start",
+      "label": "Start",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "length": 0.45,
+      "notes": 0.45,
+      "pins": 0.45,
+      "start": 0.45
+    },
+    "Length high": {
+      "length": 0.88,
+      "notes": 0.71,
+      "pins": 0.14,
+      "start": 0.68
+    },
+    "Length low": {
+      "length": 0.12,
+      "notes": 0.12,
+      "pins": 0.73,
+      "start": 0.19
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 124,
+      "texts": 0,
+      "palette": 8
+    },
+    "trackControl": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "unique": true,
+      "aux": [
+        "externalCv"
+      ],
+      "writes": [
+        "play"
+      ]
+    }
+  }
+}

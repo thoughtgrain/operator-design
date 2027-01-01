@@ -1,0 +1,56 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026-2027 Brian Hinton
+
+The drawings, guidelines and records in this repository are licensed under the
+Creative Commons Attribution 4.0 International License. The license, in full:
+
+  https://creativecommons.org/licenses/by/4.0/
+
+You can share and adapt them for any purpose, commercial included, as long as
+you give credit, link to the license and say if you changed anything. A line
+like this does it:
+
+  "operator-design" by Brian Hinton, https://github.com/thoughtgrain/operator-design,
+  licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+What this covers
+  - drawings: frames, contact sheets, artwork fragments, previews and videos in
+    screens/, library/, concepts/, training/ and docs/images/
+  - guidelines: the Markdown in the repository, opxy/tokens.json and
+    opxy/catalog.json
+  - records: briefs, passes, candidates, reviews, audits and proposals
+
+What it doesn't
+  - Code (Python, Rust, C++, JavaScript, HTML, CSS, build files) and machine
+    definitions (definition.json, machine.json). Those are MIT, in LICENSE.
+  - Library entries whose card says MIT were shared under MIT first and still
+    are. Use them under either license.
+
+Teenage Engineering
+  teenage engineering owns the OP-XY name, the device, its interface design and
+  its own artwork. Nothing here licenses any of that. Both licenses cover only
+  this project's own code, drawings and writing. Where a preview redraws the
+  stock header so a drawing can be judged in place, that header's design is
+  still theirs, and so are the words quoted from their guide. This is an
+  unofficial passion project, not affiliated with or endorsed by teenage
+  engineering. No stock artwork is included.
+
+Not licensed here (all rights stay with whoever holds them)
+  - opxy/reference/*.jpg: a screen capture and two pictures of an OP-XY screen.
+    Who made what's in them isn't settled, and they show the device and its
+    interface.
+  - Work made directly from those two pictures: screens/toro/ink/ and
+    screens/toro/concepts/i2-trace/ and board-trace.png.
+  - Univers Next Pro Light. The frames name it; the font isn't included and
+    you need your own license for it.
+  - Other people's work that the documents link to. It's linked, not copied,
+    and keeps its own terms.
+
+Third-party code
+  - open-xy, MIT, Copyright (c) 2026 Open-XY contributors
+    (https://github.com/etcetc000/open-xy). The definition checker follows its
+    validator's rules, and the preview header follows its screen template. The
+    permission text is the same as in LICENSE.
+  - The Rust crates named in Cargo.lock are downloaded when you build, each
+    under its own license.

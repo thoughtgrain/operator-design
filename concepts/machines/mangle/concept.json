@@ -1,0 +1,79 @@
+{
+  "id": "mangle",
+  "name": "Mangle",
+  "category": "effect",
+  "style": "hidden-line 3D",
+  "concept": "A saturator: two rollers flatten the tops and bottoms of the wave that is fed between them.",
+  "sounds": "Added harmonics, from light warmth to hard, squared-off distortion.",
+  "subject": "A sheet shaped like a wave passing between the two rollers of a laundry mangle and coming out flat-topped.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "drive",
+      "label": "Drive",
+      "moves": "The wave going in gets taller.",
+      "score": 5,
+      "changedPct": 7.42,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.27,
+      "highHalfPct": 6.25,
+      "ok": true
+    },
+    {
+      "id": "press",
+      "label": "Press",
+      "moves": "The rollers close and the wave coming out gets flatter.",
+      "score": 5,
+      "changedPct": 10.41,
+      "floorPct": 2.5,
+      "lowHalfPct": 8.87,
+      "highHalfPct": 9.62,
+      "ok": true
+    },
+    {
+      "id": "bias",
+      "label": "Bias",
+      "moves": "The wave going in sits higher, so its top is flattened more than its bottom.",
+      "score": 3,
+      "changedPct": 7.28,
+      "floorPct": 1.2,
+      "lowHalfPct": 6.8,
+      "highHalfPct": 6.21,
+      "ok": true
+    },
+    {
+      "id": "knee",
+      "label": "Knee",
+      "moves": "The rollers grow and the wave is flattened more gradually.",
+      "score": 2,
+      "changedPct": 6.04,
+      "floorPct": 0.8,
+      "lowHalfPct": 5.12,
+      "highHalfPct": 6.22,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 214,
+    "moving": 211,
+    "changingOutline": 90,
+    "mostInAFrame": 226
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 18,
+    "lintWarningRules": {
+      "near-reversal": 15,
+      "legibility": 3
+    },
+    "noteChangedPct": 9.25,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 12.55,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

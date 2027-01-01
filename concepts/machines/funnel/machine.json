@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A band narrower: a wide signal goes in at the mouth and only a narrow band leaves by the spout."
+}

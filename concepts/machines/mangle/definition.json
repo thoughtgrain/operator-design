@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "mangle",
+  "name": "Mangle",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "drive",
+      "label": "Drive",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 36
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "press",
+      "label": "Press",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "bias",
+      "label": "Bias",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "knee",
+      "label": "Knee",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "drive": 0.3,
+      "press": 0.5,
+      "bias": 0,
+      "knee": 0.5
+    },
+    "Drive high": {
+      "drive": 0.88,
+      "press": 0.72,
+      "bias": 0.25,
+      "knee": 0.73
+    },
+    "Drive low": {
+      "drive": 0.12,
+      "press": 0.22,
+      "bias": 0,
+      "knee": 0.21
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 226,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

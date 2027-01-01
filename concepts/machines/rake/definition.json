@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "rake",
+  "name": "Rake",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "detune",
+      "label": "Detune",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 50
+      },
+      "unit": "cents",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "voices",
+      "label": "Voices",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 2,
+        "maximum": 11
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "drag",
+      "label": "Drag",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "detune": 0.45,
+      "voices": 0.5,
+      "depth": 0.3,
+      "drag": 0
+    },
+    "Detune high": {
+      "detune": 0.88,
+      "voices": 0.72,
+      "depth": 0.06,
+      "drag": 0.18
+    },
+    "Detune low": {
+      "detune": 0.12,
+      "voices": 0.22,
+      "depth": 0.6,
+      "drag": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 80,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

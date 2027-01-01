@@ -1,0 +1,78 @@
+{
+  "id": "train",
+  "name": "Train",
+  "category": "sequencer",
+  "style": "detailed line art",
+  "concept": "Each car of the train is a step, and it plays when it passes the middle of the trestle.",
+  "sounds": "A rolling step pattern whose accents shift against the beat.",
+  "subject": "A steam engine pulling hoppers, log wagons and box cars across a timber trestle.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "steps",
+      "label": "Cars",
+      "moves": "the number of cars in the train",
+      "score": 5,
+      "changedPct": 9.01,
+      "floorPct": 2.5,
+      "lowHalfPct": 9.29,
+      "highHalfPct": 9.58,
+      "ok": true
+    },
+    {
+      "id": "load",
+      "label": "Load",
+      "moves": "the height of the load in every car, which is its velocity",
+      "score": 4,
+      "changedPct": 3.18,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.83,
+      "highHalfPct": 2.2,
+      "ok": true
+    },
+    {
+      "id": "beats",
+      "label": "Beats",
+      "moves": "the number of trestle legs, which is the number of accents in the bar",
+      "score": 4,
+      "changedPct": 10.37,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.71,
+      "highHalfPct": 12.82,
+      "ok": true
+    },
+    {
+      "id": "shift",
+      "label": "Shift",
+      "moves": "the whole train moves along the trestle",
+      "score": 3,
+      "changedPct": 9.94,
+      "floorPct": 1.2,
+      "lowHalfPct": 10.0,
+      "highHalfPct": 10.52,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 205,
+    "moving": 150,
+    "changingOutline": 19,
+    "mostInAFrame": 265
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 54,
+    "lintWarningRules": {
+      "legibility": 54
+    },
+    "noteChangedPct": 8.95,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 19.34,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

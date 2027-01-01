@@ -1,0 +1,78 @@
+{
+  "id": "anvil",
+  "name": "Anvil",
+  "category": "drum",
+  "style": "bold closed outlines",
+  "concept": "A hammer strikes a block of iron, and the place it lands picks which of the block's tones ring.",
+  "sounds": "A hard metal clank, from a dull knock on the body to a bright ring near the horn.",
+  "subject": "A blacksmith's anvil from the side with a hammer raised over its face.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "force",
+      "label": "Force",
+      "moves": "the hammer is held higher and the sparks fly further",
+      "score": 4,
+      "changedPct": 2.78,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.51,
+      "highHalfPct": 2.51,
+      "ok": true
+    },
+    {
+      "id": "spot",
+      "label": "Spot",
+      "moves": "the hammer moves along the face",
+      "score": 5,
+      "changedPct": 2.93,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.96,
+      "highHalfPct": 2.91,
+      "ok": true
+    },
+    {
+      "id": "mass",
+      "label": "Mass",
+      "moves": "the whole anvil gets bigger",
+      "score": 4,
+      "changedPct": 7.7,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.14,
+      "highHalfPct": 7.7,
+      "ok": true
+    },
+    {
+      "id": "horn",
+      "label": "Horn",
+      "moves": "the horn gets longer",
+      "score": 3,
+      "changedPct": 1.24,
+      "floorPct": 1.2,
+      "lowHalfPct": 0.75,
+      "highHalfPct": 1.1,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 30,
+    "moving": 30,
+    "changingOutline": 1,
+    "mostInAFrame": 37
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 3,
+    "lintWarningRules": {
+      "legibility": 3
+    },
+    "noteChangedPct": 2.93,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 8.41,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

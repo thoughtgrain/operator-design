@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "Notes repeat once per turn of the top, and as it leans the turns take unequal times."
+}

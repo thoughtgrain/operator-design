@@ -1,0 +1,76 @@
+{
+  "id": "carousel",
+  "name": "Carousel",
+  "category": "sampler",
+  "style": "hidden-line 3D",
+  "concept": "Slices of the sample sit in the slots of a slide tray, and a note shows the slide at the front.",
+  "sounds": "One slice per note, with a soft click as the tray moves on.",
+  "subject": "A round slide tray seen from above and in front, with the front slide raised and the sample drawn on it.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "slide",
+      "label": "Slide",
+      "moves": "the tray turns and another slide comes to the front",
+      "score": 5,
+      "changedPct": 5.98,
+      "floorPct": 2.5,
+      "lowHalfPct": 7.46,
+      "highHalfPct": 7.42,
+      "ok": true
+    },
+    {
+      "id": "slots",
+      "label": "Slots",
+      "moves": "the number of slides in the tray",
+      "score": 4,
+      "changedPct": 5.07,
+      "floorPct": 1.6,
+      "lowHalfPct": 4.67,
+      "highHalfPct": 7.21,
+      "ok": true
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "moves": "the slides get taller",
+      "score": 4,
+      "changedPct": 3.98,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.15,
+      "highHalfPct": 2.78,
+      "ok": true
+    },
+    {
+      "id": "tilt",
+      "label": "Tilt",
+      "moves": "the tray tips towards you",
+      "score": 3,
+      "changedPct": 10.19,
+      "floorPct": 1.2,
+      "lowHalfPct": 8.47,
+      "highHalfPct": 9.74,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 20,
+    "moving": 20,
+    "changingOutline": 17,
+    "mostInAFrame": 32
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 7.38,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 9.14,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

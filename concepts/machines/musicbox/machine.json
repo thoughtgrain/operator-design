@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "Pins on a turning cylinder lift the teeth of a comb: a pin's place along the cylinder is its pitch and its place around it is its time."
+}

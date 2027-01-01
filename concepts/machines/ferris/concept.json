@@ -1,0 +1,76 @@
+{
+  "id": "ferris",
+  "name": "Ferris",
+  "category": "player",
+  "style": "detailed line art",
+  "concept": "Each car is one note of the held chord, and its height on the turning wheel sets its pitch as it passes the start point.",
+  "sounds": "An arpeggio that climbs and falls in a smooth circle instead of a straight up or down run.",
+  "subject": "A ferris wheel on two lattice legs, with a hanging car for every note.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "cars",
+      "label": "Cars",
+      "moves": "the number of cars and spokes on the wheel",
+      "score": 4,
+      "changedPct": 6.83,
+      "floorPct": 1.6,
+      "lowHalfPct": 5.15,
+      "highHalfPct": 8.18,
+      "ok": true
+    },
+    {
+      "id": "range",
+      "label": "Range",
+      "moves": "the radius of the wheel, in octaves covered",
+      "score": 5,
+      "changedPct": 8.4,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.57,
+      "highHalfPct": 8.39,
+      "ok": true
+    },
+    {
+      "id": "start",
+      "label": "Start",
+      "moves": "the wheel turns, carrying the bright first car round",
+      "score": 3,
+      "changedPct": 8.14,
+      "floorPct": 1.2,
+      "lowHalfPct": 7.57,
+      "highHalfPct": 7.52,
+      "ok": true
+    },
+    {
+      "id": "gate",
+      "label": "Gate",
+      "moves": "the size of every car",
+      "score": 4,
+      "changedPct": 4.39,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.48,
+      "highHalfPct": 4.58,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 75,
+    "moving": 58,
+    "changingOutline": 31,
+    "mostInAFrame": 101
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 7.78,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 11.94,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

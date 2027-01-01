@@ -190,7 +190,7 @@ Pick stock when: no physical or diagrammatic subject exists, the controls are in
 - **A ring around a point on the screen's edge is half off-screen.** Accept it or move the centre; no camera angle fixes it.
 - **Too many planets for the orbits.** Guarantee spacing only for the ones that carry meaning; let the rest step out of view while they would touch.
 - **Links across the whole screen.** Keep links within one orbit and one phrase; when the sequence changes orbit, flash the planet instead.
-- **Where it runs.** The stock player page is 24 on/off dots and binds no nodes, so this can't draw there. From SDK 1.9 a player can run instead as a track-control synth on aux track 12 with its own page, which can (`constraints.md`, Which machines draw a screen). Say which in the handoff.
+- **Where it runs.** The stock player page is 24 on/off dots and binds no nodes, so this can't draw there. A player that declares `resources.display` draws its own page, which can; so can a controller on aux track 12 (`constraints.md`, Which machines draw a screen). Say which in the handoff.
 
 ## P13 · Capture
 
@@ -210,7 +210,7 @@ Pick stock when: no physical or diagrammatic subject exists, the controls are in
 - **A thump per hit flashes.** Pace event effects (one per ~0.34 s) so a fast roll can't exceed 3 flashes a second.
 - **Not every control has a twin in the metaphor.** Dens and Crpt map onto the black hole; Scal and Kit don't. Forcing them into the scenery (cells in the arch, pads in the under-ring) looked bolted on. Give them a plain keyboard in a corner instead, drawn from C so each one is a shape: the scale's notes on one octave (lower left), swapped in drum mode for the kit as a spacing ruler (lower right): each pad a tick at its interval, repeats stacked. Name settings for what they are (`stack`, `roll`, `fill`, `clust`), not by number. A drawn drum kit was tried and rejected: the kits are note patterns, not instruments.
 - **Two-state switches and the half-step rule.** An off/on enum moves all at once; see the audit's note.
-- **Where it runs.** Not on the stock player page, which binds no nodes; as a track-control synth on aux track 12 (SDK 1.9), with its own page, it can.
+- **Where it runs.** Not on the stock player page, which binds no nodes; as a player with its own drawn page, or a controller on aux track 12, it can.
 
 ## P14 · Loom
 
@@ -229,7 +229,7 @@ Pick stock when: no physical or diagrammatic subject exists, the controls are in
 
 - **Slabs are expensive.** Three faces each; a full loom passes the node budget quickly. Flat tops for older rows, or fewer rows.
 - **Wide shapes crowd.** Sixteen steps of slabs plus repeats or six rows get dense; keep one layer of detail per page.
-- **Where it runs.** Not on the stock player page (24 dots, no bound nodes); as a track-control synth on aux track 12 (SDK 1.9), with its own page, it can, as P12 and P13 can.
+- **Where it runs.** Not on the stock player page (24 dots, no bound nodes); as a player with its own drawn page, or a controller on aux track 12, it can, as P12 and P13 can.
 
 ## P15 · Cell field
 
@@ -254,7 +254,7 @@ Pick stock when: no physical or diagrammatic subject exists, the controls are in
 ## P8 · Headers
 
 - **Stock header (≤ 4 controls).** Do nothing; artwork starts below y 20.
-- **Two pages (5–8 controls).** Use `page_header.hpp`; reserve y 0–38. Page 1 is what's played most. Repeat a page-1 control on page 2 where there's no alternate; never add filler.
+- **Two pages (5–8 controls).** Use `opxy/ui/ParameterHeader.hpp`; reserve y 0–38. Page 1 is what's played most. Repeat a page-1 control on page 2 where there's no alternate; never add filler.
 - **Own header.** Only when the header itself needs to show something stock can't. Cover y 0–20 and rebuild it with nodes and text slots; this uses every text slot, so budget for it.
 
 ---
@@ -269,6 +269,6 @@ These are the motions I reach for, all short, decelerating, and answered by the 
 | Strike | note on | a part kicks then settles (striker, membrane) | Restart on each note serial |
 | Sustain | held notes | motion marks or a gentle oscillation while `held` | Runs as long as notes are held, then releases |
 | Release | hold ended | ease back to rest | Same 0.15–0.2 s |
-| Page grow | encoder press | edited row grows to 20 px and onto the bar | `page_header.hpp` does this |
+| Page grow | encoder press | edited row grows to 20 px and onto the bar | `ParameterHeader` does this |
 
 Nothing moves at rest. If a screen looks dead when idle, the subject is too weak, not the motion too little.

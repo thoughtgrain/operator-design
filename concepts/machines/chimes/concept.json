@@ -1,0 +1,76 @@
+{
+  "id": "chimes",
+  "name": "Chimes",
+  "category": "drum",
+  "style": "bold closed outlines",
+  "concept": "A hammer strikes one of a row of hanging tubes, and each tube rings at a pitch set by its length.",
+  "sounds": "Clear tubular bells with a slow beat between their upper tones.",
+  "subject": "A row of tubes hanging from a bar, graded by length, with a hammer at the one being struck.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "spot",
+      "label": "Spot",
+      "moves": "the hammer moves to another tube, and that tube is the bright one",
+      "score": 5,
+      "changedPct": 2.77,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.16,
+      "highHalfPct": 3.11,
+      "ok": true
+    },
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "every tube gets longer",
+      "score": 5,
+      "changedPct": 4.3,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.6,
+      "highHalfPct": 2.43,
+      "ok": true
+    },
+    {
+      "id": "tubes",
+      "label": "Tubes",
+      "moves": "the number of tubes",
+      "score": 4,
+      "changedPct": 15.41,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.37,
+      "highHalfPct": 18.11,
+      "ok": true
+    },
+    {
+      "id": "grade",
+      "label": "Grade",
+      "moves": "the tubes on the left get longer than those on the right",
+      "score": 4,
+      "changedPct": 2.85,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.79,
+      "highHalfPct": 1.69,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 53,
+    "moving": 50,
+    "changingOutline": 31,
+    "mostInAFrame": 78
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.55,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 14.33,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

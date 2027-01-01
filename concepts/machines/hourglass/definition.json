@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "hourglass",
+  "name": "Hourglass",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "length",
+      "label": "Length",
+      "default": 0.65,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 20,
+        "maximum": 2000
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "hold",
+      "label": "Hold",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.2,
+        "maximum": 30
+      },
+      "unit": "s",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 2,
+      "id": "grain",
+      "label": "Grain",
+      "default": 0.4,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 5,
+        "maximum": 200
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "spray",
+      "label": "Spray",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "length": 0.65,
+      "hold": 0.5,
+      "grain": 0.4,
+      "spray": 0.4
+    },
+    "Length high": {
+      "length": 0.88,
+      "hold": 0.77,
+      "grain": 0.15,
+      "spray": 0.68
+    },
+    "Length low": {
+      "length": 0.12,
+      "hold": 0.28,
+      "grain": 0.7,
+      "spray": 0.19
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 1,
+      "points": 64,
+      "nodes": 237,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

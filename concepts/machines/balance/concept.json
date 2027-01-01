@@ -1,0 +1,76 @@
+{
+  "id": "balance",
+  "name": "Balance",
+  "category": "function",
+  "style": "bold closed outlines",
+  "concept": "Two tracks sit in two pans: tipping the beam crossfades between them, and moving weights across trades their notes.",
+  "sounds": "One part turning into another by level, by swapped notes, or both.",
+  "subject": "A two-pan balance, with square weights for one track and round hatched ones for the other.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "mix",
+      "label": "Mix",
+      "moves": "the beam tips and one pan rises as the other drops",
+      "score": 5,
+      "changedPct": 14.83,
+      "floorPct": 2.5,
+      "lowHalfPct": 13.72,
+      "highHalfPct": 13.69,
+      "ok": true
+    },
+    {
+      "id": "trade",
+      "label": "Trade",
+      "moves": "square and round weights change pans",
+      "score": 5,
+      "changedPct": 4.14,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.1,
+      "highHalfPct": 2.04,
+      "ok": true
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "moves": "the number of weights in each pan",
+      "score": 4,
+      "changedPct": 4.99,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.97,
+      "highHalfPct": 4.07,
+      "ok": true
+    },
+    {
+      "id": "curve",
+      "label": "Curve",
+      "moves": "the beam slides over its pivot, making one arm longer",
+      "score": 3,
+      "changedPct": 12.29,
+      "floorPct": 1.2,
+      "lowHalfPct": 10.94,
+      "highHalfPct": 10.99,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 61,
+    "moving": 56,
+    "changingOutline": 3,
+    "mostInAFrame": 89
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 12.87,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 13.21,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

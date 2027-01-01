@@ -596,7 +596,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--two-page", action="store_true", help="two-page header: reserve y 0–38 instead of 0–20")
     ap.add_argument("--own-header", action="store_true", help="the machine draws its own header; allow artwork in the header zone")
     ap.add_argument("--extended", action="store_true",
-                    help="extended display (SDK 1.20+): up to 32 paths and 256 points; implied when --definition declares an extended key")
+                    help="extended display: up to 32 paths and 256 points a path (256 in all, which lint_definition.py checks); implied when --definition declares an extended key")
     ap.add_argument("--paths", type=int, default=None, help="mutable outlines declared (nodes 0..paths-1); default from --definition, else 0")
     ap.add_argument("--definition", type=Path, help="definition.json: read paths and points from resources.display")
     ap.add_argument("--colour", "--color", action="store_true",

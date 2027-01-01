@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "abacus",
+  "name": "Abacus",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "voices",
+      "label": "Voices",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 3,
+        "maximum": 8
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "double",
+      "label": "Double",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "root",
+      "label": "Root",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -12,
+        "maximum": 12
+      },
+      "unit": "semitones",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "spread",
+      "label": "Spread",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "voices": 0.45,
+      "double": 0.45,
+      "root": 0.45,
+      "spread": 0.45
+    },
+    "Voices high": {
+      "voices": 0.88,
+      "double": 0.77,
+      "root": 0.17,
+      "spread": 0.66
+    },
+    "Voices low": {
+      "voices": 0.12,
+      "double": 0.14,
+      "root": 0.72,
+      "spread": 0.23
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 229,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

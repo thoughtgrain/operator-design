@@ -1,0 +1,76 @@
+{
+  "id": "funnel",
+  "name": "Funnel",
+  "category": "effect",
+  "style": "bold closed outlines",
+  "concept": "A band narrower: a wide signal goes in at the mouth and only a narrow band leaves by the spout.",
+  "sounds": "The sound narrows towards a small, telephone-like band.",
+  "subject": "A wide funnel with streams falling into its mouth and a few leaving its spout.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "mouth",
+      "label": "Width",
+      "moves": "The mouth of the funnel gets wider.",
+      "score": 3,
+      "changedPct": 10.83,
+      "floorPct": 1.2,
+      "lowHalfPct": 8.74,
+      "highHalfPct": 11.89,
+      "ok": true
+    },
+    {
+      "id": "spout",
+      "label": "Band",
+      "moves": "The spout gets wider.",
+      "score": 5,
+      "changedPct": 3.17,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.67,
+      "highHalfPct": 2.77,
+      "ok": true
+    },
+    {
+      "id": "centre",
+      "label": "Centre",
+      "moves": "The spout moves from the left to the right.",
+      "score": 5,
+      "changedPct": 5.15,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.67,
+      "highHalfPct": 4.87,
+      "ok": true
+    },
+    {
+      "id": "slope",
+      "label": "Slope",
+      "moves": "The cone gets deeper and steeper.",
+      "score": 3,
+      "changedPct": 3.87,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.96,
+      "highHalfPct": 3.54,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 50,
+    "moving": 50,
+    "changingOutline": 34,
+    "mostInAFrame": 67
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.22,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 10.11,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

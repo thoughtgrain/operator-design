@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "Air blown across the mouth of a jug makes the air inside it bounce at one pitch, set by the space above the water."
+}

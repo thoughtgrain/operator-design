@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "slit",
+  "name": "Slit",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "tongue",
+      "label": "Tongue",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "length",
+      "label": "Length",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "beater",
+      "label": "Beater",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "slot",
+      "label": "Slot",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "tongue": 0.5,
+      "length": 0.65,
+      "beater": 0.4,
+      "slot": 0.4
+    },
+    "Tongue high": {
+      "tongue": 0.88,
+      "length": 0.85,
+      "beater": 0.2,
+      "slot": 0.58
+    },
+    "Tongue low": {
+      "tongue": 0.12,
+      "length": 0.46,
+      "beater": 0.71,
+      "slot": 0.07
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 79,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

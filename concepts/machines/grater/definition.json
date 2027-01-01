@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "grater",
+  "name": "Grater",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "crush",
+      "label": "Crush",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 15
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "hold",
+      "label": "Hold",
+      "default": 0.35,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 1,
+        "maximum": 64
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "jitter",
+      "label": "Jitter",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "drive",
+      "label": "Drive",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "crush": 0.35,
+      "hold": 0.35,
+      "jitter": 0,
+      "drive": 0.4
+    },
+    "Crush high": {
+      "crush": 0.88,
+      "hold": 0.6,
+      "jitter": 0.2,
+      "drive": 0.6
+    },
+    "Crush low": {
+      "crush": 0.12,
+      "hold": 0.05,
+      "jitter": 0,
+      "drive": 0.06
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 124,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

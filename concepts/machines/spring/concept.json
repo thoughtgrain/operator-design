@@ -1,0 +1,79 @@
+{
+  "id": "spring",
+  "name": "Spring",
+  "category": "effect",
+  "style": "detailed line art",
+  "concept": "A spring reverb: sound enters at one end of two coiled springs, travels along them and comes out at the other end.",
+  "sounds": "A metallic reverb with a wobbling, splashy tail on sharp sounds.",
+  "subject": "Two long coils stretched between two end plates inside an open steel tank.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "The right end plate slides along the tank and the springs stretch with it.",
+      "score": 4,
+      "changedPct": 17.99,
+      "floorPct": 1.6,
+      "lowHalfPct": 13.97,
+      "highHalfPct": 16.14,
+      "ok": true
+    },
+    {
+      "id": "tension",
+      "label": "Tension",
+      "moves": "The coils spread apart and there are fewer of them.",
+      "score": 3,
+      "changedPct": 9.26,
+      "floorPct": 1.2,
+      "lowHalfPct": 10.56,
+      "highHalfPct": 8.41,
+      "ok": true
+    },
+    {
+      "id": "drip",
+      "label": "Drip",
+      "moves": "The springs bend from straight into a deep wave.",
+      "score": 4,
+      "changedPct": 8.33,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.6,
+      "highHalfPct": 6.7,
+      "ok": true
+    },
+    {
+      "id": "mix",
+      "label": "Mix",
+      "moves": "The coils grow from thin to wide.",
+      "score": 5,
+      "changedPct": 10.03,
+      "floorPct": 2.5,
+      "lowHalfPct": 7.12,
+      "highHalfPct": 8.9,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 135,
+    "moving": 127,
+    "changingOutline": 117,
+    "mostInAFrame": 171
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 16,
+    "lintWarningRules": {
+      "legibility": 14,
+      "near-reversal": 2
+    },
+    "noteChangedPct": 7.95,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 21.23,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

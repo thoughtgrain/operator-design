@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "One key plays a chord: every rod is a voice, and how far its beads are pushed along sets that voice's pitch."
+}

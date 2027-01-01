@@ -1,0 +1,76 @@
+{
+  "id": "fan",
+  "name": "Fan",
+  "category": "engine",
+  "style": "hatched mass",
+  "concept": "Noise blows through a turning fan, and each blade that passes cuts it once.",
+  "sounds": "Chopped air, from a slow flutter to a pitched hum once the blades pass fast enough.",
+  "subject": "A desk fan from the front, its blades inside a round guard, with a ring that closes in from the rim.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "speed",
+      "label": "Speed",
+      "moves": "the blades turn and the arcs behind them get longer",
+      "score": 5,
+      "changedPct": 5.39,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.74,
+      "highHalfPct": 5.35,
+      "ok": true
+    },
+    {
+      "id": "blades",
+      "label": "Blades",
+      "moves": "the number of blades",
+      "score": 4,
+      "changedPct": 4.76,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.27,
+      "highHalfPct": 5.23,
+      "ok": true
+    },
+    {
+      "id": "pitch",
+      "label": "Angle",
+      "moves": "each blade gets wider and turns more of its face to the front",
+      "score": 3,
+      "changedPct": 2.74,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.89,
+      "highHalfPct": 2.24,
+      "ok": true
+    },
+    {
+      "id": "shroud",
+      "label": "Shroud",
+      "moves": "a ring closes in over the blades from the rim",
+      "score": 4,
+      "changedPct": 4.2,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.73,
+      "highHalfPct": 3.34,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 87,
+    "moving": 78,
+    "changingOutline": 16,
+    "mostInAFrame": 120
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.56,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 11.91,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

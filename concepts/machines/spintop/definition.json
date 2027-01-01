@@ -1,0 +1,126 @@
+{
+  "schema": 2,
+  "id": "spintop",
+  "name": "Top",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "wobble",
+      "label": "Wobble",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.45,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "half",
+            "label": "1/2"
+          },
+          {
+            "id": "quarter",
+            "label": "1/4"
+          },
+          {
+            "id": "dotted8",
+            "label": "1/8."
+          },
+          {
+            "id": "eighth",
+            "label": "1/8"
+          },
+          {
+            "id": "dotted16",
+            "label": "1/16."
+          },
+          {
+            "id": "sixteenth",
+            "label": "1/16"
+          },
+          {
+            "id": "dotted32",
+            "label": "1/32."
+          },
+          {
+            "id": "thirtySecond",
+            "label": "1/32"
+          }
+        ]
+      },
+      "unit": "none",
+      "caption": "enumLabel",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "weight",
+      "label": "Weight",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "drift",
+      "label": "Drift",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "wobble": 0.45,
+      "rate": 0.45,
+      "weight": 0.45,
+      "drift": 0.45
+    },
+    "Wobble high": {
+      "wobble": 0.88,
+      "rate": 0.7,
+      "weight": 0.13,
+      "drift": 0.7
+    },
+    "Wobble low": {
+      "wobble": 0.12,
+      "rate": 0.24,
+      "weight": 0.7,
+      "drift": 0.11
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 52,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

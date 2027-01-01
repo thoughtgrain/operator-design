@@ -670,12 +670,7 @@ class TestColour(unittest.TestCase):
 
 class TestOpenXYSync(unittest.TestCase):
     def lint_def(self, defn: dict, sdk: str, kind: str = "synth") -> set[str]:
-        d = Path(tempfile.mkdtemp(dir=TMP))
-        (d / "definition.json").write_text(json.dumps(defn))
-        (d / "machine.json").write_text(json.dumps({"schema": 1, "sdk": sdk, "kind": kind}))
-        res = subprocess.run([sys.executable, str(ROOT / "opxy/tools/lint_definition.py"), str(d / "definition.json"), "--json"],
-                             capture_output=True, text=True)
-        return {f["message"] for f in json.loads(res.stdout)["findings"] if f["level"] == "error"}
+        return {f["message"] for f in self.findings(defn, sdk, kind) if f["level"] == "error"}
 
     def test_node_and_text_limits(self):
         defn = json.loads((ROOT / "screens/toro/definition.json").read_text(encoding="utf-8"))
@@ -695,6 +690,99 @@ class TestOpenXYSync(unittest.TestCase):
         self.assertFalse(self.lint_def(tc, "1.9"))
         tc["resources"]["trackControl"]["aux"] = [9]
         self.assertTrue(any("aux lists [12]" in e for e in self.lint_def(tc, "1.9")))
+
+    # ── SDK 2 ──
+    def v2(self, kind: str = "synth", count: int = 4, resources: dict | None = None, **extra) -> dict:
+        linear = {"kind": "linear", "minimum": 0, "maximum": 1}
+        voice = {"voiceBytes": 16, "voiceAlignment": 4, "voiceCapacity": 8, "sharedBytes": 0, "outputPeakQ31": 1 << 30}
+        display = {"stateBytes": 16, "stateAlignment": 4, "paths": 2, "points": 32, "nodes": 24, "texts": 16, "palette": 8}
+        res = {"display": display, **(voice if kind in ("synth", "drum", "controller") else {}),
+               **({"modelCount": 2} if kind == "drum" else {}), **({"voiceCapacity": 27} if kind == "sample" else {}), **(resources or {})}
+        if kind == "controller":
+            res.setdefault("trackControl", {"stateBytes": 8, "stateAlignment": 4, "unique": True, "aux": ["externalCv"]})
+        params = [{"id": f"p{i}", "slot": i, "label": f"P{i}", "default": 0, "mapping": dict(linear), "unit": "none", "caption": "stock00to99",
+                   **({"control": i - 4} if i >= 4 and kind not in ("player", "sample") else {})} for i in range(count)]
+        return {"schema": 2, "id": "probe", "name": "Probe", "parameters": params, "presets": {}, "resources": res, **extra}
+
+    def findings(self, defn: dict, sdk: str = "^2.0", kind: str = "synth", **machine) -> list[dict]:
+        d = Path(tempfile.mkdtemp(dir=TMP))
+        (d / "definition.json").write_text(json.dumps(defn))
+        (d / "machine.json").write_text(json.dumps({"schema": 1, "sdk": sdk, "kind": kind, **machine}))
+        res = subprocess.run([sys.executable, str(ROOT / "opxy/tools/lint_definition.py"), str(d / "definition.json"), "--json"],
+                             capture_output=True, text=True)
+        return json.loads(res.stdout)["findings"]
+
+    def test_schema_2_takes_every_kind(self):
+        for kind, count in (("synth", 4), ("drum", 8), ("sample", 4), ("effect", 3), ("player", 4), ("controller", 4)):
+            with self.subTest(kind=kind):
+                self.assertFalse(self.lint_def(self.v2(kind, count), "^2.0", kind))
+                self.assertTrue(self.lint_def(self.v2(kind, 9), "^2.0", kind))
+        self.assertFalse(self.lint_def(self.v2("player", 8, press="page"), ">=2.0 <3", "player"))
+        self.assertTrue(any('needs "press": "page"' in e for e in self.lint_def(self.v2("player", 8), "^2.0", "player")))
+        steering = self.v2("synth", resources={"trackControl": {"stateBytes": 8, "stateAlignment": 4, "unique": True, "aux": [12]}})
+        self.assertTrue(any('"kind": "controller"' in e for e in self.lint_def(steering, "^2.0")))
+
+    def test_schema_2_parameter_fields(self):
+        for change, rule in (({"display": "percent"}, "fields"), ({"slot": 2}, "slot"), ({"unit": "furlong"}, "caption"),
+                             ({"precision": 5}, "caption"), ({"sign": "never"}, "caption"), ({"caption": "enumLabel"}, "caption"),
+                             ({"caption": "division", "unit": "hz"}, "caption"), ({"steps": 1}, "steps")):
+            with self.subTest(change=change):
+                d = self.v2()
+                d["parameters"][0].update(change)
+                self.assertIn(rule, {f["rule"] for f in self.findings(d) if f["level"] == "error"})
+        d = self.v2()
+        d["parameters"][0].update(mapping={"kind": "enum", "labels": [{"id": "slow", "label": "Slow"}, {"id": "fast", "label": "Fast"}]},
+                                  caption="enumLabel")
+        self.assertFalse(self.lint_def(d, "^2.0"))
+        d["parameters"][0]["mapping"]["labels"][1]["id"] = "slow"
+        self.assertTrue(self.lint_def(d, "^2.0"))
+
+    def test_schema_2_captions_and_review_layer(self):
+        def rules(**change):
+            d = self.v2()
+            d["parameters"][0].update(change)
+            return {f["rule"] for f in self.findings(d) if f["level"] == "warn"}
+        semis = {"kind": "linear", "minimum": -12, "maximum": 12}
+        self.assertIn("real-units", rules(mapping=semis, unit="semitones"))
+        self.assertIn("caption-width", rules(mapping=semis, unit="semitones", caption="valueWithUnit", precision=1, sign="always"))
+        self.assertFalse(rules(mapping=semis, unit="semitones", caption="value", sign="always"))
+        self.assertIn("clean-defaults", rules(label="Drive", default=0.4))
+        self.assertIn("engine-scope", rules(label="Attack"))
+
+    def test_schema_2_layout_names_the_second_page(self):
+        d = self.v2("synth", 6, press="page", layout={"pages": [["p0", "p1", "p2", "p3"], ["p4", None, "p5"]]})
+        for p in d["parameters"]:
+            p.pop("control", None)
+        self.assertFalse(self.lint_def(d, "^2.0"))
+        d["layout"]["pages"][0] = ["p1", "p0", "p2", "p3"]
+        self.assertTrue(any("keep their saved order" in e for e in self.lint_def(d, "^2.0")))
+
+    def test_extended_drawing_shares_256_points(self):
+        d = self.v2()
+        d["resources"]["display"].update(paths=8, points=32)
+        self.assertFalse(self.lint_def(d, "^2.0"))
+        d["resources"]["display"].update(points=33)
+        self.assertTrue(any("256 coordinate pairs in all" in e for e in self.lint_def(d, "^2.0")))
+        d["resources"]["display"].update(points=32)
+        self.assertTrue(any("needs sdk 1.20+" in e for e in self.lint_def(d, "1.19")))
+        self.assertTrue(any("can't use extended" in e for e in self.lint_def(
+            self.v2("sample", resources={"display": d["resources"]["display"]}), "^2.0", "sample")))
+
+    def test_experimental_features_are_named_in_machine_json(self):
+        d = self.v2(hidePages=["envelope"])
+        self.assertIn("experimental", {f["rule"] for f in self.findings(d)})
+        self.assertNotIn("experimental", {f["rule"] for f in self.findings(d, experimental=["hidePages"])})
+
+    def test_a_stock_name_is_refused(self):
+        self.assertTrue(any("taken" in e for e in self.lint_def(dict(self.v2(), id="tape"), "^2.0")))
+
+    def test_screen_init_knows_players(self):
+        try:
+            err, r = call("screen_init", {"machine_id": "playertest", "category": "player"})
+            self.assertFalse(err)
+            self.assertEqual(r["kind"], "player")
+        finally:
+            shutil.rmtree(ROOT / "screens/playertest", ignore_errors=True)
 
     def test_mutable_outline_may_keep_a_fill(self):
         src = (ROOT / "screens/toro/frames/rest.svg").read_text(encoding="utf-8")

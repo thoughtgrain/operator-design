@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "id": "ladder",
+  "name": "Ladder",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "cutoff",
+      "label": "Cutoff",
+      "default": 0.6,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 30,
+        "maximum": 16000
+      },
+      "unit": "hz",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "res",
+      "label": "Res",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "slope",
+      "label": "Slope",
+      "default": 1,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          {
+            "id": "db6",
+            "label": "6dB"
+          },
+          {
+            "id": "db12",
+            "label": "12dB"
+          },
+          {
+            "id": "db18",
+            "label": "18dB"
+          },
+          {
+            "id": "db24",
+            "label": "24dB"
+          }
+        ]
+      },
+      "unit": "none",
+      "caption": "enumLabel",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "drive",
+      "label": "Drive",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "cutoff": 0.6,
+      "res": 0.3,
+      "slope": 1,
+      "drive": 0
+    },
+    "Cutoff high": {
+      "cutoff": 0.88,
+      "res": 0.54,
+      "slope": 0.81,
+      "drive": 0.17
+    },
+    "Cutoff low": {
+      "cutoff": 0.12,
+      "res": 0.05,
+      "slope": 0.95,
+      "drive": 0
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 69,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

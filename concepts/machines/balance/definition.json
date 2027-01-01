@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "id": "balance",
+  "name": "Balance",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "mix",
+      "label": "Mix",
+      "default": 0.38,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -99,
+        "maximum": 99
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "trade",
+      "label": "Trade",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "notes",
+      "label": "Notes",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 2,
+        "maximum": 10
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "curve",
+      "label": "Curve",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -99,
+        "maximum": 99
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "mix": 0.38,
+      "trade": 0.2,
+      "notes": 0.45,
+      "curve": 0.5
+    },
+    "Mix high": {
+      "mix": 0.88,
+      "trade": 0.54,
+      "notes": 0.13,
+      "curve": 0.73
+    },
+    "Mix low": {
+      "mix": 0.12,
+      "trade": 0.05,
+      "notes": 0.77,
+      "curve": 0.27
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 3,
+      "points": 64,
+      "nodes": 89,
+      "texts": 0,
+      "palette": 8
+    },
+    "trackControl": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "unique": true,
+      "aux": [
+        "externalCv"
+      ],
+      "writes": [
+        "play"
+      ]
+    }
+  }
+}

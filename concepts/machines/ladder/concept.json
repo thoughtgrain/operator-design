@@ -1,0 +1,78 @@
+{
+  "id": "ladder",
+  "name": "Ladder",
+  "category": "effect",
+  "style": "hidden-line 3D",
+  "concept": "A ladder low-pass filter: the signal crosses the rungs up to the cutoff and fades out there.",
+  "sounds": "A rounded low-pass filter that whistles at the cutoff when resonance is high.",
+  "subject": "A ladder laid across two sawhorses, with a wave running above its rungs.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "cutoff",
+      "label": "Cutoff",
+      "moves": "The wave runs further along and more rungs light up.",
+      "score": 5,
+      "changedPct": 6.75,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.86,
+      "highHalfPct": 4.3,
+      "ok": true
+    },
+    {
+      "id": "res",
+      "label": "Res",
+      "moves": "The wave swings out wide just before it fades.",
+      "score": 4,
+      "changedPct": 2.01,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.42,
+      "highHalfPct": 1.71,
+      "ok": true
+    },
+    {
+      "id": "slope",
+      "label": "Slope",
+      "moves": "The ladder gets more rungs, and the wave stops more sharply.",
+      "score": 4,
+      "changedPct": 3.11,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.86,
+      "highHalfPct": 3.5,
+      "ok": true
+    },
+    {
+      "id": "drive",
+      "label": "Drive",
+      "moves": "The wave gets taller along its whole length.",
+      "score": 3,
+      "changedPct": 5.34,
+      "floorPct": 1.2,
+      "lowHalfPct": 3.8,
+      "highHalfPct": 4.47,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 52,
+    "moving": 37,
+    "changingOutline": 25,
+    "mostInAFrame": 69
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 103,
+    "lintWarningRules": {
+      "legibility": 103
+    },
+    "noteChangedPct": 5.16,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 13.8,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "shred",
+  "name": "Shred",
+  "category": "sampler",
+  "style": "bold closed outlines",
+  "concept": "A shredder cuts the sample into strips, and a note plays the strips in the order they hang.",
+  "sounds": "Chopped recording, in order or shuffled, with silence between the cuts.",
+  "subject": "A paper shredder with the sample printed on the sheet going in and hanging strips coming out.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "shuffle",
+      "label": "Shuffle",
+      "moves": "the strips change places",
+      "score": 5,
+      "changedPct": 3.09,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.81,
+      "highHalfPct": 2.6,
+      "ok": true
+    },
+    {
+      "id": "slices",
+      "label": "Slices",
+      "moves": "the number of strips",
+      "score": 5,
+      "changedPct": 9.46,
+      "floorPct": 2.5,
+      "lowHalfPct": 7.66,
+      "highHalfPct": 9.93,
+      "ok": true
+    },
+    {
+      "id": "gap",
+      "label": "Gap",
+      "moves": "the strips get thinner and hang to different lengths",
+      "score": 4,
+      "changedPct": 8.5,
+      "floorPct": 1.6,
+      "lowHalfPct": 8.55,
+      "highHalfPct": 8.24,
+      "ok": true
+    },
+    {
+      "id": "feed",
+      "label": "Feed",
+      "moves": "the sheet sinks into the machine",
+      "score": 3,
+      "changedPct": 4.69,
+      "floorPct": 1.2,
+      "lowHalfPct": 3.61,
+      "highHalfPct": 3.54,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 120,
+    "moving": 95,
+    "changingOutline": 11,
+    "mostInAFrame": 130
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 7.28,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 15.4,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "tines",
+  "name": "Tines",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "length",
+      "label": "Length",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "tines",
+      "label": "Tines",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 5,
+        "maximum": 17
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "spread",
+      "label": "Spread",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "body",
+      "label": "Body",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "length": 0.6,
+      "tines": 0.5,
+      "spread": 0.3,
+      "body": 0.5
+    },
+    "Length high": {
+      "length": 0.88,
+      "tines": 0.72,
+      "spread": 0.05,
+      "body": 0.77
+    },
+    "Length low": {
+      "length": 0.12,
+      "tines": 0.25,
+      "spread": 0.5,
+      "body": 0.25
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 33,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

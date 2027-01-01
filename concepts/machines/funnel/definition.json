@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "funnel",
+  "name": "Funnel",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "mouth",
+      "label": "Width",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "spout",
+      "label": "Band",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 50,
+        "maximum": 5000
+      },
+      "unit": "hz",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "centre",
+      "label": "Centre",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 100,
+        "maximum": 8000
+      },
+      "unit": "hz",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "slope",
+      "label": "Slope",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "mouth": 0.45,
+      "spout": 0.45,
+      "centre": 0.5,
+      "slope": 0.45
+    },
+    "Width high": {
+      "mouth": 0.88,
+      "spout": 0.78,
+      "centre": 0.26,
+      "slope": 0.68
+    },
+    "Width low": {
+      "mouth": 0.12,
+      "spout": 0.22,
+      "centre": 0.82,
+      "slope": 0.22
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 67,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

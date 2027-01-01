@@ -2,6 +2,8 @@
 
 This project is a structured framework for designing graphics for Teenage Engineering devices. Protocols, patterns, constraints and tooling live here so that anyone can design a consistent experience every time.
 
+It's an unofficial passion project: not affiliated with teenage engineering, and not endorsed by them.
+
 Right now it holds one module: **`opxy/`**, the protocol for designing the screen a custom machine draws on the OP-XY through the [open-xy SDK](https://github.com/etcetc000/open-xy). More modules can sit beside it later (sequencing workflows, preset design, sound-design notes) without touching it.
 
 It's also an **MCP server** (`mcp/`), so Claude Code, Claude Desktop, Codex, LM Studio and Ollama can run the protocol with the real tools: every generative design pass is five unique variants, and **training mode** (`training/`) is how the guidelines learn, through draft → audit → review → gate → a person's approval, with a separate agent at each stage.
@@ -85,7 +87,7 @@ Ask for it by machine, and say what the sound does if the agent can't read the c
 What happens, in order:
 
 1. **Setup.** The agent makes `screens/<id>/` with a brief and asks which category the machine is (engine, drum, sampler, effect, player, sequencer, function) if it can't tell. The category decides which patterns it starts from.
-2. **Definition and scores.** It builds or reviews `definition.json`, then scores how much each control changes the sound (1–5). It asks you to confirm the scores, because they size how far each control moves on screen.
+2. **Definition and scores.** It builds or reviews `definition.json` (open-xy SDK 2 for a new machine; SDK 1 ones are read as they are), then scores how much each control changes the sound (1–5). It asks you to confirm the scores, because they size how far each control moves on screen.
 3. **Subject pass.** You get **five** candidate subjects, each from a different pattern and drawing style. You pick one and say why; the agent never picks.
 4. **Frames pass.** Five rest-frame variants of that subject, shown side by side at 1:1. You pick again, and it draws the full frame set from your pick.
 5. **Checks.** Every frame is linted against the device rules, every control is checked for visible change against its score, and you get a contact sheet to look at. Anything that fails goes back a step instead of being waved through.
@@ -140,7 +142,7 @@ Contact sheets the tools wrote (`python3 opxy/tools/contact_sheet.py <folder> --
 
 > This is my screen for `theseus`, frames are in this folder. Does it meet the guidelines?
 
-The agent asks whether it's your work and under what licence, runs every automated check that applies, writes a draft report where anything not checked says **not checked**, then does the by-eye checks. The verdict is meets, meets with notes, or not yet with the fixes in order. A passing screen that's yours to share can go into `library/`.
+The agent asks whether it's your work and under what license, runs every automated check that applies, writes a draft report where anything not checked says **not checked**, then does the by-eye checks. The verdict is meets, meets with notes, or not yet with the fixes in order. A passing screen that's yours to share can go into `library/`.
 
 ### Teach the guidelines something (training mode)
 
@@ -176,6 +178,7 @@ operators/
 ├── README.md                      ← you are here
 ├── AGENTS.md                      ← agent entry point: what to load for which task
 ├── CLAUDE.md                      ← imports AGENTS.md for Claude Code
+├── LICENSE, LICENSE-CONTENT       ← MIT for the code, CC BY 4.0 for the drawings, guidelines and records
 ├── .mcp.json                      ← registers the MCP server for Claude Code
 ├── mcp/                           ← the MCP server, client setup and the training CLI
 ├── training/                      ← training mode: process, agent roles, proposals, changelog
@@ -204,7 +207,7 @@ operators/
 
 ## How it relates to open-xy
 
-open-xy owns the truth about the device: the display ABI, the UX conventions machines are reviewed against, and `sdk.py test`. This repo doesn't fork those rules. `opxy/constraints.md` restates the numbers designs are checked against and links every one back to its source, so when the SDK moves, one file changes.
+open-xy owns the truth about the device: the display ABI, the UX conventions machines are reviewed against, and `sdk.py test`. This repo doesn't fork those rules. `opxy/constraints.md` restates the numbers designs are checked against and links every one back to its source, so when the SDK moves, one file changes (and `tokens.json`, its copy for the tools). Both are pinned to open-xy `staging` 85c637cb, 2027-01-01, which is SDK 2.
 
 What open-xy doesn't cover is the design process itself: going from "here's a sound and its parameters" to a screen where every control reads, inside the node budget, before anyone writes `display.cpp`. That's what this repo is for.
 
@@ -216,4 +219,19 @@ What open-xy doesn't cover is the design process itself: going from "here's a so
 4. If an agent should run it end to end, add a skill under `.claude/skills/`.
 5. If the MCP server should expose it, add its docs to `mcp/opxy_mcp/knowledge.py` → `DOCS` and its tools to `tools.py`.
 
-Not affiliated with Teenage Engineering or the open-xy project. OP-XY is a Teenage Engineering trademark. Nothing in here copies stock artwork.
+## License
+
+Two licenses, because code and drawings get reused in different ways:
+
+| What | License |
+| --- | --- |
+| Code: the MCP server, the tools, the generators beside the drawings, the Rust renderer, and machine definitions | MIT, in [`LICENSE`](LICENSE) |
+| Drawings, guidelines and records: frames, contact sheets, videos, the docs, briefs, passes and audits | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in [`LICENSE-CONTENT`](LICENSE-CONTENT) |
+
+Use any of it, commercially too. For the drawings and the writing, keep a credit:
+
+> "operator-design" by Brian Hinton, https://github.com/thoughtgrain/operator-design, licensed under CC BY 4.0
+
+**teenage engineering owns the OP-XY name, the device, its interface design and its own artwork.** OP-XY is their trademark. The licenses above cover only this project's own code, drawings and writing, and give you no rights to anything of theirs. No stock artwork is included. This is an unofficial passion project, not affiliated with or endorsed by teenage engineering.
+
+[open-xy](https://github.com/etcetc000/open-xy) is a separate project, MIT licensed by its contributors, and this repo isn't affiliated with it either. The pictures in `opxy/reference/`, and the toro drawings traced from them, are left out of both licenses; `LICENSE-CONTENT` lists exactly what and why.

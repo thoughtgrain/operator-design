@@ -23,18 +23,22 @@ PHASE_FILES = [
 ]
 
 
+SDK_KINDS = ("synth", "drum", "sample", "effect", "player", "controller")
+
+
 def image(png: bytes) -> dict:
     return {"type": "image", "data": base64.b64encode(png).decode("ascii"), "mimeType": "image/png"}
 
 
 # ── workspace ────────────────────────────────────────────────────────────────
 
-def screen_init(machine_id: str, category: str, kind: str = "synth", name: str | None = None) -> dict:
+def screen_init(machine_id: str, category: str, kind: str | None = None, name: str | None = None) -> dict:
     cats = catalog()["categories"]
     if category not in cats:
         raise ToolError(f"category must be one of: {', '.join(cats)}")
-    if kind not in ("synth", "sample", "effect"):
-        raise ToolError("kind is the SDK contract: synth, sample or effect")
+    kind = kind or cats[category]["sdkKinds"][0]
+    if kind not in SDK_KINDS:
+        raise ToolError(f"kind is the SDK contract: {', '.join(SDK_KINDS)}")
     if cats[category]["sdkKinds"] and kind not in cats[category]["sdkKinds"]:
         raise ToolError(f"a {category} machine is SDK kind {' or '.join(cats[category]['sdkKinds'])}, not {kind}")
     d = machine_dir(machine_id, must_exist=False)

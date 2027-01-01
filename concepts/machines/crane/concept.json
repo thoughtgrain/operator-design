@@ -1,0 +1,76 @@
+{
+  "id": "crane",
+  "name": "Crane",
+  "category": "function",
+  "style": "detailed line art",
+  "concept": "The crane picks a few notes out of a pattern and sets them down later in time and higher or lower in pitch.",
+  "sounds": "A phrase answered by a shifted and transposed part of itself.",
+  "subject": "A dockside crane on rails, holding containers over rows of stacked ones.",
+  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "controls": [
+    {
+      "id": "time",
+      "label": "Time",
+      "moves": "the trolley and its load move along the boom",
+      "score": 5,
+      "changedPct": 3.41,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.41,
+      "highHalfPct": 3.4,
+      "ok": true
+    },
+    {
+      "id": "pitch",
+      "label": "Pitch",
+      "moves": "the load is hoisted up or let down",
+      "score": 5,
+      "changedPct": 2.58,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.95,
+      "highHalfPct": 2.44,
+      "ok": true
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "moves": "the number of containers the crane holds",
+      "score": 4,
+      "changedPct": 3.13,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.59,
+      "highHalfPct": 2.97,
+      "ok": true
+    },
+    {
+      "id": "stack",
+      "label": "Stack",
+      "moves": "the height of the stacks on the dock, which is how many copies are left",
+      "score": 3,
+      "changedPct": 4.59,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.39,
+      "highHalfPct": 2.2,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 219,
+    "moving": 68,
+    "changingOutline": 5,
+    "mostInAFrame": 269
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.44,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 17.74,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

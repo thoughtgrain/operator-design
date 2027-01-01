@@ -7,3 +7,4 @@ screens/toro/audio/render
 .codex/config.toml
 *.bak
 target/
+dist-api/
