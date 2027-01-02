@@ -24,8 +24,8 @@
       "default": 0.45,
       "mapping": {
         "kind": "linear",
-        "minimum": 50,
-        "maximum": 75
+        "minimum": 0.5,
+        "maximum": 0.75
       },
       "unit": "percent",
       "caption": "value",

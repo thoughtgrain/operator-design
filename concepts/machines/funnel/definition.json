@@ -11,7 +11,7 @@
       "mapping": {
         "kind": "linear",
         "minimum": 0,
-        "maximum": 100
+        "maximum": 1
       },
       "unit": "percent",
       "caption": "value",

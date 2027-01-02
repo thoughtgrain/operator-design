@@ -116,7 +116,7 @@ SPECS = [
          subject="A wide funnel with streams falling into its mouth and a few leaving its spout.",
          style="bold closed outlines",
          controls=[
-             _c("mouth", "Width", .45, _lin(0, 100), "percent", "The mouth of the funnel gets wider.", 3),
+             _c("mouth", "Width", .45, _lin(0, 1), "percent", "The mouth of the funnel gets wider.", 3),
              _c("spout", "Band", .45, _exp(50, 5000), "hz", "The spout gets wider.", 5),
              _c("centre", "Centre", .5, _exp(100, 8000), "hz", "The spout moves from the left to the right.", 5),
              _amt("slope", "Slope", .45, "The cone gets deeper and steeper.", 3)]),
