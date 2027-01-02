@@ -6,7 +6,7 @@
   "concept": "A pair of vocal folds makes a buzz, and the shape of the throat, tongue and lips filters it into a vowel.",
   "sounds": "A sung vowel that moves between ah, ee and oo as the tongue and lips move.",
   "subject": "A vocal tract cut open from the side, folds on the left and lips on the right, with air flowing through it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "tongue",

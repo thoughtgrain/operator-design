@@ -6,7 +6,7 @@
   "concept": "Pins on a turning cylinder lift the teeth of a comb: a pin's place along the cylinder is its pitch and its place around it is its time.",
   "sounds": "A looping melody of plucked notes that repeats exactly on every turn.",
   "subject": "A pinned cylinder with a crank, turning under a steel comb.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "length",

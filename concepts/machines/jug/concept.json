@@ -6,7 +6,7 @@
   "concept": "Air blown across the mouth of a jug makes the air inside it bounce at one pitch, set by the space above the water.",
   "sounds": "A round, breathy low tone that rises as the jug fills.",
   "subject": "A stoneware jug cut open to show the water level, with five lines of breath streaming off its mouth.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "fill",

@@ -6,7 +6,7 @@
   "concept": "A magnifying glass picks a small window of the sample, and a note loops only what's under the lens.",
   "sounds": "Grains of the recording, from a clear loop to a blurred, pitched texture.",
   "subject": "A magnifying glass over the sample's wave, with the part under the lens drawn larger and brighter.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "spot",

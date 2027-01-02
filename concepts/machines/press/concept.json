@@ -6,7 +6,7 @@
   "concept": "A compressor: the plates close on the loud parts of the signal, then the level is brought back up.",
   "sounds": "Loud and quiet parts move closer together, and the sound gets denser and steadier.",
   "subject": "A hydraulic press with a tall wave entering, a low wave between its plates and a levelled wave leaving.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "threshold",

@@ -6,7 +6,7 @@
   "concept": "A ladder low-pass filter: the signal crosses the rungs up to the cutoff and fades out there.",
   "sounds": "A rounded low-pass filter that whistles at the cutoff when resonance is high.",
   "subject": "A ladder laid across two sawhorses, with a wave running above its rungs.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "cutoff",

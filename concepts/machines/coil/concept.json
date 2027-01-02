@@ -6,7 +6,7 @@
   "concept": "One wire carries the tone and a coil wound round it bends that tone's pitch at audio rate.",
   "sounds": "Frequency modulation: a pure tone at low depth, then bells and metal.",
   "subject": "A coil of wire wound round a straight rod, drawn in the round with the middle turn brightest.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "depth",

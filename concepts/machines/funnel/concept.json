@@ -6,7 +6,7 @@
   "concept": "A band narrower: a wide signal goes in at the mouth and only a narrow band leaves by the spout.",
   "sounds": "The sound narrows towards a small, telephone-like band.",
   "subject": "A wide funnel with streams falling into its mouth and a few leaving its spout.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "mouth",

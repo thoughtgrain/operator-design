@@ -6,7 +6,7 @@
   "concept": "A pitch shifter: two mirrors take the signal in at one height and send it out at another.",
   "sounds": "The same sound up to an octave higher or lower, alone or next to the original.",
   "subject": "A periscope tube cut open, with two mirrors carrying a wave from one port to the other.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "shift",

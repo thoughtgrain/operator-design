@@ -6,7 +6,7 @@
   "concept": "The crane picks a few notes out of a pattern and sets them down later in time and higher or lower in pitch.",
   "sounds": "A phrase answered by a shifted and transposed part of itself.",
   "subject": "A dockside crane on rails, holding containers over rows of stacked ones.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "time",

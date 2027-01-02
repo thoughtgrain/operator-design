@@ -6,7 +6,7 @@
   "concept": "A hammer strikes a block of iron, and the place it lands picks which of the block's tones ring.",
   "sounds": "A hard metal clank, from a dull knock on the body to a bright ring near the horn.",
   "subject": "A blacksmith's anvil from the side with a hammer raised over its face.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "force",

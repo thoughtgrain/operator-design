@@ -6,7 +6,7 @@
   "concept": "A beater strikes a tongue cut into a hollow log, and the hollow makes the tongue's note louder.",
   "sounds": "A short woody tone with a clear pitch, soft or clicky depending on the beater.",
   "subject": "A log drum from the side with its slot open on top and a beater above one tongue.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "tongue",

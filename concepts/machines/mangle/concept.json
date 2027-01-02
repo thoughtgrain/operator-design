@@ -6,7 +6,7 @@
   "concept": "A saturator: two rollers flatten the tops and bottoms of the wave that is fed between them.",
   "sounds": "Added harmonics, from light warmth to hard, squared-off distortion.",
   "subject": "A sheet shaped like a wave passing between the two rollers of a laundry mangle and coming out flat-topped.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "drive",

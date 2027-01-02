@@ -6,7 +6,7 @@
   "concept": "The anchor lets the wheel move one tooth at a time, and each tooth it releases is one step.",
   "sounds": "A ticking line of alternating low and high notes with adjustable swing.",
   "subject": "The upper half of a clock's escape wheel with the anchor rocking above it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "steps",

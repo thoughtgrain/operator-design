@@ -6,7 +6,7 @@
   "concept": "A spring reverb: sound enters at one end of two coiled springs, travels along them and comes out at the other end.",
   "sounds": "A metallic reverb with a wobbling, splashy tail on sharp sounds.",
   "subject": "Two long coils stretched between two end plates inside an open steel tank.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "length",

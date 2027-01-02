@@ -6,7 +6,7 @@
   "concept": "A note strikes the deck of a suspension bridge, and every hanger passes the blow on to the main cable.",
   "sounds": "A long metal ring made of many strings, with the low ones swaying slowly.",
   "subject": "A suspension bridge from the side: two towers, the main cable, its hangers, and the deck with a weight in the middle.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "slack",

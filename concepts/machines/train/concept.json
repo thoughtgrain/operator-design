@@ -6,7 +6,7 @@
   "concept": "Each car of the train is a step, and it plays when it passes the middle of the trestle.",
   "sounds": "A rolling step pattern whose accents shift against the beat.",
   "subject": "A steam engine pulling hoppers, log wagons and box cars across a timber trestle.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "steps",

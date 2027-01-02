@@ -6,7 +6,7 @@
   "concept": "The sample is cut into short pages, and a note flicks through them from the page you hold open.",
   "sounds": "Short loops of sound that step through the recording, smooth or choppy with the flick.",
   "subject": "A flip book held open, pages falling to both sides and the sample printed on the one standing up.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "page",

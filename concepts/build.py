@@ -43,7 +43,7 @@ except ImportError:
 MODULES = ("engines", "drums", "samplers", "effects", "players")
 OUT = ROOT / "concepts" / "machines"
 HEADER = 20
-STATUS = "concept: one drawing, not picked from five, display budget not worked out, not run on a device"
+STATUS = "concept: one drawing, not picked from five"
 SDK = (2, 0)
 INKS = (0, 22, 36, 50, 62, 75, 88, 100, 112, 125, 137, 150, 162, 175, 190, 205)  # the stock greys and the steps between
 GREYS = [min(INKS, key=lambda g: abs(g - p)) for p in range(256)]

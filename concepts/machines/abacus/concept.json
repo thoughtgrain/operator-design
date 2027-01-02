@@ -6,7 +6,7 @@
   "concept": "One key plays a chord: every rod is a voice, and how far its beads are pushed along sets that voice's pitch.",
   "sounds": "Full chords from single keys, from tight clusters to wide open voicings.",
   "subject": "A framed abacus with groups of beads slid along its rods and the spare beads parked at the right.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "voices",

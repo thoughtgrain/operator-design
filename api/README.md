@@ -52,7 +52,7 @@ Fields that don't apply are `null` or an empty list, never missing. I add fields
 }
 ```
 
-`origin` says how far a drawing got. A **concept** is one drawing generated from a spec: nobody picked it from five, and it hasn't run on a device. A **screen** is a machine from `screens/` with its design passes. A **library** entry was shared as a reference; its `status` carries the audit verdict.
+`origin` says how far a drawing got. A **concept** is one drawing generated from a spec: nobody picked it from five. A **screen** is a machine from `screens/` with its design passes. A **library** entry was shared as a reference; its `status` carries the audit verdict.
 
 ## machines/&lt;id&gt;.json
 

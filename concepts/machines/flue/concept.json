@@ -6,7 +6,7 @@
   "concept": "Wind crosses the mouth of an organ pipe and sets up a standing wave as long as the pipe.",
   "sounds": "A steady flute-like tone, hollow when the far end is closed, with a chiff of air at the start.",
   "subject": "An organ pipe on its side, cut along its length, with the standing wave inside and wind leaving the mouth.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "wind",

@@ -6,7 +6,7 @@
   "concept": "A slider runs along two rows of teeth, and each tooth it passes is one pulse of the wave.",
   "sounds": "A buzzing pulse tone that goes from a dry rasp to a full, doubled buzz.",
   "subject": "A zipper across the whole screen, open to the left of the slider and closed to the right of it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "open",

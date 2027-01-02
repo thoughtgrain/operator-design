@@ -6,7 +6,7 @@
   "concept": "An autopan: the arrow swings in the wind and the sound moves from side to side with it.",
   "sounds": "The sound moves between left and right, smoothly or in jumps.",
   "subject": "An arrow weather vane on a tiled roof ridge with lines of wind behind it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "rate",

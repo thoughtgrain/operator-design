@@ -6,7 +6,7 @@
   "concept": "A hammer strikes one of a row of hanging tubes, and each tube rings at a pitch set by its length.",
   "sounds": "Clear tubular bells with a slow beat between their upper tones.",
   "subject": "A row of tubes hanging from a bar, graded by length, with a hammer at the one being struck.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "spot",

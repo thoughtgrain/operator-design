@@ -6,7 +6,7 @@
   "concept": "Each car is one note of the held chord, and its height on the turning wheel sets its pitch as it passes the start point.",
   "sounds": "An arpeggio that climbs and falls in a smooth circle instead of a straight up or down run.",
   "subject": "A ferris wheel on two lattice legs, with a hanging car for every note.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "cars",

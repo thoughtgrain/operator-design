@@ -6,7 +6,7 @@
   "concept": "A ducker: when the trigger sounds, the umbrella keeps the rest of the sound off for a moment.",
   "sounds": "The sound drops away on each trigger and returns between them.",
   "subject": "An open umbrella in steady rain, with a dry space below it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "depth",

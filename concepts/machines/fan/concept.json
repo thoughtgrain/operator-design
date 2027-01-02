@@ -6,7 +6,7 @@
   "concept": "Noise blows through a turning fan, and each blade that passes cuts it once.",
   "sounds": "Chopped air, from a slow flutter to a pitched hum once the blades pass fast enough.",
   "subject": "A desk fan from the front, its blades inside a round guard, with a ring that closes in from the rim.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "speed",

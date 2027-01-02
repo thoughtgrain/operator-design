@@ -6,7 +6,7 @@
   "concept": "Each of eight signal arms stands for one track: a level arm mutes it and a raised arm lets it play.",
   "sounds": "Tracks dropping in and out of the mix in set groups, at once or one after another.",
   "subject": "Eight railway signal arms on posts along a girder gantry.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "open",

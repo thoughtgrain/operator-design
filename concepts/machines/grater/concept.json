@@ -6,7 +6,7 @@
   "concept": "A bitcrusher: the smooth signal goes through the plate and comes out as separate square pieces.",
   "sounds": "Grit, buzz and false high tones from fewer bits and a lower sample rate.",
   "subject": "A cheese grater with a smooth wave on its left and the same wave in chips on its right.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "crush",

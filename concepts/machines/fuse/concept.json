@@ -6,7 +6,7 @@
   "concept": "A held note burns along a fuse, and each side branch it reaches fires a short burst of repeats.",
   "sounds": "A note broken into bursts of fast repeats with gaps of silence between them.",
   "subject": "A twisted fuse along a winding line, burnt to ash behind the spark, with a small charge on every branch.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "length",

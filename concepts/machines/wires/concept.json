@@ -6,7 +6,7 @@
   "concept": "A struck skin pushes air through a shell, and steel wires under it rattle against the bottom skin.",
   "sounds": "A snare drum, from a tight crack to a loose, buzzing rattle.",
   "subject": "A snare drum tipped to show the wires stretched under it, with a stick on the skin.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "wires",

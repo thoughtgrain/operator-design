@@ -6,7 +6,7 @@
   "concept": "A held chord falls like a row of dominoes: each note starts when the tile before it reaches it.",
   "sounds": "Strummed chords that can rush, drag, swell or fade across their notes.",
   "subject": "A row of dominoes in perspective, the first few already leaning on the next.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "tiles",

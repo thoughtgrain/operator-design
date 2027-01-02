@@ -6,7 +6,7 @@
   "concept": "Each arc is one held note, and every ball that lands in a cup plays it; each arc carries one more ball than the last.",
   "sounds": "Polyrhythms such as three against four against five, all sharing one bar.",
   "subject": "Balls travelling along overlapping arcs between two rows of cups.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "arcs",

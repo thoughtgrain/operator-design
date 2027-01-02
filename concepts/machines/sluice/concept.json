@@ -6,7 +6,7 @@
   "concept": "A noise gate: sound passes only when its level rises above the top of the gate, as water spills over a sluice.",
   "sounds": "Hiss, hum and quiet tails are cut between notes.",
   "subject": "A canal cut through at its gate, with high water on the left, low water on the right and a screw and wheel above.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "threshold",

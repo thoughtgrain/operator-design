@@ -6,7 +6,7 @@
   "concept": "A ball shot across a billiard table plays one note of the chord at each cushion it hits, timed by the distance between hits.",
   "sounds": "Uneven echoes of a chord that fall into repeating patterns at certain angles.",
   "subject": "A billiard table in perspective with the cue, the ball and its whole path drawn on the cloth.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "bounces",

@@ -6,7 +6,7 @@
   "concept": "The sample is a length of tape between two reels, and a note plays the part between two marks.",
   "sounds": "The recording as it is, or slowed, sped up and wavering like old tape.",
   "subject": "A tape machine from the front: two reels, the tape between them, and the sample drawn on it between two marks.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "start",

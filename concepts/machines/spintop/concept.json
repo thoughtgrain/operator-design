@@ -6,7 +6,7 @@
   "concept": "Notes repeat once per turn of the top, and as it leans the turns take unequal times.",
   "sounds": "Steady repeats that sway early and late around the beat.",
   "subject": "A wooden spinning top leaning on its point, with the rings it traces on the floor.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "wobble",

@@ -6,7 +6,7 @@
   "concept": "A skin stretched over a copper bowl is struck, and a pedal changes its tension and pitch.",
   "sounds": "A deep tuned drum that can slide in pitch while it rings.",
   "subject": "A kettledrum with its copper bowl, tuning screws, pedal and a mallet over the skin.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "pedal",

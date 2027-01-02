@@ -6,7 +6,7 @@
   "concept": "A shredder cuts the sample into strips, and a note plays the strips in the order they hang.",
   "sounds": "Chopped recording, in order or shuffled, with silence between the cuts.",
   "subject": "A paper shredder with the sample printed on the sheet going in and hanging strips coming out.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "shuffle",

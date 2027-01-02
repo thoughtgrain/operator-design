@@ -6,7 +6,7 @@
   "concept": "Two tracks sit in two pans: tipping the beam crossfades between them, and moving weights across trades their notes.",
   "sounds": "One part turning into another by level, by swapped notes, or both.",
   "subject": "A two-pan balance, with square weights for one track and round hatched ones for the other.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "mix",

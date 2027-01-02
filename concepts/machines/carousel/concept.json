@@ -6,7 +6,7 @@
   "concept": "Slices of the sample sit in the slots of a slide tray, and a note shows the slide at the front.",
   "sounds": "One slice per note, with a soft click as the tray moves on.",
   "subject": "A round slide tray seen from above and in front, with the front slide raised and the sample drawn on it.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "slide",

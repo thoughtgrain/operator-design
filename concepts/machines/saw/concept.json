@@ -6,7 +6,7 @@
   "concept": "A steel blade bent into an S rings at one pitch, set by how far it's bent, and a bow keeps it ringing.",
   "sounds": "A thin, singing tone close to a sine, with a slow vibrato and a little bow noise at the edge.",
   "subject": "A hand saw bent into an S, handle on the left, with a violin bow drawn across its toothed edge.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "bend",

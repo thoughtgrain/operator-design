@@ -2,7 +2,7 @@
 
 Fifty OP-XY machines that don't exist yet, one drawing each. I wanted a good volume of starting points that already follow the rules in `opxy/`: one subject, grey line art, every control visible in the picture, names and values in the header only.
 
-**What they aren't.** My normal pass draws five variants of a machine and I pick one. Nobody did that here. The display budget isn't worked out, there's no DSP, and nothing has run on a device. Each record says so in its `status`. If you want to build one, treat it as the brief and start at phase 2 of `opxy/protocol.md`.
+**What they aren't.** My normal pass draws five variants of a machine and I pick one. Nobody did that here. These are drawings and their definitions. There's no DSP, and the `resources` sizes are placeholders. Each record says so in its `status`. If you want to build one, treat it as the brief and start at phase 2 of `opxy/protocol.md`.
 
 ## How it's put together
 

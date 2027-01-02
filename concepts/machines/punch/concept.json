@@ -6,7 +6,7 @@
   "concept": "A punched paper roll passes over a drum, and every hole plays its lane for as long as the hole is long.",
   "sounds": "Player piano patterns, from sparse single notes to dense held chords.",
   "subject": "A wide sheet of punched paper drawn over a spoked drum.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "lanes",

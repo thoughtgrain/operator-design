@@ -6,7 +6,7 @@
   "concept": "Each note plucks one string of a tuned set, and the other strings ring along with the partials they share with it.",
   "sounds": "A plucked string with a soft halo of sympathetic ringing that gets wider with more strings.",
   "subject": "A harp from the side: the curved neck, the slanted soundboard with its felt strip, and the strings between them with the plucked one brightest.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "pluck",

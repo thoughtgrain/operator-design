@@ -6,7 +6,7 @@
   "concept": "A thumb flicks one metal tine on a wooden box, and its length sets the pitch the box repeats.",
   "sounds": "A short, warm pluck with a woody knock and a soft metallic edge.",
   "subject": "A thumb piano from above: a row of tines held down by a bar over a box with a round sound hole.",
-  "status": "concept: one drawing, not picked from five, display budget not worked out, not run on a device",
+  "status": "concept: one drawing, not picked from five",
   "controls": [
     {
       "id": "length",
