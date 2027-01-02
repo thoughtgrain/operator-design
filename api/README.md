@@ -40,9 +40,20 @@ It needs Python 3.10+, Pillow (for WebP and downscaling) and the same SVG render
 | `patterns.json`, `guidelines.json` | `opxy/*.md` split by heading |
 | `limits.json` | `opxy/tokens.json` as is |
 | `search.json` | a compact index to search in the browser |
+| `guides/<name>.md` | the same guides, whole, as Markdown |
+| `templates/` | a starter drawing and a brief to fill in |
+| `../llms.txt` | where an AI agent should start (below) |
 | `images/<id>/…` | WebP, 960 × 440; thumbnails 480 × 220; sheets at their own size |
 
 Fields that don't apply are `null` or an empty list, never missing. I add fields without changing the version; removing or renaming one means `v2/`.
+
+## For AI agents
+
+`https://thoughtgrain.github.io/operator-design/llms.txt` tells a language model what's here and how to use it: how to find a screen, how to draw a new one, the rules that are easy to miss, and when to stop and ask the person. I write it by hand in `api/llms.txt`. The build fills in the addresses, and stops if a link in it goes nowhere or a guide isn't listed.
+
+The guides are also published whole, because a model follows a page of Markdown better than the same text cut into JSON.
+
+It's guidance, not a checker. An agent that only reads these files can't lint a drawing or measure it. The [MCP server](../mcp/README.md) can.
 
 ## machines.json
 
