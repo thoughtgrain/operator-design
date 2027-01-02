@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "chimes",
+  "name": "Chimes",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "spot",
+      "label": "Spot",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "length",
+      "label": "Length",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "tubes",
+      "label": "Tubes",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 4,
+        "maximum": 15
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "grade",
+      "label": "Grade",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "spot": 0.4,
+      "length": 0.5,
+      "tubes": 0.5,
+      "grade": 0.6
+    },
+    "Spot high": {
+      "spot": 0.88,
+      "length": 0.7,
+      "tubes": 0.25,
+      "grade": 0.82
+    },
+    "Spot low": {
+      "spot": 0.12,
+      "length": 0.26,
+      "tubes": 0.82,
+      "grade": 0.31
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 78,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "kettle",
+  "name": "Kettle",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "pedal",
+      "label": "Pedal",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -12,
+        "maximum": 12
+      },
+      "unit": "semitones",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "size",
+      "label": "Size",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "spot",
+      "label": "Spot",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "bowl",
+      "label": "Bowl",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "pedal": 0.5,
+      "size": 0.6,
+      "spot": 0.5,
+      "bowl": 0.5
+    },
+    "Pedal high": {
+      "pedal": 0.88,
+      "size": 0.89,
+      "spot": 0.32,
+      "bowl": 0.79
+    },
+    "Pedal low": {
+      "pedal": 0.12,
+      "size": 0.41,
+      "spot": 0.69,
+      "bowl": 0.21
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 45,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "harp",
+  "name": "Harp",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "pluck",
+      "label": "Pluck",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "strings",
+      "label": "Strings",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 7,
+        "maximum": 30
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "tension",
+      "label": "Tension",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "damp",
+      "label": "Damp",
+      "default": 0.15,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "pluck": 0.5,
+      "strings": 0.5,
+      "tension": 0.35,
+      "damp": 0.15
+    },
+    "Pluck high": {
+      "pluck": 0.88,
+      "strings": 0.8,
+      "tension": 0.06,
+      "damp": 0.41
+    },
+    "Pluck low": {
+      "pluck": 0.12,
+      "strings": 0.19,
+      "tension": 0.57,
+      "damp": 0.05
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 141,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

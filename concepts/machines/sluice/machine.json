@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A noise gate: sound passes only when its level rises above the top of the gate, as water spills over a sluice."
+}

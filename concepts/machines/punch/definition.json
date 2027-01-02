@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "id": "punch",
+  "name": "Punch",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "lanes",
+      "label": "Lanes",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 4,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "holes",
+      "label": "Holes",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.1,
+        "maximum": 0.62
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "gate",
+      "label": "Length",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.13,
+        "maximum": 0.92
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "feed",
+      "label": "Feed",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "lanes": 0.45,
+      "holes": 0.45,
+      "gate": 0.45,
+      "feed": 0.45
+    },
+    "Lanes high": {
+      "lanes": 0.88,
+      "holes": 0.65,
+      "gate": 0.26,
+      "feed": 0.76
+    },
+    "Lanes low": {
+      "lanes": 0.12,
+      "holes": 0.17,
+      "gate": 0.75,
+      "feed": 0.19
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 56,
+      "texts": 0,
+      "palette": 8
+    },
+    "trackControl": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "unique": true,
+      "aux": [
+        "externalCv"
+      ],
+      "writes": [
+        "play"
+      ]
+    }
+  }
+}

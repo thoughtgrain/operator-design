@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "saw",
+  "name": "Saw",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "bend",
+      "label": "Bend",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 24
+      },
+      "unit": "semitones",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "bow",
+      "label": "Bow",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "length",
+      "label": "Length",
+      "default": 0.55,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "teeth",
+      "label": "Teeth",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 8,
+        "maximum": 44
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "bend": 0.45,
+      "bow": 0.5,
+      "length": 0.55,
+      "teeth": 0.3
+    },
+    "Bend high": {
+      "bend": 0.88,
+      "bow": 0.74,
+      "length": 0.22,
+      "teeth": 0.59
+    },
+    "Bend low": {
+      "bend": 0.12,
+      "bow": 0.19,
+      "length": 0.81,
+      "teeth": 0.05
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 49,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

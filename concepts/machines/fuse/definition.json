@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "fuse",
+  "name": "Fuse",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "length",
+      "label": "Length",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 8
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 1,
+      "id": "sparks",
+      "label": "Bursts",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 2,
+        "maximum": 12
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "burst",
+      "label": "Repeats",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 2,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "burn",
+      "label": "Start",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "length": 0.4,
+      "sparks": 0.45,
+      "burst": 0.45,
+      "burn": 0.35
+    },
+    "Length high": {
+      "length": 0.88,
+      "sparks": 0.77,
+      "burst": 0.17,
+      "burn": 0.66
+    },
+    "Length low": {
+      "length": 0.12,
+      "sparks": 0.26,
+      "burst": 0.67,
+      "burn": 0.05
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 148,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A beater strikes a tongue cut into a hollow log, and the hollow makes the tongue's note louder."
+}

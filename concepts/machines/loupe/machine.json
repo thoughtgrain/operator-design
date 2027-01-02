@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "sample",
+  "base": "sampler",
+  "description": "A magnifying glass picks a small window of the sample, and a note loops only what's under the lens."
+}

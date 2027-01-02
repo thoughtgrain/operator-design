@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "stairs",
+  "name": "Stairs",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "time",
+      "label": "Time",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 30,
+        "maximum": 1200
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "repeats",
+      "label": "Repeats",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 8
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "decay",
+      "label": "Decay",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "slope",
+      "label": "Slope",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "time": 0.45,
+      "repeats": 0.5,
+      "decay": 0.6,
+      "slope": 0.45
+    },
+    "Time high": {
+      "time": 0.88,
+      "repeats": 0.73,
+      "decay": 0.3,
+      "slope": 0.66
+    },
+    "Time low": {
+      "time": 0.12,
+      "repeats": 0.21,
+      "decay": 0.79,
+      "slope": 0.16
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 137,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

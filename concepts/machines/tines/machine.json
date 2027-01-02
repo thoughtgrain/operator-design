@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A thumb flicks one metal tine on a wooden box, and its length sets the pitch the box repeats."
+}

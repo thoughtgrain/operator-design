@@ -1,0 +1,76 @@
+{
+  "id": "fuse",
+  "name": "Fuse",
+  "category": "player",
+  "style": "detailed line art",
+  "concept": "A held note burns along a fuse, and each side branch it reaches fires a short burst of repeats.",
+  "sounds": "A note broken into bursts of fast repeats with gaps of silence between them.",
+  "subject": "A twisted fuse along a winding line, burnt to ash behind the spark, with a small charge on every branch.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "the number of bends in the fuse",
+      "score": 4,
+      "changedPct": 10.06,
+      "floorPct": 1.6,
+      "lowHalfPct": 9.02,
+      "highHalfPct": 11.06,
+      "ok": true
+    },
+    {
+      "id": "sparks",
+      "label": "Bursts",
+      "moves": "the number of side branches",
+      "score": 5,
+      "changedPct": 2.88,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.12,
+      "highHalfPct": 4.14,
+      "ok": true
+    },
+    {
+      "id": "burst",
+      "label": "Repeats",
+      "moves": "the length of every branch",
+      "score": 4,
+      "changedPct": 3.3,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.45,
+      "highHalfPct": 3.17,
+      "ok": true
+    },
+    {
+      "id": "burn",
+      "label": "Start",
+      "moves": "the spark moves along the fuse and leaves ash behind it",
+      "score": 3,
+      "changedPct": 6.78,
+      "floorPct": 1.2,
+      "lowHalfPct": 4.75,
+      "highHalfPct": 4.09,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 118,
+    "moving": 118,
+    "changingOutline": 18,
+    "mostInAFrame": 148
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 3.36,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 8.94,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

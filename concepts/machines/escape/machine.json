@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "The anchor lets the wheel move one tooth at a time, and each tooth it releases is one step."
+}

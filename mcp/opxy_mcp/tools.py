@@ -88,16 +88,17 @@ TOOLS: list[Tool] = [
          _p(entry=STR, category=CATEGORY), lambda a: knowledge.library(a.get("entry"), a.get("category"))),
     # screens ────────────────────────────────────────────────────────────────
     Tool("screen_init", "Start screens/<machine_id>/ with a brief (machine id, SDK kind and category filled in) and a starter "
-         "rest frame. Refuses to overwrite an existing brief.",
-         _p(machine_id=STR, category=CATEGORY, kind={"type": S, "enum": ["synth", "sample", "effect"]}, name=STR),
-         lambda a: screens.screen_init(a["machine_id"], a["category"], a.get("kind", "synth"), a.get("name")),
+         "rest frame. kind defaults to the category's own (a player is kind player). Refuses to overwrite an existing brief.",
+         _p(machine_id=STR, category=CATEGORY, kind={"type": S, "enum": list(screens.SDK_KINDS)}, name=STR),
+         lambda a: screens.screen_init(a["machine_id"], a["category"], a.get("kind"), a.get("name")),
          ["machine_id", "category"], read_only=False),
     Tool("screen_status", "Where a screen is in the protocol: which phase files exist, frames present and missing, design "
          "passes and their state, and the next step.",
          _p(machine_id=STR), lambda a: screens.screen_status(a["machine_id"]), ["machine_id"], compact=True,
          short="Which protocol phase a screen is at, and what's next."),
-    Tool("lint_definition", "Review a definition.json against open-xy's contract and the ux.md rules (wraps opxy/tools/lint_definition.py).",
-         _p(path=STR, machine_json=STR, kind={"type": S, "enum": ["synth", "sample", "effect"]}, strict=BOOL),
+    Tool("lint_definition", "Review a definition.json against open-xy's contract and the ux.md rules, schema 1 or 2 (wraps opxy/tools/lint_definition.py). "
+         "Kind and sdk come from machine.json beside it.",
+         _p(path=STR, machine_json=STR, kind={"type": S, "enum": list(screens.SDK_KINDS)}, strict=BOOL),
          lambda a: screens.lint_definition(a["path"], a.get("machine_json"), a.get("kind"), a.get("strict", False)), ["path"]),
     Tool("lint_frames", "Check frames against the device drawing rules (wraps opxy/tools/lint_frame.py). Findings are grouped "
          "by rule; every error is kept. A clean lint is a pre-flight, not device acceptance. Grey only by default; colour=true "

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A struck skin pushes air through a shell, and steel wires under it rattle against the bottom skin."
+}

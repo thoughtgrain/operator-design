@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "wires",
+  "name": "Wires",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "wires",
+      "label": "Wires",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 3,
+        "maximum": 20
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "shell",
+      "label": "Shell",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "throw",
+      "label": "Throw",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "loose",
+      "label": "Loose",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "wires": 0.6,
+      "shell": 0.4,
+      "throw": 0.2,
+      "loose": 0
+    },
+    "Wires high": {
+      "wires": 0.88,
+      "shell": 0.65,
+      "throw": 0.05,
+      "loose": 0.2
+    },
+    "Wires low": {
+      "wires": 0.12,
+      "shell": 0.18,
+      "throw": 0.49,
+      "loose": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 59,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

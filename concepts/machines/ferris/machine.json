@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "Each car is one note of the held chord, and its height on the turning wheel sets its pitch as it passes the start point."
+}

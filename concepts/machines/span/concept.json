@@ -1,0 +1,76 @@
+{
+  "id": "span",
+  "name": "Span",
+  "category": "engine",
+  "style": "single-weight contour",
+  "concept": "A note strikes the deck of a suspension bridge, and every hanger passes the blow on to the main cable.",
+  "sounds": "A long metal ring made of many strings, with the low ones swaying slowly.",
+  "subject": "A suspension bridge from the side: two towers, the main cable, its hangers, and the deck with a weight in the middle.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "slack",
+      "label": "Slack",
+      "moves": "the main cable hangs lower between the towers",
+      "score": 4,
+      "changedPct": 2.84,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.1,
+      "highHalfPct": 2.28,
+      "ok": true
+    },
+    {
+      "id": "strings",
+      "label": "Strings",
+      "moves": "the number of hangers",
+      "score": 4,
+      "changedPct": 5.07,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.23,
+      "highHalfPct": 6.81,
+      "ok": true
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "moves": "the towers get taller",
+      "score": 4,
+      "changedPct": 7.03,
+      "floorPct": 1.6,
+      "lowHalfPct": 5.55,
+      "highHalfPct": 6.04,
+      "ok": true
+    },
+    {
+      "id": "load",
+      "label": "Load",
+      "moves": "a weight grows at mid span and the deck sags under it",
+      "score": 3,
+      "changedPct": 3.01,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.53,
+      "highHalfPct": 2.77,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 46,
+    "moving": 38,
+    "changingOutline": 7,
+    "mostInAFrame": 67
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.31,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 12.6,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

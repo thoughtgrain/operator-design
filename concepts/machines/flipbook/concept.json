@@ -1,0 +1,76 @@
+{
+  "id": "flipbook",
+  "name": "Flipbook",
+  "category": "sampler",
+  "style": "single-weight contour",
+  "concept": "The sample is cut into short pages, and a note flicks through them from the page you hold open.",
+  "sounds": "Short loops of sound that step through the recording, smooth or choppy with the flick.",
+  "subject": "A flip book held open, pages falling to both sides and the sample printed on the one standing up.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "page",
+      "label": "Page",
+      "moves": "pages fall from the right side to the left",
+      "score": 5,
+      "changedPct": 5.4,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.24,
+      "highHalfPct": 3.35,
+      "ok": true
+    },
+    {
+      "id": "pages",
+      "label": "Pages",
+      "moves": "the number of pages",
+      "score": 4,
+      "changedPct": 4.49,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.4,
+      "highHalfPct": 4.92,
+      "ok": true
+    },
+    {
+      "id": "flick",
+      "label": "Flick",
+      "moves": "the pages curl further",
+      "score": 4,
+      "changedPct": 6.72,
+      "floorPct": 1.6,
+      "lowHalfPct": 6.44,
+      "highHalfPct": 6.35,
+      "ok": true
+    },
+    {
+      "id": "spread",
+      "label": "Spread",
+      "moves": "the marks along the table move apart",
+      "score": 2,
+      "changedPct": 4.93,
+      "floorPct": 0.8,
+      "lowHalfPct": 4.86,
+      "highHalfPct": 5.48,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 29,
+    "moving": 23,
+    "changingOutline": 10,
+    "mostInAFrame": 34
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 7.12,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 10.37,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A slider runs along two rows of teeth, and each tooth it passes is one pulse of the wave."
+}

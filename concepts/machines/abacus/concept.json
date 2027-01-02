@@ -1,0 +1,76 @@
+{
+  "id": "abacus",
+  "name": "Abacus",
+  "category": "player",
+  "style": "bold closed outlines",
+  "concept": "One key plays a chord: every rod is a voice, and how far its beads are pushed along sets that voice's pitch.",
+  "sounds": "Full chords from single keys, from tight clusters to wide open voicings.",
+  "subject": "A framed abacus with groups of beads slid along its rods and the spare beads parked at the right.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "voices",
+      "label": "Voices",
+      "moves": "the number of rods",
+      "score": 5,
+      "changedPct": 20.83,
+      "floorPct": 2.5,
+      "lowHalfPct": 15.66,
+      "highHalfPct": 22.21,
+      "ok": true
+    },
+    {
+      "id": "double",
+      "label": "Double",
+      "moves": "the number of beads moved on every rod, one for each doubled octave",
+      "score": 3,
+      "changedPct": 10.7,
+      "floorPct": 1.2,
+      "lowHalfPct": 5.37,
+      "highHalfPct": 5.37,
+      "ok": true
+    },
+    {
+      "id": "root",
+      "label": "Root",
+      "moves": "all the moved beads slide along together",
+      "score": 5,
+      "changedPct": 8.13,
+      "floorPct": 2.5,
+      "lowHalfPct": 8.14,
+      "highHalfPct": 8.12,
+      "ok": true
+    },
+    {
+      "id": "spread",
+      "label": "Spread",
+      "moves": "the beads on higher rods slide further, making a diagonal",
+      "score": 4,
+      "changedPct": 6.07,
+      "floorPct": 1.6,
+      "lowHalfPct": 5.69,
+      "highHalfPct": 5.67,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 173,
+    "moving": 167,
+    "changingOutline": 35,
+    "mostInAFrame": 229
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 6.74,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 21.91,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

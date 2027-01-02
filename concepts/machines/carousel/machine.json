@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "sample",
+  "base": "sampler",
+  "description": "Slices of the sample sit in the slots of a slide tray, and a note shows the slide at the front."
+}

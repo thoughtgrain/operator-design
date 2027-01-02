@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "A ball shot across a billiard table plays one note of the chord at each cushion it hits, timed by the distance between hits."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "zipper",
+  "name": "Zipper",
+  "category": "engine",
+  "style": "bold closed outlines",
+  "concept": "A slider runs along two rows of teeth, and each tooth it passes is one pulse of the wave.",
+  "sounds": "A buzzing pulse tone that goes from a dry rasp to a full, doubled buzz.",
+  "subject": "A zipper across the whole screen, open to the left of the slider and closed to the right of it.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "open",
+      "label": "Open",
+      "moves": "the slider travels across the screen and more of the zipper is open",
+      "score": 5,
+      "changedPct": 21.26,
+      "floorPct": 2.5,
+      "lowHalfPct": 12.88,
+      "highHalfPct": 18.71,
+      "ok": true
+    },
+    {
+      "id": "pitch",
+      "label": "Teeth",
+      "moves": "the number of teeth along each side",
+      "score": 4,
+      "changedPct": 9.01,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.36,
+      "highHalfPct": 9.93,
+      "ok": true
+    },
+    {
+      "id": "spread",
+      "label": "Spread",
+      "moves": "the two open sides move further apart",
+      "score": 4,
+      "changedPct": 10.94,
+      "floorPct": 1.6,
+      "lowHalfPct": 11.69,
+      "highHalfPct": 10.71,
+      "ok": true
+    },
+    {
+      "id": "bite",
+      "label": "Bite",
+      "moves": "the open teeth get longer and lean over",
+      "score": 3,
+      "changedPct": 3.87,
+      "floorPct": 1.2,
+      "lowHalfPct": 3.05,
+      "highHalfPct": 3.68,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 46,
+    "moving": 46,
+    "changingOutline": 45,
+    "mostInAFrame": 70
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 2,
+    "lintWarningRules": {
+      "header-zone": 2
+    },
+    "noteChangedPct": 2.11,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 16.59,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

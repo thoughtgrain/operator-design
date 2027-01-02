@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "juggle",
+  "name": "Juggle",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "arcs",
+      "label": "Arcs",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 2,
+        "maximum": 6
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "balls",
+      "label": "Balls",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "height",
+      "label": "Height",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.25,
+        "maximum": 4
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 2
+    },
+    {
+      "slot": 3,
+      "id": "phase",
+      "label": "Phase",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "arcs": 0.45,
+      "balls": 0.45,
+      "height": 0.45,
+      "phase": 0.45
+    },
+    "Arcs high": {
+      "arcs": 0.88,
+      "balls": 0.66,
+      "height": 0.24,
+      "phase": 0.69
+    },
+    "Arcs low": {
+      "arcs": 0.12,
+      "balls": 0.18,
+      "height": 0.68,
+      "phase": 0.15
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 102,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

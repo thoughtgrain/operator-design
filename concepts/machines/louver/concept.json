@@ -1,0 +1,76 @@
+{
+  "id": "louver",
+  "name": "Louver",
+  "category": "effect",
+  "style": "hidden-line 3D",
+  "concept": "A tremolo in bands: each slat covers one band of the sound and turns open and shut, one after the other.",
+  "sounds": "Bands of the sound fade in and out in turn, from a slow sweep to a fast flutter.",
+  "subject": "A framed window of upright slats, each turned to a different angle.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "angle",
+      "label": "Angle",
+      "moves": "All the slats turn from shut to edge-on.",
+      "score": 4,
+      "changedPct": 20.58,
+      "floorPct": 1.6,
+      "lowHalfPct": 14.45,
+      "highHalfPct": 21.38,
+      "ok": true
+    },
+    {
+      "id": "slats",
+      "label": "Slats",
+      "moves": "The window is divided into more, narrower slats.",
+      "score": 3,
+      "changedPct": 19.85,
+      "floorPct": 1.2,
+      "lowHalfPct": 16.78,
+      "highHalfPct": 20.85,
+      "ok": true
+    },
+    {
+      "id": "rate",
+      "label": "Rate",
+      "moves": "The pattern of open and shut slats repeats more often across the window.",
+      "score": 4,
+      "changedPct": 17.79,
+      "floorPct": 1.6,
+      "lowHalfPct": 18.12,
+      "highHalfPct": 14.72,
+      "ok": true
+    },
+    {
+      "id": "depth",
+      "label": "Depth",
+      "moves": "The slats turn further from one another.",
+      "score": 5,
+      "changedPct": 19.56,
+      "floorPct": 2.5,
+      "lowHalfPct": 16.8,
+      "highHalfPct": 15.29,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 140,
+    "moving": 137,
+    "changingOutline": 10,
+    "mostInAFrame": 201
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 16.02,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 22.03,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

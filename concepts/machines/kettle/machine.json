@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A skin stretched over a copper bowl is struck, and a pedal changes its tension and pitch."
+}

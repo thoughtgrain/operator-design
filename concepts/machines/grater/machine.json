@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A bitcrusher: the smooth signal goes through the plate and comes out as separate square pieces."
+}

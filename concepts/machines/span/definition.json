@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "span",
+  "name": "Span",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "slack",
+      "label": "Slack",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "strings",
+      "label": "Strings",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 9,
+        "maximum": 47
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "height",
+      "label": "Height",
+      "default": 0.7,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "load",
+      "label": "Load",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "slack": 0.6,
+      "strings": 0.4,
+      "height": 0.7,
+      "load": 0.2
+    },
+    "Slack high": {
+      "slack": 0.88,
+      "strings": 0.65,
+      "height": 0.43,
+      "load": 0.46
+    },
+    "Slack low": {
+      "slack": 0.12,
+      "strings": 0.1,
+      "height": 0.95,
+      "load": 0.05
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 67,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "flue",
+  "name": "Flue",
+  "category": "engine",
+  "style": "cutaway section",
+  "concept": "Wind crosses the mouth of an organ pipe and sets up a standing wave as long as the pipe.",
+  "sounds": "A steady flute-like tone, hollow when the far end is closed, with a chiff of air at the start.",
+  "subject": "An organ pipe on its side, cut along its length, with the standing wave inside and wind leaving the mouth.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "wind",
+      "label": "Wind",
+      "moves": "the standing wave swells and the air below the mouth spreads",
+      "score": 4,
+      "changedPct": 3.51,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.26,
+      "highHalfPct": 3.41,
+      "ok": true
+    },
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "the pipe and the wave inside it get longer",
+      "score": 5,
+      "changedPct": 5.75,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.54,
+      "highHalfPct": 4.62,
+      "ok": true
+    },
+    {
+      "id": "cut",
+      "label": "Cut",
+      "moves": "the mouth opens wider and the lip moves along the pipe",
+      "score": 3,
+      "changedPct": 1.26,
+      "floorPct": 1.2,
+      "lowHalfPct": 0.92,
+      "highHalfPct": 1.21,
+      "ok": true
+    },
+    {
+      "id": "stop",
+      "label": "Stop",
+      "moves": "a lid slides down over the far end",
+      "score": 3,
+      "changedPct": 3.24,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.9,
+      "highHalfPct": 2.88,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 115,
+    "moving": 68,
+    "changingOutline": 8,
+    "mostInAFrame": 144
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 3.12,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 9.72,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

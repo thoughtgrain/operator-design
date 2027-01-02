@@ -1,0 +1,76 @@
+{
+  "id": "umbrella",
+  "name": "Umbrella",
+  "category": "effect",
+  "style": "single-weight contour",
+  "concept": "A ducker: when the trigger sounds, the umbrella keeps the rest of the sound off for a moment.",
+  "sounds": "The sound drops away on each trigger and returns between them.",
+  "subject": "An open umbrella in steady rain, with a dry space below it.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "depth",
+      "label": "Depth",
+      "moves": "The umbrella opens wider and keeps off more rain.",
+      "score": 5,
+      "changedPct": 6.98,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.22,
+      "highHalfPct": 5.7,
+      "ok": true
+    },
+    {
+      "id": "threshold",
+      "label": "Thresh",
+      "moves": "The umbrella is held higher.",
+      "score": 4,
+      "changedPct": 5.56,
+      "floorPct": 1.6,
+      "lowHalfPct": 4.69,
+      "highHalfPct": 4.39,
+      "ok": true
+    },
+    {
+      "id": "attack",
+      "label": "Attack",
+      "moves": "The canopy changes from flat to a tall dome.",
+      "score": 2,
+      "changedPct": 2.69,
+      "floorPct": 0.8,
+      "lowHalfPct": 2.25,
+      "highHalfPct": 2.52,
+      "ok": true
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "moves": "The dry space reaches further down.",
+      "score": 4,
+      "changedPct": 1.79,
+      "floorPct": 1.6,
+      "lowHalfPct": 0.98,
+      "highHalfPct": 0.81,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 190,
+    "moving": 170,
+    "changingOutline": 6,
+    "mostInAFrame": 212
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 11.64,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 12.96,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "louver",
+  "name": "Louver",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "angle",
+      "label": "Angle",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "slats",
+      "label": "Slats",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 5,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.1,
+        "maximum": 12
+      },
+      "unit": "hz",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 3,
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "angle": 0.5,
+      "slats": 0.45,
+      "rate": 0.45,
+      "depth": 0.5
+    },
+    "Angle high": {
+      "angle": 0.88,
+      "slats": 0.77,
+      "rate": 0.13,
+      "depth": 0.82
+    },
+    "Angle low": {
+      "angle": 0.12,
+      "slats": 0.2,
+      "rate": 0.77,
+      "depth": 0.27
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 201,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

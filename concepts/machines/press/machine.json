@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A compressor: the plates close on the loud parts of the signal, then the level is brought back up."
+}

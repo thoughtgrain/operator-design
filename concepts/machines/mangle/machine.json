@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A saturator: two rollers flatten the tops and bottoms of the wave that is fed between them."
+}

@@ -1,0 +1,55 @@
+"""Five samplers: the recording is the material."""
+from . import expo, knob, linear
+
+SPECS = [
+    dict(id="reel", name="Reel", category="sampler", style="detailed line art",
+         concept="The sample is a length of tape between two reels, and a note plays the part between two marks.",
+         sounds="The recording as it is, or slowed, sped up and wavering like old tape.",
+         subject="A tape machine from the front: two reels, the tape between them, and the sample drawn on it between two marks.",
+         controls=[
+             knob("start", "Start", .3, 5, "tape moves from the left reel to the right one and the wave slides along"),
+             knob("length", "Length", .5, 5, "the two marks move apart"),
+             expo("speed", "Speed", .5, .25, 4, 4, "the arcs above the reels get longer", precision=2),
+             knob("wow", "Wow", 0, 3, "the top run of tape goes from straight to wavy"),
+         ]),
+    dict(id="flipbook", name="Flipbook", category="sampler", style="single-weight contour",
+         concept="The sample is cut into short pages, and a note flicks through them from the page you hold open.",
+         sounds="Short loops of sound that step through the recording, smooth or choppy with the flick.",
+         subject="A flip book held open, pages falling to both sides and the sample printed on the one standing up.",
+         controls=[
+             knob("page", "Page", .4, 5, "pages fall from the right side to the left"),
+             linear("pages", "Pages", .5, 4, 15, 4, "the number of pages"),
+             knob("flick", "Flick", .4, 4, "the pages curl further"),
+             knob("spread", "Spread", .3, 2, "the marks along the table move apart"),
+         ]),
+    dict(id="shred", name="Shred", category="sampler", style="bold closed outlines",
+         concept="A shredder cuts the sample into strips, and a note plays the strips in the order they hang.",
+         sounds="Chopped recording, in order or shuffled, with silence between the cuts.",
+         subject="A paper shredder with the sample printed on the sheet going in and hanging strips coming out.",
+         controls=[
+             knob("shuffle", "Shuffle", 0, 5, "the strips change places"),
+             linear("slices", "Slices", .4, 4, 20, 5, "the number of strips"),
+             knob("gap", "Gap", .2, 4, "the strips get thinner and hang to different lengths"),
+             knob("feed", "Feed", .3, 3, "the sheet sinks into the machine"),
+         ]),
+    dict(id="carousel", name="Carousel", category="sampler", style="hidden-line 3D",
+         concept="Slices of the sample sit in the slots of a slide tray, and a note shows the slide at the front.",
+         sounds="One slice per note, with a soft click as the tray moves on.",
+         subject="A round slide tray seen from above and in front, with the front slide raised and the sample drawn on it.",
+         controls=[
+             knob("slide", "Slide", .2, 5, "the tray turns and another slide comes to the front"),
+             linear("slots", "Slots", .5, 6, 22, 4, "the number of slides in the tray"),
+             knob("size", "Size", .5, 4, "the slides get taller"),
+             knob("tilt", "Tilt", .5, 3, "the tray tips towards you"),
+         ]),
+    dict(id="loupe", name="Loupe", category="sampler", style="bold closed outlines",
+         concept="A magnifying glass picks a small window of the sample, and a note loops only what's under the lens.",
+         sounds="Grains of the recording, from a clear loop to a blurred, pitched texture.",
+         subject="A magnifying glass over the sample's wave, with the part under the lens drawn larger and brighter.",
+         controls=[
+             knob("spot", "Spot", .4, 5, "the lens moves along the wave"),
+             linear("window", "Window", .5, 10, 500, 4, "the lens gets bigger", "ms"),
+             linear("zoom", "Zoom", .4, 1, 5, 4, "the bars under the lens get wider and further apart", precision=1),
+             knob("grain", "Grain", 0, 3, "the bars under the lens shift up and down"),
+         ]),
+]

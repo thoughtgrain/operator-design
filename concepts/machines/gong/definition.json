@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "gong",
+  "name": "Gong",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "size",
+      "label": "Size",
+      "default": 0.7,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "spot",
+      "label": "Spot",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "wash",
+      "label": "Wash",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "boss",
+      "label": "Boss",
+      "default": 0.35,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "size": 0.7,
+      "spot": 0.3,
+      "wash": 0.5,
+      "boss": 0.35
+    },
+    "Size high": {
+      "size": 0.88,
+      "spot": 0.58,
+      "wash": 0.22,
+      "boss": 0.64
+    },
+    "Size low": {
+      "size": 0.12,
+      "spot": 0.05,
+      "wash": 0.82,
+      "boss": 0.12
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 48,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -97,7 +97,7 @@ def colour_policy() -> dict:
                 "rules": ["grey is still the default; use colour only where the brief says why",
                           "red stays reserved for stock recording and parameter locks",
                           "two to four accent hues, each with a role, kept the same across pages and animation",
-                          "ship a designed panel.grayscale.svg.fragment (sdk 1.5) and lint it with grayscale_of",
+                          "ship a designed panel.grayscale.svg.fragment and lint it with grayscale_of",
                           "every hue difference also has a shape, label, position or outline difference"]}
     return {"mode": "grey only", "set": "default; colour needs OPXY_COLOUR=allow in the harness's MCP config "
                                        "(python3 mcp/setup.py <client> --colour). An agent can't turn it on."}
@@ -123,8 +123,8 @@ def shift_policy() -> dict:
                       "(entries 4 * line .. 4 * line + 3), in the same single-row layout, titles and values; no second row",
                       "release puts the page's own titles and values back; Shift changes only the header's texts and bars, "
                       "in one frame, and nothing below the header moves",
-                      "on device: the machine draws its own header and, while draw::shift_row(input).held, passes that page's "
-                      "Shift titles and values in place of its own (don't pass the row to page_header, which would stack it)"]}
+                      "on device: ParameterHeader does this for four controls when it's given the synth's Shift row; with two pages it "
+                      "would stack the rows, so while isShiftHeld() draw that page's Shift titles and values in place of your own"]}
 
 
 PREVIEW_MODES = ("sweep", "after-pick")

@@ -1,0 +1,76 @@
+{
+  "id": "kettle",
+  "name": "Kettle",
+  "category": "drum",
+  "style": "hatched mass",
+  "concept": "A skin stretched over a copper bowl is struck, and a pedal changes its tension and pitch.",
+  "sounds": "A deep tuned drum that can slide in pitch while it rings.",
+  "subject": "A kettledrum with its copper bowl, tuning screws, pedal and a mallet over the skin.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "pedal",
+      "label": "Pedal",
+      "moves": "the pedal rocks, and the hoop and its screws pull down",
+      "score": 5,
+      "changedPct": 2.97,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.48,
+      "highHalfPct": 2.54,
+      "ok": true
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "moves": "the drum gets wider",
+      "score": 5,
+      "changedPct": 12.31,
+      "floorPct": 2.5,
+      "lowHalfPct": 10.26,
+      "highHalfPct": 12.79,
+      "ok": true
+    },
+    {
+      "id": "spot",
+      "label": "Spot",
+      "moves": "the mallet moves from the centre to the edge",
+      "score": 3,
+      "changedPct": 1.67,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.57,
+      "highHalfPct": 1.54,
+      "ok": true
+    },
+    {
+      "id": "bowl",
+      "label": "Bowl",
+      "moves": "the bowl gets deeper",
+      "score": 3,
+      "changedPct": 3.16,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.62,
+      "highHalfPct": 2.61,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 41,
+    "moving": 41,
+    "changingOutline": 18,
+    "mostInAFrame": 45
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.75,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 11.43,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

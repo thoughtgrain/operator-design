@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A spring reverb: sound enters at one end of two coiled springs, travels along them and comes out at the other end."
+}

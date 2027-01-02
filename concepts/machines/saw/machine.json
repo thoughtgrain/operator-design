@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A steel blade bent into an S rings at one pitch, set by how far it's bent, and a bow keeps it ringing."
+}

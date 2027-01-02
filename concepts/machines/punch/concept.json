@@ -1,0 +1,76 @@
+{
+  "id": "punch",
+  "name": "Punch",
+  "category": "sequencer",
+  "style": "hidden-line 3D",
+  "concept": "A punched paper roll passes over a drum, and every hole plays its lane for as long as the hole is long.",
+  "sounds": "Player piano patterns, from sparse single notes to dense held chords.",
+  "subject": "A wide sheet of punched paper drawn over a spoked drum.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "lanes",
+      "label": "Lanes",
+      "moves": "the number of lanes across the paper",
+      "score": 4,
+      "changedPct": 8.29,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.26,
+      "highHalfPct": 10.62,
+      "ok": true
+    },
+    {
+      "id": "holes",
+      "label": "Holes",
+      "moves": "the number of holes in the paper",
+      "score": 5,
+      "changedPct": 4.13,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.8,
+      "highHalfPct": 1.33,
+      "ok": true
+    },
+    {
+      "id": "gate",
+      "label": "Length",
+      "moves": "the length of every hole",
+      "score": 4,
+      "changedPct": 4.35,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.76,
+      "highHalfPct": 2.59,
+      "ok": true
+    },
+    {
+      "id": "feed",
+      "label": "Feed",
+      "moves": "the paper moves over the drum and the drum turns with it",
+      "score": 3,
+      "changedPct": 4.09,
+      "floorPct": 1.2,
+      "lowHalfPct": 5.07,
+      "highHalfPct": 5.61,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 39,
+    "moving": 31,
+    "changingOutline": 26,
+    "mostInAFrame": 56
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 5.68,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 13.02,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

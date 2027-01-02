@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "loupe",
+  "name": "Loupe",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "spot",
+      "label": "Spot",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "window",
+      "label": "Window",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 10,
+        "maximum": 500
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "zoom",
+      "label": "Zoom",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 3,
+      "id": "grain",
+      "label": "Grain",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "spot": 0.4,
+      "window": 0.5,
+      "zoom": 0.4,
+      "grain": 0
+    },
+    "Spot high": {
+      "spot": 0.88,
+      "window": 0.74,
+      "zoom": 0.16,
+      "grain": 0.2
+    },
+    "Spot low": {
+      "spot": 0.12,
+      "window": 0.16,
+      "zoom": 0.59,
+      "grain": 0
+    }
+  },
+  "resources": {
+    "voiceCapacity": 27,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 0,
+      "points": 0,
+      "nodes": 124,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

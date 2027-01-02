@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "Two tracks sit in two pans: tipping the beam crossfades between them, and moving weights across trades their notes."
+}

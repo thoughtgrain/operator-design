@@ -1,0 +1,76 @@
+{
+  "id": "carom",
+  "name": "Carom",
+  "category": "player",
+  "style": "hidden-line 3D",
+  "concept": "A ball shot across a billiard table plays one note of the chord at each cushion it hits, timed by the distance between hits.",
+  "sounds": "Uneven echoes of a chord that fall into repeating patterns at certain angles.",
+  "subject": "A billiard table in perspective with the cue, the ball and its whole path drawn on the cloth.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "bounces",
+      "label": "Bounces",
+      "moves": "the number of cushion hits drawn along the path",
+      "score": 4,
+      "changedPct": 3.97,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.36,
+      "highHalfPct": 1.83,
+      "ok": true
+    },
+    {
+      "id": "angle",
+      "label": "Angle",
+      "moves": "the cue turns and the whole path changes with it",
+      "score": 5,
+      "changedPct": 5.53,
+      "floorPct": 2.5,
+      "lowHalfPct": 5.46,
+      "highHalfPct": 4.71,
+      "ok": true
+    },
+    {
+      "id": "table",
+      "label": "Table",
+      "moves": "the width of the table, which is the time between hits",
+      "score": 4,
+      "changedPct": 11.41,
+      "floorPct": 1.6,
+      "lowHalfPct": 9.22,
+      "highHalfPct": 9.7,
+      "ok": true
+    },
+    {
+      "id": "start",
+      "label": "Start",
+      "moves": "the ball and cue move from the left of the table to the right",
+      "score": 3,
+      "changedPct": 6.07,
+      "floorPct": 1.2,
+      "lowHalfPct": 6.26,
+      "highHalfPct": 5.64,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 77,
+    "moving": 46,
+    "changingOutline": 14,
+    "mostInAFrame": 90
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 4.71,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 13.67,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

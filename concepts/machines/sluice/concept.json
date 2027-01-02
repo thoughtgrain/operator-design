@@ -1,0 +1,76 @@
+{
+  "id": "sluice",
+  "name": "Sluice",
+  "category": "effect",
+  "style": "cutaway section",
+  "concept": "A noise gate: sound passes only when its level rises above the top of the gate, as water spills over a sluice.",
+  "sounds": "Hiss, hum and quiet tails are cut between notes.",
+  "subject": "A canal cut through at its gate, with high water on the left, low water on the right and a screw and wheel above.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "threshold",
+      "label": "Thresh",
+      "moves": "The gate rises out of the sill, and the line marked along the canal rises with it.",
+      "score": 5,
+      "changedPct": 3.19,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.67,
+      "highHalfPct": 1.74,
+      "ok": true
+    },
+    {
+      "id": "attack",
+      "label": "Attack",
+      "moves": "The canal floor in front of the gate becomes a longer ramp.",
+      "score": 2,
+      "changedPct": 1.74,
+      "floorPct": 0.8,
+      "lowHalfPct": 0.93,
+      "highHalfPct": 1.21,
+      "ok": true
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "moves": "The canal floor behind the gate becomes a longer ramp.",
+      "score": 4,
+      "changedPct": 1.84,
+      "floorPct": 1.6,
+      "lowHalfPct": 0.97,
+      "highHalfPct": 1.29,
+      "ok": true
+    },
+    {
+      "id": "floor",
+      "label": "Floor",
+      "moves": "The water behind the gate stands higher.",
+      "score": 3,
+      "changedPct": 3.15,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.99,
+      "highHalfPct": 3.42,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 110,
+    "moving": 89,
+    "changingOutline": 17,
+    "mostInAFrame": 122
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 10.51,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 14.86,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

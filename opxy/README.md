@@ -25,7 +25,7 @@ The device rules come from open-xy. What this module adds is the process: choosi
 | `templates/audit.md` | The audit report |
 | `templates/library-card.md` | The library entry for a screen that passed |
 | `templates/frame.svg` | 480 × 220 starter with a preview-only stock header and the authoring rules in a comment |
-| `tools/lint_definition.py` | Reviews `definition.json`: mirrors the SDK validator's main rules (fields, labels, ranges, mappings, displays, pages, presets, display limits, sdk versions) and flags ux.md review issues (colouring defaults on, envelope/LFO on the engine page, `percent` over non-unit ranges, long enum captions) |
+| `tools/lint_definition.py` | Reviews `definition.json`: mirrors the SDK validator's main rules (fields, labels, ranges, mappings, captions, pages, presets, display limits, resources by kind, sdk versions), for schema 2 and schema 1, and flags ux.md review issues (colouring defaults on, envelope/LFO on the engine page, a caption that can't show the real number, captions too long for the header) |
 | `tools/lint_frame.py` | Checks frames against device rules: canvas, grey-only/no red, explicit paint, one subpath ≤ 64 points, closed ribbons, point spacing, closing edge, near-reversal turns, bound-id topology and transforms, number format, text size/font/length, header zone, small parts |
 | `tools/perceptibility.py` | Renders each control's 0/50/100 frames at 1:1 and measures how much of the screen changes, against floors scaled by the control's audible score; also checks the note response |
 | `tools/contact_sheet.py` | Tiles `rest`, `playing` and `c<N>-000/050/100` frames into a 1:1 contact sheet (SVG, PNG with `--png`) |

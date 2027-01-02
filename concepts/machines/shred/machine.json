@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "sample",
+  "base": "sampler",
+  "description": "A shredder cuts the sample into strips, and a note plays the strips in the order they hang."
+}

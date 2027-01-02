@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "reel",
+  "name": "Reel",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "start",
+      "label": "Start",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "length",
+      "label": "Length",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "speed",
+      "label": "Speed",
+      "default": 0.5,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.25,
+        "maximum": 4
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 2
+    },
+    {
+      "slot": 3,
+      "id": "wow",
+      "label": "Wow",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "start": 0.3,
+      "length": 0.5,
+      "speed": 0.5,
+      "wow": 0
+    },
+    "Start high": {
+      "start": 0.88,
+      "length": 0.82,
+      "speed": 0.2,
+      "wow": 0.31
+    },
+    "Start low": {
+      "start": 0.12,
+      "length": 0.3,
+      "speed": 0.74,
+      "wow": 0
+    }
+  },
+  "resources": {
+    "voiceCapacity": 27,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 95,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

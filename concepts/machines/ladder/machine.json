@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A ladder low-pass filter: the signal crosses the rungs up to the cutoff and fades out there."
+}

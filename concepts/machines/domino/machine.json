@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "A held chord falls like a row of dominoes: each note starts when the tile before it reaches it."
+}

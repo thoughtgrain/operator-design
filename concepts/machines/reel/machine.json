@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "sample",
+  "base": "sampler",
+  "description": "The sample is a length of tape between two reels, and a note plays the part between two marks."
+}

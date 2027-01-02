@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "vane",
+  "name": "Vane",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "rate",
+      "label": "Rate",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.05,
+        "maximum": 10
+      },
+      "unit": "hz",
+      "caption": "value",
+      "precision": 2
+    },
+    {
+      "slot": 1,
+      "id": "width",
+      "label": "Width",
+      "default": 0.65,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "centre",
+      "label": "Centre",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -100,
+        "maximum": 100
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "shape",
+      "label": "Shape",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "rate": 0.45,
+      "width": 0.65,
+      "centre": 0.5,
+      "shape": 0
+    },
+    "Rate high": {
+      "rate": 0.88,
+      "width": 0.95,
+      "centre": 0.26,
+      "shape": 0.27
+    },
+    "Rate low": {
+      "rate": 0.12,
+      "width": 0.32,
+      "centre": 0.68,
+      "shape": 0
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 134,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

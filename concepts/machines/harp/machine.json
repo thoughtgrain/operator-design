@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "Each note plucks one string of a tuned set, and the other strings ring along with the partials they share with it."
+}

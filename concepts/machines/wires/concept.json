@@ -1,0 +1,76 @@
+{
+  "id": "wires",
+  "name": "Wires",
+  "category": "drum",
+  "style": "detailed line art",
+  "concept": "A struck skin pushes air through a shell, and steel wires under it rattle against the bottom skin.",
+  "sounds": "A snare drum, from a tight crack to a loose, buzzing rattle.",
+  "subject": "A snare drum tipped to show the wires stretched under it, with a stick on the skin.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "wires",
+      "label": "Wires",
+      "moves": "the number of wires",
+      "score": 4,
+      "changedPct": 11.9,
+      "floorPct": 1.6,
+      "lowHalfPct": 5.72,
+      "highHalfPct": 12.31,
+      "ok": true
+    },
+    {
+      "id": "shell",
+      "label": "Shell",
+      "moves": "the shell gets deeper",
+      "score": 4,
+      "changedPct": 16.58,
+      "floorPct": 1.6,
+      "lowHalfPct": 15.59,
+      "highHalfPct": 12.97,
+      "ok": true
+    },
+    {
+      "id": "throw",
+      "label": "Throw",
+      "moves": "the lever swings down and lifts the wires against the skin",
+      "score": 3,
+      "changedPct": 7.8,
+      "floorPct": 1.2,
+      "lowHalfPct": 5.53,
+      "highHalfPct": 3.78,
+      "ok": true
+    },
+    {
+      "id": "loose",
+      "label": "Loose",
+      "moves": "the wires go from straight to wavy",
+      "score": 4,
+      "changedPct": 9.72,
+      "floorPct": 1.6,
+      "lowHalfPct": 9.64,
+      "highHalfPct": 7.67,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 45,
+    "moving": 41,
+    "changingOutline": 34,
+    "mostInAFrame": 59
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 10.44,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 17.77,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "periscope",
+  "name": "Periscope",
+  "category": "effect",
+  "style": "cutaway section",
+  "concept": "A pitch shifter: two mirrors take the signal in at one height and send it out at another.",
+  "sounds": "The same sound up to an octave higher or lower, alone or next to the original.",
+  "subject": "A periscope tube cut open, with two mirrors carrying a wave from one port to the other.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "shift",
+      "label": "Shift",
+      "moves": "The mirrors move apart and the outgoing wave rises or falls and changes length.",
+      "score": 5,
+      "changedPct": 7.28,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.93,
+      "highHalfPct": 7.55,
+      "ok": true
+    },
+    {
+      "id": "fine",
+      "label": "Fine",
+      "moves": "The outgoing wave tilts down or up.",
+      "score": 2,
+      "changedPct": 3.13,
+      "floorPct": 0.8,
+      "lowHalfPct": 3.0,
+      "highHalfPct": 2.94,
+      "ok": true
+    },
+    {
+      "id": "window",
+      "label": "Window",
+      "moves": "The tube gets wider, and so do its mirrors.",
+      "score": 3,
+      "changedPct": 10.27,
+      "floorPct": 1.2,
+      "lowHalfPct": 8.85,
+      "highHalfPct": 8.92,
+      "ok": true
+    },
+    {
+      "id": "mix",
+      "label": "Mix",
+      "moves": "The shifted wave grows and the one going straight through shrinks.",
+      "score": 4,
+      "changedPct": 3.36,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.98,
+      "highHalfPct": 3.02,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 106,
+    "moving": 106,
+    "changingOutline": 22,
+    "mostInAFrame": 132
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 16,
+    "lintWarningRules": {
+      "legibility": 16
+    },
+    "noteChangedPct": 5.03,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 10.17,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

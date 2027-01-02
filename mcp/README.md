@@ -5,7 +5,7 @@ This turns the repo into an MCP server, so Claude, Codex or a local model can wo
 What it gives a client:
 
 - **The guidelines** as tools and resources: every doc and section, a search, the pattern index by machine category, the tokens and the library.
-- **The checks** as tools: `lint_definition`, `lint_frames`, `check_perceptibility`, `contact_sheet`, `audit_run`, and `render_frame`, which hands back a 1:1 PNG so a vision model actually looks at the frame instead of reasoning about SVG text.
+- **The checks** as tools: `lint_definition` (SDK 2's schema 2 and SDK 1's schema 1, every kind: synth, drum, sample, effect, player, controller), `lint_frames`, `check_perceptibility`, `contact_sheet`, `audit_run`, and `render_frame`, which hands back a 1:1 PNG so a vision model actually looks at the frame instead of reasoning about SVG text.
 - **Design passes** that are always five unique variants: each gets its own direction up front, and the pass doesn't close until the five are really different.
 - **Training mode**: proposals that teach the guidelines something new, through draft → audit → review → gate → a person's approval, with a separate agent at each stage. See [`training/README.md`](../training/README.md).
 
@@ -100,7 +100,7 @@ Set these in the client's `env` block for the server (the setup flags write them
 | `OPXY_SHIFT_HEADER` | `stack` shows Shift as open-xy's stacked header rows in this harness (`--shift-stack` on setup). Unset by default: `replace`, where Shift swaps the header's four slots for the Shift controls of the page being edited, the OP-XY's own way |
 | `OPXY_PICK_PREVIEW` | `--pick-preview`. `sweep` (default): every variant in a pass also ships a `bench.py`, and submit draws it into a short knob sweep the person plays on the bench before picking. `after-pick` skips that work on the four variants that won't be picked; the knobs and MIDI then arrive with the picked variant's frame set. A pass can override it with `design_pass_start(preview=...)` when the person asks |
 | `OPXY_PICK_PREVIEW_STEPS` | `--sweep-steps 5` draws each control at 0/25/50/75/100 instead of 0/50/100 |
-| `OPXY_SDK` | Path to a local open-xy checkout, so `sdk_test` can run open-xy's own `sdk.py test --machine` (`--sdk` on setup) |
+| `OPXY_SDK` | Path to a local open-xy checkout, so `sdk_test` can run open-xy's own `sdk.py test --machine` on SDK 1 and SDK 2 machines (`--sdk` on setup) |
 
 ## Tools
 

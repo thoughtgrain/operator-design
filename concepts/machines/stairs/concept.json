@@ -1,0 +1,76 @@
+{
+  "id": "stairs",
+  "name": "Stairs",
+  "category": "effect",
+  "style": "hidden-line 3D",
+  "concept": "An echo: each step the ball lands on is one repeat, lower and darker than the one before.",
+  "sounds": "Separate repeats that get quieter and duller.",
+  "subject": "A ball bouncing down a flight of steps, with the path of every bounce drawn.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "time",
+      "label": "Time",
+      "moves": "The steps get wider and the bounces longer.",
+      "score": 5,
+      "changedPct": 9.13,
+      "floorPct": 2.5,
+      "lowHalfPct": 8.13,
+      "highHalfPct": 8.59,
+      "ok": true
+    },
+    {
+      "id": "repeats",
+      "label": "Repeats",
+      "moves": "The ball bounces down more of the steps, and the steps it lands on light up.",
+      "score": 4,
+      "changedPct": 4.51,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.94,
+      "highHalfPct": 1.59,
+      "ok": true
+    },
+    {
+      "id": "decay",
+      "label": "Decay",
+      "moves": "Each bounce keeps more of the height of the last.",
+      "score": 4,
+      "changedPct": 1.79,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.38,
+      "highHalfPct": 1.86,
+      "ok": true
+    },
+    {
+      "id": "slope",
+      "label": "Slope",
+      "moves": "The flight gets steeper and starts higher.",
+      "score": 3,
+      "changedPct": 13.35,
+      "floorPct": 1.2,
+      "lowHalfPct": 10.9,
+      "highHalfPct": 11.05,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 110,
+    "moving": 106,
+    "changingOutline": 36,
+    "mostInAFrame": 137
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.32,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 14.11,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

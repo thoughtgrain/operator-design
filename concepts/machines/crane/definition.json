@@ -1,0 +1,110 @@
+{
+  "schema": 2,
+  "id": "crane",
+  "name": "Crane",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "time",
+      "label": "Time",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "pitch",
+      "label": "Pitch",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -24,
+        "maximum": 24
+      },
+      "unit": "semitones",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "notes",
+      "label": "Notes",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 4
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "stack",
+      "label": "Stack",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "time": 0.45,
+      "pitch": 0.45,
+      "notes": 0.45,
+      "stack": 0.45
+    },
+    "Time high": {
+      "time": 0.88,
+      "pitch": 0.78,
+      "notes": 0.15,
+      "stack": 0.66
+    },
+    "Time low": {
+      "time": 0.12,
+      "pitch": 0.19,
+      "notes": 0.78,
+      "stack": 0.18
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 269,
+      "texts": 0,
+      "palette": 8
+    },
+    "trackControl": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "unique": true,
+      "aux": [
+        "externalCv"
+      ],
+      "writes": [
+        "play"
+      ]
+    }
+  }
+}

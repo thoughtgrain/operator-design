@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "carousel",
+  "name": "Carousel",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "slide",
+      "label": "Slide",
+      "default": 0.2,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "slots",
+      "label": "Slots",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 6,
+        "maximum": 22
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "size",
+      "label": "Size",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "tilt",
+      "label": "Tilt",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "slide": 0.2,
+      "slots": 0.5,
+      "size": 0.5,
+      "tilt": 0.5
+    },
+    "Slide high": {
+      "slide": 0.88,
+      "slots": 0.76,
+      "size": 0.32,
+      "tilt": 0.84
+    },
+    "Slide low": {
+      "slide": 0.12,
+      "slots": 0.28,
+      "size": 0.76,
+      "tilt": 0.31
+    }
+  },
+  "resources": {
+    "voiceCapacity": 27,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 32,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

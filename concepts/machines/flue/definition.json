@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "flue",
+  "name": "Flue",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "wind",
+      "label": "Wind",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "length",
+      "label": "Length",
+      "default": 0.65,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 1,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "cut",
+      "label": "Cut",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "stop",
+      "label": "Stop",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "wind": 0.5,
+      "length": 0.65,
+      "cut": 0.3,
+      "stop": 0
+    },
+    "Wind high": {
+      "wind": 0.88,
+      "length": 0.91,
+      "cut": 0.06,
+      "stop": 0.19
+    },
+    "Wind low": {
+      "wind": 0.12,
+      "length": 0.34,
+      "cut": 0.55,
+      "stop": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 144,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

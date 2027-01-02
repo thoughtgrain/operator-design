@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "umbrella",
+  "name": "Umbrella",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "depth",
+      "label": "Depth",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "threshold",
+      "label": "Thresh",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -48,
+        "maximum": 0
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "attack",
+      "label": "Attack",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.1,
+        "maximum": 100
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 3,
+      "id": "release",
+      "label": "Release",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 20,
+        "maximum": 1500
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "depth": 0.45,
+      "threshold": 0.45,
+      "attack": 0.45,
+      "release": 0.45
+    },
+    "Depth high": {
+      "depth": 0.88,
+      "threshold": 0.72,
+      "attack": 0.17,
+      "release": 0.67
+    },
+    "Depth low": {
+      "depth": 0.12,
+      "threshold": 0.15,
+      "attack": 0.64,
+      "release": 0.15
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 212,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

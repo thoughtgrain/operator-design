@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "sluice",
+  "name": "Sluice",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "threshold",
+      "label": "Thresh",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -60,
+        "maximum": 0
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "attack",
+      "label": "Attack",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 0.1,
+        "maximum": 50
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 2,
+      "id": "release",
+      "label": "Release",
+      "default": 0.45,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 10,
+        "maximum": 2000
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "floor",
+      "label": "Floor",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -80,
+        "maximum": 0
+      },
+      "unit": "db",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "threshold": 0.45,
+      "attack": 0.45,
+      "release": 0.45,
+      "floor": 0.45
+    },
+    "Thresh high": {
+      "threshold": 0.88,
+      "attack": 0.65,
+      "release": 0.19,
+      "floor": 0.7
+    },
+    "Thresh low": {
+      "threshold": 0.12,
+      "attack": 0.26,
+      "release": 0.75,
+      "floor": 0.17
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 122,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

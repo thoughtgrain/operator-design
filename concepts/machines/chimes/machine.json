@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A hammer strikes one of a row of hanging tubes, and each tube rings at a pitch set by its length."
+}

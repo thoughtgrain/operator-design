@@ -11,45 +11,51 @@
     "drum": {
       "name": "Drum",
       "sdkKinds": [
+        "drum",
         "synth",
         "sample"
       ],
-      "description": "A percussion voice or kit; the player already knows its parts by sight. Kits get model, choices and Shift from SDK 1.8."
+      "description": "A percussion voice or kit; the player already knows its parts by sight. A kit (kind drum) gets the selected key, its model and the last played pad."
     },
     "sampler": {
       "name": "Sampler",
       "sdkKinds": [
         "sample"
       ],
-      "description": "Plays, slices or granulates recorded audio. Own screen over the sampler page from SDK 1.8, with a sample overview; stock trims return on Shift with stockShift (SDK 1.10)."
+      "description": "Plays, slices or granulates recorded audio. Own screen over the sampler page, with a sample overview; stock trims return on Shift with stockShift. No browser preview."
     },
     "effect": {
       "name": "Effect",
       "sdkKinds": [
         "effect"
       ],
-      "description": "Processes another track's audio: delay, reverb, distortion, filter, dynamics. Own send page from SDK 1.7 (no browser preview yet)."
+      "description": "Processes another track's audio: delay, reverb, distortion, filter, dynamics. Own send page, previewed in the browser beside a synth."
     },
     "player": {
       "name": "Player",
       "sdkKinds": [
+        "player",
+        "controller",
         "synth"
       ],
-      "description": "Generates notes for another engine (arps, generative players). Runs as a synth with resources.trackControl on aux track 12 (SDK 1.9)."
+      "description": "Turns the notes played on its track into other notes (arps, generative players). Its own SDK kind, with its own drawn page. SDK 1 screens in this repo ran as a synth with resources.trackControl on aux track 12."
     },
     "sequencer": {
       "name": "Sequencer",
       "sdkKinds": [
+        "controller",
+        "player",
         "synth"
       ],
-      "description": "Step, pattern or multi-page sequencing; the state is a sequence over time. Runs as a synth with resources.trackControl on aux track 12 (SDK 1.9)."
+      "description": "Step, pattern or multi-page sequencing; the state is a sequence over time. A controller on aux track 12 (a synth with resources.trackControl on SDK 1), or a player when it only drives its own track."
     },
     "function": {
       "name": "Function",
       "sdkKinds": [
+        "controller",
         "synth"
       ],
-      "description": "A track whose keys are functions acting on another track (mutes, rolls, transforms). Runs as a synth with resources.trackControl on aux track 12 (SDK 1.9)."
+      "description": "A track whose keys are functions acting on another track (mutes, rolls, transforms). A controller on aux track 12 (a synth with resources.trackControl on SDK 1)."
     }
   },
   "patterns": {

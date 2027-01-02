@@ -1,0 +1,95 @@
+{
+  "schema": 2,
+  "id": "flipbook",
+  "name": "Flipbook",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "page",
+      "label": "Page",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "pages",
+      "label": "Pages",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 4,
+        "maximum": 15
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "flick",
+      "label": "Flick",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "spread",
+      "label": "Spread",
+      "default": 0.3,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "page": 0.4,
+      "pages": 0.5,
+      "flick": 0.4,
+      "spread": 0.3
+    },
+    "Page high": {
+      "page": 0.88,
+      "pages": 0.76,
+      "flick": 0.19,
+      "spread": 0.63
+    },
+    "Page low": {
+      "page": 0.12,
+      "pages": 0.16,
+      "flick": 0.67,
+      "spread": 0.05
+    }
+  },
+  "resources": {
+    "voiceCapacity": 27,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 34,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

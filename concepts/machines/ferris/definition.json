@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "ferris",
+  "name": "Ferris",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "cars",
+      "label": "Cars",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 3,
+        "maximum": 16
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "range",
+      "label": "Range",
+      "default": 0.85,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 4
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 1
+    },
+    {
+      "slot": 2,
+      "id": "start",
+      "label": "Start",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "gate",
+      "label": "Gate",
+      "default": 0.6,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.05,
+        "maximum": 1
+      },
+      "unit": "percent",
+      "caption": "value",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "cars": 0.45,
+      "range": 0.85,
+      "start": 0.45,
+      "gate": 0.6
+    },
+    "Cars high": {
+      "cars": 0.88,
+      "range": 0.95,
+      "start": 0.14,
+      "gate": 0.86
+    },
+    "Cars low": {
+      "cars": 0.12,
+      "range": 0.52,
+      "start": 0.77,
+      "gate": 0.35
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 101,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "throat",
+  "name": "Throat",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "tongue",
+      "label": "Tongue",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "place",
+      "label": "Place",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "lips",
+      "label": "Lips",
+      "default": 0.4,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "breath",
+      "label": "Breath",
+      "default": 0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "tongue": 0.5,
+      "place": 0.45,
+      "lips": 0.4,
+      "breath": 0
+    },
+    "Tongue high": {
+      "tongue": 0.88,
+      "place": 0.64,
+      "lips": 0.13,
+      "breath": 0.11
+    },
+    "Tongue low": {
+      "tongue": 0.12,
+      "place": 0.14,
+      "lips": 0.72,
+      "breath": 0
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 102,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

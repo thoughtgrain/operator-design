@@ -1,0 +1,78 @@
+{
+  "id": "press",
+  "name": "Press",
+  "category": "effect",
+  "style": "bold closed outlines",
+  "concept": "A compressor: the plates close on the loud parts of the signal, then the level is brought back up.",
+  "sounds": "Loud and quiet parts move closer together, and the sound gets denser and steadier.",
+  "subject": "A hydraulic press with a tall wave entering, a low wave between its plates and a levelled wave leaving.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "threshold",
+      "label": "Thresh",
+      "moves": "The plates move apart and let a taller wave through.",
+      "score": 5,
+      "changedPct": 7.87,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.43,
+      "highHalfPct": 7.98,
+      "ok": true
+    },
+    {
+      "id": "ratio",
+      "label": "Ratio",
+      "moves": "The two rams grow from thin to thick.",
+      "score": 4,
+      "changedPct": 2.08,
+      "floorPct": 1.6,
+      "lowHalfPct": 1.51,
+      "highHalfPct": 1.45,
+      "ok": true
+    },
+    {
+      "id": "gain",
+      "label": "Gain",
+      "moves": "The wave leaving the press gets taller.",
+      "score": 4,
+      "changedPct": 6.06,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.74,
+      "highHalfPct": 5.76,
+      "ok": true
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "moves": "The wave takes longer to grow again after the press.",
+      "score": 3,
+      "changedPct": 2.53,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.31,
+      "highHalfPct": 1.71,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 102,
+    "moving": 84,
+    "changingOutline": 50,
+    "mostInAFrame": 112
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 224,
+    "lintWarningRules": {
+      "legibility": 224
+    },
+    "noteChangedPct": 19.27,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 18.73,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

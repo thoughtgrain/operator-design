@@ -1,0 +1,78 @@
+{
+  "id": "rake",
+  "name": "Rake",
+  "category": "engine",
+  "style": "single-weight contour",
+  "concept": "One note splits into several saw waves, one for each tine, and detune fans them apart.",
+  "sounds": "A wide, thick stack of saws, from a tight unison to a slow swirl.",
+  "subject": "A garden rake seen from the front, its tines fanning down into sand and leaving tracks.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "detune",
+      "label": "Detune",
+      "moves": "the tines fan further apart",
+      "score": 5,
+      "changedPct": 7.66,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.58,
+      "highHalfPct": 8.26,
+      "ok": true
+    },
+    {
+      "id": "voices",
+      "label": "Voices",
+      "moves": "the number of tines",
+      "score": 5,
+      "changedPct": 5.67,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.55,
+      "highHalfPct": 5.98,
+      "ok": true
+    },
+    {
+      "id": "depth",
+      "label": "Depth",
+      "moves": "the tips of the tines push further into the sand",
+      "score": 3,
+      "changedPct": 2.27,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.71,
+      "highHalfPct": 1.79,
+      "ok": true
+    },
+    {
+      "id": "drag",
+      "label": "Drag",
+      "moves": "the tracks in the sand get rougher and stones turn up",
+      "score": 3,
+      "changedPct": 2.56,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.09,
+      "highHalfPct": 2.51,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 27,
+    "moving": 22,
+    "changingOutline": 22,
+    "mostInAFrame": 80
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 8,
+    "lintWarningRules": {
+      "legibility": 8
+    },
+    "noteChangedPct": 4.33,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 9.42,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

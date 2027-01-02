@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "An echo: each step the ball lands on is one repeat, lower and darker than the one before."
+}

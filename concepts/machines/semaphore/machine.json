@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "Each of eight signal arms stands for one track: a level arm mutes it and a raised arm lets it play."
+}

@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "periscope",
+  "name": "Periscope",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "shift",
+      "label": "Shift",
+      "default": 0.7916666666666666,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -12,
+        "maximum": 12
+      },
+      "unit": "semitones",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "fine",
+      "label": "Fine",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": -50,
+        "maximum": 50
+      },
+      "unit": "cents",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "window",
+      "label": "Window",
+      "default": 0.35,
+      "mapping": {
+        "kind": "exponential",
+        "minimum": 10,
+        "maximum": 120
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "mix",
+      "label": "Mix",
+      "default": 0.7,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "shift": 0.7916666666666666,
+      "fine": 0.5,
+      "window": 0.35,
+      "mix": 0.7
+    },
+    "Shift high": {
+      "shift": 0.88,
+      "fine": 0.78,
+      "window": 0.14,
+      "mix": 0.95
+    },
+    "Shift low": {
+      "shift": 0.12,
+      "fine": 0.19,
+      "window": 0.67,
+      "mix": 0.4
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 132,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

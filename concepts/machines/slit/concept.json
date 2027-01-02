@@ -1,0 +1,78 @@
+{
+  "id": "slit",
+  "name": "Slit",
+  "category": "drum",
+  "style": "detailed line art",
+  "concept": "A beater strikes a tongue cut into a hollow log, and the hollow makes the tongue's note louder.",
+  "sounds": "A short woody tone with a clear pitch, soft or clicky depending on the beater.",
+  "subject": "A log drum from the side with its slot open on top and a beater above one tongue.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "tongue",
+      "label": "Tongue",
+      "moves": "the slot and the two tongues get longer",
+      "score": 5,
+      "changedPct": 4.13,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.2,
+      "highHalfPct": 3.15,
+      "ok": true
+    },
+    {
+      "id": "length",
+      "label": "Length",
+      "moves": "the log gets longer",
+      "score": 5,
+      "changedPct": 11.62,
+      "floorPct": 2.5,
+      "lowHalfPct": 9.53,
+      "highHalfPct": 10.43,
+      "ok": true
+    },
+    {
+      "id": "beater",
+      "label": "Beater",
+      "moves": "the beater's head shrinks from a wound ball to a small hard one",
+      "score": 3,
+      "changedPct": 2.32,
+      "floorPct": 1.2,
+      "lowHalfPct": 2.26,
+      "highHalfPct": 1.44,
+      "ok": true
+    },
+    {
+      "id": "slot",
+      "label": "Slot",
+      "moves": "the slot gets wider",
+      "score": 3,
+      "changedPct": 2.24,
+      "floorPct": 1.2,
+      "lowHalfPct": 1.81,
+      "highHalfPct": 1.81,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 61,
+    "moving": 61,
+    "changingOutline": 25,
+    "mostInAFrame": 79
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 24,
+    "lintWarningRules": {
+      "legibility": 24
+    },
+    "noteChangedPct": 3.03,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 11.46,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

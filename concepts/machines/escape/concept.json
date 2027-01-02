@@ -1,0 +1,78 @@
+{
+  "id": "escape",
+  "name": "Escape",
+  "category": "sequencer",
+  "style": "bold closed outlines",
+  "concept": "The anchor lets the wheel move one tooth at a time, and each tooth it releases is one step.",
+  "sounds": "A ticking line of alternating low and high notes with adjustable swing.",
+  "subject": "The upper half of a clock's escape wheel with the anchor rocking above it.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "steps",
+      "label": "Teeth",
+      "moves": "the number of teeth on the wheel",
+      "score": 5,
+      "changedPct": 4.54,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.13,
+      "highHalfPct": 4.39,
+      "ok": true
+    },
+    {
+      "id": "swing",
+      "label": "Swing",
+      "moves": "the width of the anchor, which is how late every second tick is",
+      "score": 5,
+      "changedPct": 2.57,
+      "floorPct": 2.5,
+      "lowHalfPct": 2.07,
+      "highHalfPct": 2.67,
+      "ok": true
+    },
+    {
+      "id": "rock",
+      "label": "Interval",
+      "moves": "the anchor rocks further over, which is the distance between the two pitches",
+      "score": 4,
+      "changedPct": 2.51,
+      "floorPct": 1.6,
+      "lowHalfPct": 2.45,
+      "highHalfPct": 2.43,
+      "ok": true
+    },
+    {
+      "id": "start",
+      "label": "Start",
+      "moves": "the wheel turns and carries the bright first tooth round",
+      "score": 3,
+      "changedPct": 3.88,
+      "floorPct": 1.2,
+      "lowHalfPct": 3.47,
+      "highHalfPct": 3.49,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 58,
+    "moving": 54,
+    "changingOutline": 32,
+    "mostInAFrame": 100
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 142,
+    "lintWarningRules": {
+      "legibility": 142
+    },
+    "noteChangedPct": 7.0,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "goblet",
+      "differsPct": 8.99,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

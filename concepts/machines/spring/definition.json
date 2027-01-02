@@ -1,0 +1,94 @@
+{
+  "schema": 2,
+  "id": "spring",
+  "name": "Spring",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "length",
+      "label": "Length",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 20,
+        "maximum": 400
+      },
+      "unit": "ms",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "tension",
+      "label": "Tension",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "drip",
+      "label": "Drip",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "mix",
+      "label": "Mix",
+      "default": 0.45,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "length": 0.45,
+      "tension": 0.45,
+      "drip": 0.45,
+      "mix": 0.45
+    },
+    "Length high": {
+      "length": 0.88,
+      "tension": 0.67,
+      "drip": 0.15,
+      "mix": 0.64
+    },
+    "Length low": {
+      "length": 0.12,
+      "tension": 0.2,
+      "drip": 0.66,
+      "mix": 0.26
+    }
+  },
+  "resources": {
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 4,
+      "points": 64,
+      "nodes": 171,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

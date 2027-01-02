@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A ducker: when the trigger sounds, the umbrella keeps the rest of the sound off for a moment."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "semaphore",
+  "name": "Semaphore",
+  "category": "function",
+  "style": "bold closed outlines",
+  "concept": "Each of eight signal arms stands for one track: a level arm mutes it and a raised arm lets it play.",
+  "sounds": "Tracks dropping in and out of the mix in set groups, at once or one after another.",
+  "subject": "Eight railway signal arms on posts along a girder gantry.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "open",
+      "label": "Open",
+      "moves": "the number of raised arms",
+      "score": 5,
+      "changedPct": 7.25,
+      "floorPct": 2.5,
+      "lowHalfPct": 3.76,
+      "highHalfPct": 3.49,
+      "ok": true
+    },
+    {
+      "id": "shift",
+      "label": "Shift",
+      "moves": "which arms are raised",
+      "score": 4,
+      "changedPct": 2.74,
+      "floorPct": 1.6,
+      "lowHalfPct": 7.55,
+      "highHalfPct": 6.22,
+      "ok": true
+    },
+    {
+      "id": "level",
+      "label": "Level",
+      "moves": "the angle of the raised arms, which is how loud the open tracks are",
+      "score": 4,
+      "changedPct": 3.85,
+      "floorPct": 1.6,
+      "lowHalfPct": 3.35,
+      "highHalfPct": 3.4,
+      "ok": true
+    },
+    {
+      "id": "stagger",
+      "label": "Stagger",
+      "moves": "the posts change from equal heights to uneven ones, which is the delay between tracks",
+      "score": 3,
+      "changedPct": 9.57,
+      "floorPct": 1.2,
+      "lowHalfPct": 8.05,
+      "highHalfPct": 8.14,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 134,
+    "moving": 85,
+    "changingOutline": 5,
+    "mostInAFrame": 164
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 3.39,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 15.07,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

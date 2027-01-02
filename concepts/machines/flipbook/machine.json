@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "sample",
+  "base": "sampler",
+  "description": "The sample is cut into short pages, and a note flicks through them from the page you hold open."
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "A punched paper roll passes over a drum, and every hole plays its lane for as long as the hole is long."
+}

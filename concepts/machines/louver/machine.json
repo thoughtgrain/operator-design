@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A tremolo in bands: each slat covers one band of the sound and turns open and shut, one after the other."
+}

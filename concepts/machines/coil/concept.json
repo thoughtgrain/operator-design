@@ -1,0 +1,76 @@
+{
+  "id": "coil",
+  "name": "Coil",
+  "category": "engine",
+  "style": "hidden-line 3D",
+  "concept": "One wire carries the tone and a coil wound round it bends that tone's pitch at audio rate.",
+  "sounds": "Frequency modulation: a pure tone at low depth, then bells and metal.",
+  "subject": "A coil of wire wound round a straight rod, drawn in the round with the middle turn brightest.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "depth",
+      "label": "Depth",
+      "moves": "the coil gets wider",
+      "score": 5,
+      "changedPct": 6.83,
+      "floorPct": 2.5,
+      "lowHalfPct": 4.87,
+      "highHalfPct": 6.45,
+      "ok": true
+    },
+    {
+      "id": "turns",
+      "label": "Turns",
+      "moves": "the number of turns",
+      "score": 5,
+      "changedPct": 7.88,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.2,
+      "highHalfPct": 9.26,
+      "ok": true
+    },
+    {
+      "id": "ratio",
+      "label": "Stretch",
+      "moves": "the coil is pulled out along the rod",
+      "score": 3,
+      "changedPct": 7.73,
+      "floorPct": 1.2,
+      "lowHalfPct": 6.82,
+      "highHalfPct": 8.06,
+      "ok": true
+    },
+    {
+      "id": "taper",
+      "label": "Taper",
+      "moves": "the middle turns shrink towards the rod",
+      "score": 3,
+      "changedPct": 4.1,
+      "floorPct": 1.2,
+      "lowHalfPct": 3.4,
+      "highHalfPct": 3.06,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 26,
+    "moving": 25,
+    "changingOutline": 23,
+    "mostInAFrame": 44
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 2.42,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 8.52,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

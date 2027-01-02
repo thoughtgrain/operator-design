@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "controller",
+  "description": "Each car of the train is a step, and it plays when it passes the middle of the trestle."
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "synth",
+  "description": "A padded mallet strikes a bronze disc, and the energy spreads slowly from low tones to high ones."
+}

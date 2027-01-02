@@ -1,0 +1,99 @@
+{
+  "schema": 2,
+  "id": "anvil",
+  "name": "Anvil",
+  "parameters": [
+    {
+      "slot": 0,
+      "id": "force",
+      "label": "Force",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 1,
+      "id": "spot",
+      "label": "Spot",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    },
+    {
+      "slot": 2,
+      "id": "mass",
+      "label": "Mass",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 5,
+        "maximum": 150
+      },
+      "unit": "none",
+      "caption": "value",
+      "precision": 0
+    },
+    {
+      "slot": 3,
+      "id": "horn",
+      "label": "Horn",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "unit": "none",
+      "caption": "stock00to99",
+      "precision": 0
+    }
+  ],
+  "presets": {
+    "Plain": {
+      "force": 0.5,
+      "spot": 0.5,
+      "mass": 0.5,
+      "horn": 0.5
+    },
+    "Force high": {
+      "force": 0.88,
+      "spot": 0.68,
+      "mass": 0.19,
+      "horn": 0.73
+    },
+    "Force low": {
+      "force": 0.12,
+      "spot": 0.18,
+      "mass": 0.81,
+      "horn": 0.24
+    }
+  },
+  "resources": {
+    "voiceBytes": 32,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 1073741824,
+    "display": {
+      "stateBytes": 16,
+      "stateAlignment": 4,
+      "paths": 1,
+      "points": 64,
+      "nodes": 37,
+      "texts": 0,
+      "palette": 8
+    }
+  }
+}

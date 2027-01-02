@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "player",
+  "description": "A held note burns along a fuse, and each side branch it reaches fires a short burst of repeats."
+}

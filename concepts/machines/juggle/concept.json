@@ -1,0 +1,76 @@
+{
+  "id": "juggle",
+  "name": "Juggle",
+  "category": "player",
+  "style": "single-weight contour",
+  "concept": "Each arc is one held note, and every ball that lands in a cup plays it; each arc carries one more ball than the last.",
+  "sounds": "Polyrhythms such as three against four against five, all sharing one bar.",
+  "subject": "Balls travelling along overlapping arcs between two rows of cups.",
+  "status": "concept: one drawing, not picked from five",
+  "controls": [
+    {
+      "id": "arcs",
+      "label": "Arcs",
+      "moves": "the number of arcs and the cups they land in",
+      "score": 5,
+      "changedPct": 11.83,
+      "floorPct": 2.5,
+      "lowHalfPct": 9.53,
+      "highHalfPct": 12.59,
+      "ok": true
+    },
+    {
+      "id": "balls",
+      "label": "Balls",
+      "moves": "the number of balls on every arc",
+      "score": 5,
+      "changedPct": 7.27,
+      "floorPct": 2.5,
+      "lowHalfPct": 6.67,
+      "highHalfPct": 8.34,
+      "ok": true
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "moves": "the height of the arcs, which is the time between landings",
+      "score": 4,
+      "changedPct": 10.53,
+      "floorPct": 1.6,
+      "lowHalfPct": 9.46,
+      "highHalfPct": 11.05,
+      "ok": true
+    },
+    {
+      "id": "phase",
+      "label": "Phase",
+      "moves": "the balls move along their arcs, each arc by a different amount",
+      "score": 3,
+      "changedPct": 7.77,
+      "floorPct": 1.2,
+      "lowHalfPct": 9.07,
+      "highHalfPct": 8.94,
+      "ok": true
+    }
+  ],
+  "shapes": {
+    "total": 60,
+    "moving": 55,
+    "changingOutline": 25,
+    "mostInAFrame": 102
+  },
+  "checks": {
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "lintWarningRules": {},
+    "noteChangedPct": 8.94,
+    "noteFloorPct": 2.0,
+    "definitionCheckedBy": "open-xy",
+    "closest": {
+      "id": "saw",
+      "differsPct": 11.47,
+      "floorPct": 4.0
+    },
+    "problems": []
+  }
+}

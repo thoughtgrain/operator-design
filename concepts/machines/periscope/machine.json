@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "sdk": "^2.0",
+  "kind": "effect",
+  "description": "A pitch shifter: two mirrors take the signal in at one height and send it out at another."
+}
