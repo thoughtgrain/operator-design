@@ -2,13 +2,30 @@
 
 I wanted everything in this repo (the 50 concepts, every design pass, the guidelines) searchable from a website or an agent without running a server. So `api/build.py` reads the repo and writes plain JSON and images to `dist-api/v1/`. Put that folder on any static host and it works.
 
+`.github/workflows/api.yml` builds it on every push to main and publishes it with GitHub Pages, at:
+
+```
+https://thoughtgrain.github.io/operator-design/v1/
+```
+
+It's read-only, and it doesn't need a key. It doesn't draw new screens: that's the [MCP server](../mcp/README.md), which runs on your computer with your own AI agent.
+
+```js
+const api = 'https://thoughtgrain.github.io/operator-design/v1/';
+const { machines } = await (await fetch(api + 'machines.json')).json();
+const drums = machines.filter((m) => m.category === 'drum');
+const picture = api + drums[0].image;   // paths in the JSON are relative to v1/
+```
+
+To build it yourself:
+
 ```sh
 python3 concepts/build.py     # draws and checks the concepts (writes concepts/machines/)
 python3 api/build.py          # writes dist-api/v1/
 python3 -m http.server -d dist-api 8000
 ```
 
-It needs Python 3.10+, Pillow (for WebP and downscaling) and the same SVG renderer the other tools use. `dist-api/` is generated and git-ignored. The build stops if the output goes over 60 MB or a record points at a file that isn't there.
+It needs Python 3.10+, Pillow (for WebP and downscaling) and the same SVG renderer the other tools use. `dist-api/` is generated and git-ignored. The build stops if the output goes over 60 MB, a record points at a file that isn't there, or a control's text isn't what its screen prints.
 
 **Every path in the JSON is relative to the `v1/` folder**, not to the file it's in. Join it to wherever you host `v1/`. Nothing starts with a slash, so any base URL works. A browser on another origin needs the host to send `Access-Control-Allow-Origin`; most static hosts do that or have a setting for it.
 
@@ -67,7 +84,7 @@ All of the above, plus:
     "default": 0.5,                             // knob position, 0..1
     "mapping": {"kind": "linear", "minimum": 0, "maximum": 1},
     "unit": "none", "caption": "stock00to99", "precision": 0,
-    "captions": {"0": "00", "50": "50", "100": "99", "default": "50"},  // what the header prints, or null
+    "captions": {"0": "00", "50": "50", "100": "99", "default": "50"},  // what the header prints, or null. On older screens, any of the four can be null
     "moves": "what changes in the picture",     // or null
     "score": 5,                                 // how much it changes the sound, 1..5, or null
     "changedPct": 6.1,                          // % of the screen that changes 0 → 100, or null

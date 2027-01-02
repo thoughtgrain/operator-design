@@ -125,7 +125,25 @@ class Images:
 
 # ── records ──────────────────────────────────────────────────────────────────
 
+def header(svg: Path | None) -> list[str]:
+    """The four values printed across the top of a screen, left to right."""
+    if not svg or svg.suffix != ".svg" or not svg.is_file():
+        return []
+    found = re.findall(r'<text[^>]*matrix\(1 0 0 1 ([\d.]+) ([\d.]+)\)"[^>]*>([^<]*)</text>', svg.read_text(encoding="utf-8"))
+    return [next((t for x, y, t in found if float(y) < 20 and n * 120 + 60 <= float(x) < (n + 1) * 120), None) for n in range(4)]
+
+
+def printed(slot: int, rest: Path | None, sweep: dict[str, Path]) -> dict | None:
+    """What one control says on its screen as drawn, and at each knob position there's a drawing for."""
+    def at(svg):
+        return (header(svg) or [None] * 4)[slot] if slot < 4 else None
+    text = {**{k: at(sweep.get(k)) for k in ("0", "50", "100")}, "default": at(rest)}
+    return text if any(text.values()) else None
+
+
 def control_records(definition: dict | None, extra: dict[str, dict] | None = None) -> list[dict]:
+    """A control's text comes from its mapping, except on the older screens (schema 1). Those were drawn with their own
+    number formats, which the mapping doesn't say, so `extra` has what each screen prints."""
     out = []
     for i, p in enumerate((definition or {}).get("parameters", [])):
         if p.get("absent"):
@@ -136,6 +154,9 @@ def control_records(definition: dict | None, extra: dict[str, dict] | None = Non
         except (KeyError, ValueError, TypeError):
             text = None
         unit, how, places, _ = style(p)
+        if "display" in p:
+            text = more.get("printed")
+            unit = "s" if p["display"] == "duration" else unit  # its mapping is in seconds
         out.append({"id": p["id"], "label": p["label"], "slot": p.get("slot", i), "default": p["default"],
                     "mapping": p["mapping"], "unit": unit, "caption": how,
                     "precision": places, "captions": text, "moves": more.get("moves"),
@@ -262,19 +283,22 @@ def screen(folder: Path, img: Images) -> dict:
     elif waiting:
         status = "five drawings waiting for a pick; the picture is the first of them"
     elif chosen:
-        status = f"design picked ({chosen['variant']} of pass {picks[-1]['number']}), not photographed on a device"
+        status = f"design picked ({chosen['variant']} of pass {picks[-1]['number']})"
     else:
         status = "design work from before passes were recorded"
     table = brief.split("score 1–5", 1)[-1] if "score 1–5" in brief else ""
     scores = {int(n): int(x) for n, x in re.findall(r"^\|\s*(\d+)\b[^|]*\|.*\|\s*([1-5])\b[^|]*\|\s*$", table.split("\n## ")[0], re.M)}
     extra = {}
     for n, p in enumerate((definition or {}).get("parameters", []), 1):
-        pics = {}
+        slot = p.get("slot", n - 1)
+        pics, sweep = {}, {}
         for v in (0, 50, 100):
             src = next((f for f in (folder / "frames" / f"c{n}-{v:03d}.svg", folder / "frames" / f"{p['id']}-{v}.svg") if f.is_file()), None)
             if src:
                 pics[str(v)] = img.add(src, f"{mid}/c{n}-{v:03d}")
-        extra[p["id"]] = {"moves": said_about(with_text.get("controls", []), p["id"], p["label"]),
+                sweep[str(v)] = src
+        extra[p["id"]] = {"printed": printed(slot, hero, sweep),
+                          "moves": said_about(with_text.get("controls", []), p["id"], p["label"]),
                           "score": scores.get(n),
                           "frames": pics if len(pics) == 3 else None}
     sheet = next((f for f in (folder / "contact.png", folder / "frames" / "contact.png") if f.is_file()), None)
@@ -301,14 +325,15 @@ def library(key: str, entry: dict, img: Images) -> dict:
     about = re.search(r"^## The screen\s+(.+?)(?=\n## )", text, re.M | re.S)
     controls = []
     for n, (name, score) in enumerate(zip(reg.get("names", []), reg.get("scores", []))):
-        pics = {}
+        pics, sweep = {}, {}
         for v in (0, 50, 100):
             src = next((frames / f"c{n + 1}-{v:03d}.{x}" for x in ("svg", "png") if (frames / f"c{n + 1}-{v:03d}.{x}").is_file()), None)
             if src:
                 pics[str(v)] = img.add(src, f"{key}/c{n + 1}-{v:03d}")
+                sweep[str(v)] = src
         moves = re.search(rf"^\| {re.escape(name)} \| \d \|(.+)\|\s*$", text, re.M | re.I)
         controls.append({"id": name.lower(), "label": name, "slot": n, "default": None, "mapping": None, "unit": None,
-                         "caption": None, "precision": None, "captions": None,
+                         "caption": None, "precision": None, "captions": printed(n, rest, sweep),
                          "moves": plain(moves[1].split("|")[-1]) if moves else None, "score": score, "changedPct": None,
                          "floorPct": None, "frames": pics if len(pics) == 3 else None})
     playing = next((frames / f"playing.{x}" for x in ("svg", "png") if (frames / f"playing.{x}").is_file()), None)
@@ -404,7 +429,8 @@ def commit() -> dict:
 
 
 def check(out: Path) -> list[str]:
-    """Every picture and record the JSON names has to be there, and no path may start with a slash or leave v1/."""
+    """Every picture and record the JSON names has to be there, no path may start with a slash or leave v1/, and the
+    values have to match the screens."""
     bad = []
 
     def walk(value, where):
@@ -419,6 +445,15 @@ def check(out: Path) -> list[str]:
                 bad.append(f"{where}: {value} isn't there")
     for f in sorted(out.rglob("*.json")):
         walk(json.loads(f.read_text(encoding="utf-8")), f.relative_to(out).as_posix())
+    # The text given for a control has to be what its screen prints.
+    for f in sorted((out / "machines").glob("*.json")):
+        m = json.loads(f.read_text(encoding="utf-8"))
+        shown = header(out / m["images"]["svg"]) if m["images"]["svg"] else []
+        for c in m["controls"]:
+            want = shown[c["slot"]] if shown and c["slot"] < 4 else None
+            have = (c["captions"] or {}).get("default")
+            if want is not None and have != want:
+                bad.append(f"{m['id']}.{c['id']}: the text says {have!r}, the screen prints {want!r}")
     return bad
 
 
