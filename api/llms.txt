@@ -1,0 +1,65 @@
+# Operator Design
+
+> Guidance and examples for drawing OP-XY machine screens: 480 × 220 pixels, eight greys, one drawing per machine, and a visible change for each control. This is a read-only set of files. There's no key, and nothing to sign in to.
+
+Operator Design is a passion project by Brian Hinton. It isn't made or endorsed by Teenage Engineering, who own the OP-XY, its name and its interface. Code is under the MIT license. Drawings and writing are CC BY 4.0, so credit "operator-design" by Brian Hinton and link to https://github.com/thoughtgrain/operator-design.
+
+Every path inside the JSON is relative to {base}v1/
+
+## If you're looking for an existing screen
+
+1. Read [the search index]({base}v1/search.json) and match the person's words against `title`, `text` and `tags`. Or filter [the list of machines]({base}v1/machines.json) by `category`.
+2. Open `v1/machines/<id>.json` for the one you want. It has the controls, what each one does to the picture, and the drawings at 0, 50 and 100 where they exist.
+3. Show the person the picture, not only the description.
+
+`origin` says how far a drawing got. A `concept` is one drawing that nobody picked from a round of five. A `screen` has been through design rounds, or is an early design. A `library` entry is a worked example, and its `status` says whether it has been reviewed. Check `status` before you call anything finished.
+
+## If you're drawing a new screen
+
+Read [the limits]({base}v1/guides/constraints.md), [the steps]({base}v1/guides/protocol.md) and [how to draw]({base}v1/guides/craft.md) first. Then:
+
+1. Ask for what's missing: what the machine does to the sound, and its controls (up to four on a page). Don't invent controls.
+2. Find its [category]({base}v1/guides/categories.md). The patterns listed there are for ideas. Don't copy one.
+3. Say in one sentence what the drawing will be. It should come from how the machine makes its sound, or from its name. If it would suit any machine, choose something else.
+4. Draw five versions that are really different, not five variations of one idea. Start each from [the starter file]({base}v1/templates/frame.svg).
+5. Show all five at 480 × 220 and ask the person to pick. Don't pick for them, even if they seem unsure. You can say which one you'd choose and why.
+6. For the picked version, draw each control at 0, 50 and 100 with the others at their defaults. Each control needs its own visible change.
+
+Rules that are easy to miss:
+
+- The top 20 pixels are the header, which shows the control names and values. The drawing goes below it.
+- No text or numbers in the drawing.
+- Grey only: `#323232 #4B4B4B #646464 #7D7D7D #969696 #AFAFAF #CDCDCD` on black. Never red, because the OP-XY uses red for recording.
+- One part is the brightest, and it's the most important one. At least 40% of the area below the header stays black.
+- Every shape has its own `fill`, `stroke` and `stroke-width`. No gradients, filters, masks or group styles.
+- Nothing moves when no note is playing.
+- Don't copy Teenage Engineering's artwork, or another machine's drawing.
+
+These files can't check a drawing. The checking tools are in [the repository](https://github.com/thoughtgrain/operator-design), and [the MCP server](https://github.com/thoughtgrain/operator-design/tree/main/mcp) runs them for you. If you haven't run them, tell the person that the drawing hasn't been checked.
+
+## Learning from past decisions
+
+[All the design rounds]({base}v1/passes.json) include the reason each drawing was picked or rejected, in the designer's own words. Read the rejections before you draw. They say more about what works than the finished screens do.
+
+## Guides
+
+- [Steps]({base}v1/guides/protocol.md): from a sound to a finished screen, and what has to be true before each next step
+- [Limits]({base}v1/guides/constraints.md): canvas, greys, type, shapes, and how much each control has to change
+- [How to draw]({base}v1/guides/craft.md): line weights, value, composition, text and motion
+- [Patterns]({base}v1/guides/patterns.md): types of drawing, and when to use each one
+- [Categories]({base}v1/guides/categories.md): synths, drums, samplers, effects, note players, sequencers and track controls
+- [Accessibility]({base}v1/guides/accessibility.md): contrast, sizes and motion
+- [Review]({base}v1/guides/audit.md): how a finished screen is judged
+
+## Data
+
+- [Files and totals]({base}v1/index.json)
+- [Limits as numbers]({base}v1/limits.json)
+- [Guides split by heading]({base}v1/guidelines.json)
+- [Patterns split by heading]({base}v1/patterns.json)
+- [What each field means](https://github.com/thoughtgrain/operator-design/blob/main/api/README.md)
+
+## Templates
+
+- [Starter drawing]({base}v1/templates/frame.svg)
+- [Brief to fill in]({base}v1/templates/brief.md)

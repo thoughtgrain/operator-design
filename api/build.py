@@ -378,6 +378,42 @@ def sections(path: Path) -> list[dict]:
     return [s for s in out if s["text"]]
 
 
+# ── for language models ──────────────────────────────────────────────────────
+
+BASE = "https://thoughtgrain.github.io/operator-design/"
+BLOB = "https://github.com/thoughtgrain/operator-design/blob/main/"
+GUIDES = ("protocol", "constraints", "craft", "patterns", "categories", "accessibility", "audit")
+TEMPLATES = ("frame.svg", "brief.md")
+
+
+def guide(name: str) -> str:
+    """A guide as it is, except that links to files this API doesn't serve go to the repository."""
+    def link(m):
+        to = m[1]
+        if re.match(r"(https?:|#|mailto:)", to) or to.split("#")[0] in {f"{g}.md" for g in GUIDES}:
+            return m[0]
+        return f"]({BLOB}{os.path.normpath('opxy/' + to)})"
+    return re.sub(r"\]\(([^)\s]+)\)", link, (ROOT / "opxy" / f"{name}.md").read_text(encoding="utf-8"))
+
+
+def write_guides(out: Path) -> str:
+    """Writes guides/ and templates/ into v1, and returns llms.txt, which goes one folder up."""
+    (out / "guides").mkdir()
+    (out / "templates").mkdir()
+    for g in GUIDES:
+        (out / "guides" / f"{g}.md").write_text(guide(g), encoding="utf-8")
+    for t in TEMPLATES:
+        shutil.copyfile(ROOT / "opxy" / "templates" / t, out / "templates" / t)
+    return (ROOT / "api" / "llms.txt").read_text(encoding="utf-8").replace("{base}", BASE)
+
+
+def check_llms(text: str, out: Path) -> list[str]:
+    """Every link in llms.txt to this API has to be a file in it, and every guide has to be listed."""
+    links = re.findall(rf"\]\({re.escape(BASE)}v1/([^)]+)\)", text)
+    bad = [f"llms.txt: v1/{x} isn't there" for x in links if not (out / x).is_file()]
+    return bad + [f"llms.txt doesn't list guides/{g}.md" for g in GUIDES if f"guides/{g}.md" not in links]
+
+
 # ── the rest ─────────────────────────────────────────────────────────────────
 
 def search_entries(machines: list[dict], patterns: list[dict], guides: list[dict]) -> list[dict]:
@@ -504,9 +540,10 @@ def main() -> int:
                        "passes": len(passes), "variants": sum(len(p["variants"]) for p in passes), "patternSections": len(patterns),
                        "guidelineSections": len(guides), "searchEntries": len(entries), "images": len(img.jobs)},
             "endpoints": {"machines": "machines.json", "machine": "machines/{id}.json", "passes": "passes.json",
-                          "patterns": "patterns.json", "guidelines": "guidelines.json", "limits": "limits.json", "search": "search.json"}}, 1)
+                          "patterns": "patterns.json", "guidelines": "guidelines.json", "limits": "limits.json", "search": "search.json", "guide": "guides/{name}.md", "llms": "../llms.txt"}}, 1)
+        llms = write_guides(tmp)
 
-        problems = check(tmp)
+        problems = check(tmp) + check_llms(llms, tmp)
         size = sum(f.stat().st_size for f in tmp.rglob("*") if f.is_file()) / 1e6
         if size > LIMIT_MB:
             problems.append(f"{size:.1f} MB is over the {LIMIT_MB} MB budget")
@@ -518,6 +555,7 @@ def main() -> int:
         if final.exists():
             shutil.rmtree(final)
         tmp.rename(final)
+        (args.out / "llms.txt").write_text(llms, encoding="utf-8")
         print(f"{final}: {len(concepts)} concepts, {len(screens)} screens, {len(shared)} library, {len(passes)} passes, "
               f"{len(entries)} search entries, {len(img.jobs)} images, {size:.1f} MB")
         return 0
